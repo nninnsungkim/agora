@@ -1,0 +1,50 @@
+/* The customer-shaped prototype uses the existing recording flow and controls. */
+.experience{background:#f7f6f0;color:#253b32}
+.experience main{max-width:1280px;padding:28px 44px 60px}
+.experience header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-bottom:20px;border-bottom:1px solid #dfe3d9;margin-bottom:38px}
+.experience header p{margin:0;font-size:.88rem}
+.experience .brand{font-family:Georgia,serif;font-size:27px;font-weight:600}
+.experience #conversation-setup{border:0;background:transparent;padding:0}
+.experience #setup-heading{font-size:clamp(32px,4.5vw,54px);max-width:820px;margin:12px 0 16px;letter-spacing:-1.5px}
+.experience-intro{font-size:18px;color:#68766c;max-width:740px}
+.experience .conundrum-picker{padding:0;border:0;background:transparent;margin:28px 0}
+.experience .conundrum-picker>summary{color:#53674e;font-size:.9rem;margin-bottom:10px}
+.experience .conundrum-picker>p:first-of-type{display:none}
+.experience .conundrum-picker form{display:grid;grid-template-columns:1.4fr 1fr auto;align-items:end;gap:16px;padding:22px;background:#ebeede;border-radius:14px}
+.experience .conundrum-picker form label{font-size:13px;font-weight:600}
+.experience .conundrum-picker form input,.experience .conundrum-picker form select{font-size:15px;font-weight:400;min-height:48px}
+.experience .conundrum-picker form button{align-self:end}
+.experience .conundrum-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0}
+.experience .conundrum-card{padding:25px 22px;min-height:290px;box-shadow:0 4px 16px #20382006}
+.experience .conundrum-card h3{font:500 25px/1.2 Georgia,serif;margin:18px 0 12px}
+.experience .conundrum-card p{color:#5b6c5f;font-size:15px}
+.experience .conundrum-card button{background:#edf1e5;width:100%;font-size:14px}
+.experience .conundrum-chosen{max-width:840px;padding:28px 32px;background:#fefdf9;border:1px solid #d4decd;border-left:5px solid #647e4c}
+.experience .conundrum-chosen h2{font:500 34px/1.2 Georgia,serif;margin:12px 0 20px}
+.experience .conundrum-chosen .first-move{font:500 23px/1.45 Georgia,serif}
+.experience #recording-form{max-width:840px;margin-top:26px;padding:28px 32px;border-radius:15px;background:#eef1e7;gap:18px}
+.experience #recording-settings{font-size:14px}
+.experience #recording-settings>label{margin-top:16px}
+.experience #recording-settings summary{cursor:pointer}
+.experience #recording-form .consent{font-size:14px}
+.experience #experience-scope{font-size:12px;line-height:1.6}
+.experience #coaching-connection{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:13px}
+.experience #check-coaching{font-size:12px;min-height:30px;padding:4px 10px}
+.experience #start-recording{font-size:17px;padding:13px 30px}
+.experience .session-layout{grid-template-columns:minmax(0,1.35fr) minmax(310px,.8fr)}
+.experience .coach-panel{background:#fefdf9;padding:30px;min-height:340px;box-shadow:0 6px 22px #21351c05}
+.experience .starting-point{background:#f2f4ea;border:0;padding:18px;font-size:14px}
+.experience .starting-point h3{font:500 24px Georgia,serif}
+.experience .coach-panel .coach{margin-top:28px}
+.experience .transcript-panel{background:#f3f3ec;border:0}
+.experience .session-turns{max-height:48vh;font-size:15px}
+.card-timing{font:12px/1.6 system-ui,sans-serif;color:#677763;margin:18px 0 8px}
+.timing-explanation{font:12px/1.6 system-ui,sans-serif;color:#677763}
+.timing-explanation summary{cursor:pointer}.timing-explanation p{margin-top:8px}
+.coaching-history{margin-top:30px;border-top:1px solid #dce1d4;padding-top:18px}
+.coaching-history>summary{cursor:pointer;font-size:14px}
+.earlier-card{padding:20px 0;border-bottom:1px solid #e1e5da}
+.earlier-card p{font:19px/1.5 Georgia,serif;margin:0 0 10px}
+.earlier-card small{font-size:12px;color:#677763}
+.earlier-card.withdrawn{opacity:.65}
+@media(max-width:850px){.experience main{padding:22px 20px}.experience header p{display:none}.experience .conundrum-grid{grid-template-columns:1fr}.experience .conundrum-card{min-height:200px}.experience .conundrum-picker form{grid-template-columns:1fr}.experience .session-layout{grid-template-columns:1fr}.experience #recording-form,.experience .conundrum-chosen{padding:22px}}

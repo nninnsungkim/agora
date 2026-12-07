@@ -1,0 +1,244 @@
+{
+  "AG002": {
+    "content_revision": "be7b701c4873ecac",
+    "investigations": [
+      {
+        "approach": "CHECK",
+        "title": "A colder feel",
+        "distinction": "How cold it feels and what a thermometer reads can tell you different things.",
+        "compare": "If the thermometer shows the same number, what could make one spoon feel colder?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "metal spoon",
+            "wooden spoon",
+            "spoon"
+          ],
+          "focus_terms": [
+            "colder",
+            "thermometer",
+            "temperature"
+          ],
+          "cases": {
+            "same": "the same room",
+            "change": "how we check",
+            "first_case": "finger feels colder",
+            "second_case": "thermometer shows the same number"
+          },
+          "already": [
+            "both spoons read the same temperature"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [
+          {
+            "question": "Why does a metal spoon feel colder than a wooden one?",
+            "reading_id": "ag-002-en-52b59a723c56d64b"
+          }
+        ]
+      },
+      {
+        "approach": "CHANGE",
+        "title": "Compare one thing",
+        "distinction": "Bigger pieces of ice would make it harder to tell what the spoon changes.",
+        "compare": "How would two equal ice chips help you compare a metal spoon and a wooden spoon?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "TRY",
+          "anchor_terms": [
+            "metal spoon",
+            "wooden spoon",
+            "spoon"
+          ],
+          "focus_terms": [
+            "ice chip",
+            "ice melts",
+            "melt"
+          ],
+          "cases": {
+            "same": "two equal ice chips",
+            "change": "spoon material",
+            "first_case": "metal spoon under the ice",
+            "second_case": "wooden spoon under the ice"
+          },
+          "already": [
+            "same size ice chips on both spoons"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [],
+        "answer_units": [
+          [
+            "equal ice chips",
+            "same size ice chips",
+            "two matching ice chips"
+          ],
+          [
+            "one on each spoon",
+            "metal and wooden spoons",
+            "metal spoon and a wooden spoon"
+          ]
+        ]
+      },
+      {
+        "approach": "CHANGE",
+        "title": "Reverse the arrow",
+        "distinction": "The same spoon can take heat from a hand or give heat to ice.",
+        "compare": "Where would you draw the heat arrow with a warm finger, and where with ice?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "TRY",
+          "anchor_terms": [
+            "metal spoon",
+            "wooden spoon",
+            "spoon"
+          ],
+          "focus_terms": [
+            "heat flow",
+            "heat travel",
+            "arrow"
+          ],
+          "cases": {
+            "same": "the same room temperature spoon",
+            "change": "what touches the spoon",
+            "first_case": "warm finger on the spoon",
+            "second_case": "ice on the spoon"
+          },
+          "already": [
+            "heat goes from hand to spoon and from spoon to ice"
+          ]
+        },
+        "extension": null,
+        "fact_questions": []
+      }
+    ]
+  },
+  "AG002-ko": {
+    "content_revision": "d259586e6bd19309",
+    "investigations": [
+      {
+        "approach": "CHECK",
+        "title": "손끝과 온도계",
+        "distinction": "차갑게 느껴지는 정도와 온도계에 나오는 값은 다를 수 있어요.",
+        "compare": "온도계 숫자는 같은데 한 숟가락이 더 차갑게 느껴진다면, 손은 뭘 느낀 걸까?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "쇠숟가락",
+            "나무 숟가락",
+            "숟가락"
+          ],
+          "focus_terms": [
+            "차갑게",
+            "온도계",
+            "온도"
+          ],
+          "cases": {
+            "same": "같은 방",
+            "change": "확인하는 방법",
+            "first_case": "손끝에는 더 차갑게",
+            "second_case": "온도계 숫자는 같게"
+          },
+          "already": [
+            "두 숟가락의 온도계 숫자가 같아"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [
+          {
+            "question": "쇠숟가락이 나무 숟가락보다 왜 차갑게 느껴져?",
+            "reading_id": "ag-002-ko-ae431935a50d1bb2"
+          }
+        ]
+      },
+      {
+        "approach": "CHANGE",
+        "title": "같은 크기의 얼음",
+        "distinction": "얼음 크기를 같게 두면 숟가락 재질이 낸 차이를 보기 쉬워요.",
+        "compare": "같은 크기의 얼음을 하나씩 올리면, 쇠숟가락과 나무 숟가락을 어떻게 비교할 수 있을까?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "TRY",
+          "anchor_terms": [
+            "쇠숟가락",
+            "나무 숟가락",
+            "숟가락"
+          ],
+          "focus_terms": [
+            "얼음",
+            "얼음을",
+            "녹아"
+          ],
+          "cases": {
+            "same": "같은 크기의 얼음",
+            "change": "숟가락 재질",
+            "first_case": "쇠숟가락 아래 놓기",
+            "second_case": "나무 숟가락 아래 놓기"
+          },
+          "already": [
+            "두 숟가락에 같은 크기 얼음을 올려"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [],
+        "answer_units": [
+          [
+            "같은 크기의 얼음",
+            "크기가 같은 얼음",
+            "크기는 같은 얼음"
+          ],
+          [
+            "숟가락에 하나씩",
+            "쇠숟가락과 나무 숟가락",
+            "쇠숟가락과 나무숟가락"
+          ]
+        ]
+      },
+      {
+        "approach": "CHANGE",
+        "title": "열이 가는 쪽",
+        "distinction": "같은 숟가락이 손의 열을 받기도 하고 얼음에 열을 주기도 해요.",
+        "compare": "손가락을 댈 때와 얼음을 올릴 때, 열이 가는 쪽에 화살표를 어떻게 그릴까?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "TRY",
+          "anchor_terms": [
+            "쇠숟가락",
+            "나무 숟가락",
+            "숟가락"
+          ],
+          "focus_terms": [
+            "열이",
+            "화살표",
+            "열을"
+          ],
+          "cases": {
+            "same": "같은 실온의 숟가락",
+            "change": "맞닿는 물체",
+            "first_case": "따뜻한 손가락을 댈 때",
+            "second_case": "차가운 얼음을 올릴 때"
+          },
+          "already": [
+            "손에서 숟가락으로 가고 숟가락에서 얼음으로 가"
+          ]
+        },
+        "extension": null,
+        "fact_questions": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "EA101-ko", "title": "급식 줄의 빈자리", "kind": "conundrum", "interest": "community",
+    "opening": "급식 줄에서 물병을 가지러 간 친구가 돌아왔어. 원래 자리로 보내 줄까, 맨 뒤에 서야 할까?",
+    "educational_opportunity": "언제 자리를 맡아 줄지 정하기",
+    "session_guide": {"minutes": 10, "materials": [], "explore": "네가 맨 뒤에서 기다렸어도 같은 규칙이 좋을까? 아이가 예외를 들면 어디까지 괜찮은지 들어 보세요.", "wrap_up": "급식실에 안내문을 한 줄 붙인다면 뭐라고 쓸까?"}
+  },
+  {
+    "id": "EA102-ko", "title": "달 기지의 길 안내", "kind": "mystery", "interest": "space",
+    "opening": "달 기지에서 길을 잃은 탐사차한테 사진 한 장만 보낼 수 있어. 어디를 찍어 줄래?",
+    "educational_opportunity": "길을 찾는 데 꼭 필요한 단서 고르기",
+    "session_guide": {"minutes": 10, "materials": [], "explore": "아이가 고른 장소를 반대편에서 본다고 상상해 보세요. 사진 속 바위랑 똑같은 바위가 또 있으면 어느 쪽으로 가야 할까?", "wrap_up": "사진에 딱 한마디 덧붙일 수 있어. 탐사차한테 뭐라고 할래?"}
+  },
+  {
+    "id": "EA003-ko", "title": "사라진 물웅덩이", "kind": "experiment", "interest": "nature",
+    "opening": "아침에 있던 물웅덩이가 점심때 사라졌어. 물이 어디로 갔는지 알려면 뭘 살펴보면 좋을까?",
+    "educational_opportunity": "물이 어디로 갔을지 짐작하고 확인할 곳 고르기",
+    "session_guide": {"minutes": 10, "materials": [], "explore": "땅속으로 들어갔다고 하면 흙길 옆 보도블록은 어땠을지 물어보세요. 햇볕에 말랐다면 어디에 물이 남아 있을까?", "wrap_up": "다음에 비가 오면 어디를 먼저 보러 갈까?"}
+  },
+  {
+    "id": "EA005-ko", "title": "책에서 빠진 한 장면", "kind": "perspective", "interest": "stories",
+    "opening": "최근 읽은 이야기에서 '쟤는 왜 저러지?' 싶었던 장면이 있어? 주인공만 알고 있던 일이 있었다면 뭘까?",
+    "educational_opportunity": "책에 없는 장면을 지어 보고 이야기와 맞춰 보기",
+    "session_guide": {"minutes": 15, "materials": ["읽은 이야기책 (선택)"], "explore": "그 일 바로 전에 무슨 일이 있었을까? 아이가 장면을 지으면 그 자리에 있던 다른 인물은 뭘 봤을지 물어보세요.", "wrap_up": "그 장면을 어느 쪽에 끼워 넣을까? 그다음 대사를 다시 읽어 보세요."}
+  },
+  {
+    "id": "EA004-ko", "title": "낯선 양말을 물고 온 강아지", "kind": "story", "interest": "animals",
+    "opening": "우리 집에 없는 양말을 강아지가 물고 왔어. 강아지가 말할 수 있다면 무슨 일이 있었다고 할까?",
+    "educational_opportunity": "강아지와 양말 주인의 이야기를 맞춰 보기",
+    "session_guide": {"minutes": 10, "materials": [], "explore": "아이가 강아지 역을 맡으면 부모가 양말 주인이 되어 보세요. 둘 다 거짓말을 안 했는데 이야기가 다를 수도 있을까?", "wrap_up": "양말에 흔적을 하나만 남겨 줄래? 무슨 일이 있었는지 내가 맞혀 볼게."}
+  },
+  {
+    "id": "EA008-ko", "title": "양말 배달 작전", "kind": "building", "interest": "inventions",
+    "opening": "손으로 양말을 집지 않고 탁자 건너편까지 보내려면 어떻게 할까?",
+    "educational_opportunity": "양말을 원하는 곳에 멈추게 할 방법 찾기",
+    "session_guide": {"minutes": 10, "materials": ["양말 한 짝"], "explore": "도착할 곳을 손가락으로 짚어 주세요. 양말이 지나치거나 못 미치면 다음번엔 뭘 바꾸고 싶어?", "wrap_up": "도착지를 아이가 정하고 부모가 배달해 보세요."}
+  },
+  {
+    "id": "EA009-ko", "title": "한 번 보고 배우는 게임", "kind": "building", "interest": "games",
+    "opening": "규칙을 말해 주지 않아도 한 판만 보면 따라 할 수 있는 게임을 만들 수 있을까?",
+    "educational_opportunity": "상대가 헷갈린 부분을 보고 규칙이나 시범 고치기",
+    "session_guide": {"minutes": 10, "materials": [], "explore": "아이가 먼저 하고 부모가 눈치껏 다음 차례를 맡아 보세요. 서로 다르게 이해했다면 규칙을 바꿀지 첫 수를 다르게 둘지 아이에게 맡기세요.", "wrap_up": "처음 온 친구한테는 첫 수를 어떻게 보여 줄래?"}
+  },
+  {
+    "id": "EA103-ko", "title": "브라우니 바꿔치기", "kind": "math", "interest": "everyday",
+    "opening": "내가 큰 브라우니의 4분의 1을 준다고 했지? 대신 작은 브라우니의 4분의 1을 줬어. 나 약속 지킨 거야?",
+    "educational_opportunity": "똑같이 4분의 1이라도 양이 달라지는 이유를 보여 주기",
+    "session_guide": {"minutes": 12, "materials": ["종이와 연필 (선택)"], "explore": "아이가 따지면 이유부터 들어 보세요. 필요하면 크기가 다른 브라우니 두 개를 그려서 4분의 1씩 잘라 보세요. 차이를 알아차리면 값을 바꿔 보세요. ‘그럼 작은 것의 반쪽이면 괜찮아? 어느 정도 크기여야 공평해?’", "wrap_up": "이제 아이가 브라우니 가게 주인. 부모가 고른 거래가 왜 이득인지, 손해인지 아이가 보여 줍니다."}
+  },
+  {
+    "id": "EA104-ko", "title": "탐사차 배터리 마지막 한 칸", "kind": "conundrum", "interest": "space",
+    "opening": "화성 탐사차가 딱 한 가지 더 할 수 있어. 처음 보는 돌을 조사하거나, 다음 탐사차가 길을 찾을 수 있게 지도를 보내거나. 너라면 뭘 할래?",
+    "educational_opportunity": "하나를 고르면 무엇을 포기하는지 설명하고 다른 방법 찾기",
+    "session_guide": {"minutes": 10, "materials": [], "explore": "아이가 고른 이유를 듣고, 뭐가 아쉬워지는지 물어보세요. 둘 다 하는 방법을 생각하면 얼마나 알아낼 수 있을지 같이 따져 봅니다. 더 해보고 싶다면 ‘대충 그린 지도랑 돌 사진 한 장은 같이 보낼 수 있대. 그럼 결정이 바뀔까?’", "wrap_up": "지구에 보낼 마지막 메시지를 아이가 한 문장으로 말해 봅니다. 무엇을 했고, 다음 탐사차에는 뭘 부탁할까요?"}
+  },
+  {
+    "id": "EA105-ko", "title": "선 안 넘고 깃발 쓰러뜨리기", "kind": "building", "interest": "inventions",
+    "opening": "이 종이 조각을 딱 한 번 밀 거야. 종이는 이 선을 넘으면 안 돼. 그래도 저쪽 깃발을 쓰러뜨릴 수 있을까?",
+    "educational_opportunity": "움직임이 어디서 멈췄는지 보고 한 부분만 바꿔 다시 시험하기",
+    "session_guide": {"minutes": 15, "materials": ["종이", "테이프", "가벼운 자 또는 접은 종이 띠"], "explore": "탁자 위에 테이프로 선을 긋고, 한쪽에는 미끄러질 종이 조각을, 반대쪽에는 접어서 세운 종이 깃발을 두세요. 아이가 움직임을 건넬 방법을 정하면 부모가 출발점을 한 번만 살짝 밉니다. 깃발이 서 있으면 마지막으로 움직인 게 무엇인지 보고, 아이가 한 부분을 골라 바꿉니다.", "wrap_up": "마지막 도전은 아이가 배치합니다. 성공했다면 무엇 덕분에 넘어졌는지, 깃발이 그대로라면 다음에 어디를 바꿀지 고릅니다."}
+  }
+]

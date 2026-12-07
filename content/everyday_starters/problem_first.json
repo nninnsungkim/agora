@@ -1,0 +1,90 @@
+{
+  "en": [
+    {
+      "id": "EA201", "title": "Ten Bars Left on Mars", "kind": "conundrum", "interest": "space",
+      "opening": "You're driving our Mars rover. It's got ten bars of battery left before a dust storm. Scanning a strange rock costs seven; sending the map the next rover needs costs eight. What do we send home?",
+      "educational_opportunity": "Choose what to send under a tight battery limit and say what Earth will still need to find out.",
+      "session_guide": {
+        "minutes": 10, "materials": ["Ten small counters (optional)"],
+        "explore": "Play the voice back on Earth and let the child make the first call. If they need a start, count ten fingers and put aside the cost of their choice. Once they say what they'd lose, offer the rover's cheap mode: for three bars it can send a rough sketch of the route, without the exact turns. What would they put in that sketch? If they already invented a cheaper message, let them test what you could work out from it.",
+        "wrap_up": "The child gives you the actual last message. Repeat what the next crew can do with it and let the child tell you one thing they still won't know."
+      },
+      "inquiry_routes": [
+        {"kind": "QUESTION", "opening": "If we send the rock scan, what would the next crew need from us that they won't get?", "when": "After they pick the rock scan.", "next": "What could you tell them in a rough sketch that they'd actually use?", "skip_when": "They have already said what the next crew needs or are testing their own message."},
+        {"kind": "ACTION", "opening": "Show me your ten bars with your fingers. How many are left after your first move?", "when": "If they want to send both and are working out the cost.", "next": "You can send a rough sketch for three bars. Try drawing or saying what you'd leave in and what you'd leave out.", "skip_when": "They have already checked the battery or are testing a different plan."}
+      ]
+    },
+    {
+      "id": "EA202", "title": "The Dinosaur Vanished at 4:55", "kind": "mystery", "interest": "animals",
+      "opening": "It's 4:55 and the little dinosaur model has vanished from the museum case. There's a wet footprint beside it and time to check one clue before closing. What do you look for?",
+      "educational_opportunity": "Find a clue that can distinguish two explanations, and change what you report if the clue turns out to be older than the event.",
+      "session_guide": {
+        "minutes": 10, "materials": [],
+        "explore": "Let the child be the detective. Answer as the person locking up. If they get stuck, ask what you'd want to know before blaming the person who left the print. If they want to check when it appeared, hand them a visitor photo from 4:40: the same print is there and the dinosaur is still in the case. If they check who moved exhibits, tell them a staff cart came by at 4:50, but nobody saw what's inside it. Follow whichever lead they choose. Each clue rules some things out and leaves others open.",
+        "wrap_up": "The child leaves a one-line message for tomorrow's detective: what they can say for sure, and what they'd check next. You can trade roles and let them plant a clue for you."
+      },
+      "inquiry_routes": [
+        {"kind": "QUESTION", "opening": "What else could explain the wet print if the person who left it never touched the dinosaur?", "when": "Once they treat the footprint as evidence of who took it.", "next": "A visitor's photo shows the same print at 4:40, when the dinosaur was still there. What can we still say about the print?", "skip_when": "They have already separated the footprint from when the dinosaur went missing or picked another lead."},
+        {"kind": "ACTION", "opening": "You get one question for me before I lock up. What answer would change your mind?", "when": "If they have a theory and want to test it.", "next": "Tell me which part of your report you'd change after you hear my answer.", "skip_when": "They are already checking an idea or prefer to invent the next clue."}
+      ]
+    },
+    {
+      "id": "EA203", "title": "The Six-Coin Paper Crossing", "kind": "building", "interest": "inventions",
+      "opening": "These two cups are riverbanks, a hand apart. I've got six coins to deliver. Can you make a bridge from one sheet of paper that holds them for five seconds? The river gets no supports.",
+      "educational_opportunity": "Identify how the first bridge failed and change the paper's shape to address that failure.",
+      "session_guide": {
+        "minutes": 15, "materials": ["One sheet of paper", "Two identical cups", "Six matching coins"],
+        "explore": "Let the child shape the paper and pick where to place the first coin. After a try, watch whether the paper bends, slides, or tips. If they're stuck on bending, hand them the same sheet and ask them to bend it flat, then with one edge turned up. Let them choose how to use what they feel. Keep the cups on the same spots for a comparison. If six holds on the first try, let the child choose a harder placement for the same coins.",
+        "wrap_up": "The child sets up the final crossing. You count five aloud. Let them point to the change that helped or leave a quick sketch of what they'd try next."
+      },
+      "inquiry_routes": [
+        {"kind": "QUESTION", "opening": "Did the bridge give way in the middle, or did it slip off a cup first?", "when": "After a failed crossing, if they haven't worked out which part moved first.", "next": "What would you change first if you want to fix just that movement?", "skip_when": "They have already named the failure or are comparing a change of their own."},
+        {"kind": "ACTION", "opening": "Can you bend this sheet twice, once flat and once with one edge turned up? Which feels different?", "when": "If the middle bends and they want a small hint.", "next": "Choose how to use that shape in a bridge. Keep the cups where they are and see what happens with the same coins.", "skip_when": "They have already discovered a useful shape, the problem is slipping, or they want to stop."}
+      ]
+    }
+  ],
+  "ko": [
+    {
+      "id": "EA201-ko", "title": "화성에서 배터리 열 칸", "kind": "conundrum", "interest": "space",
+      "opening": "네가 화성 탐사차를 몰고 있어. 모래폭풍이 오는데 배터리가 열 칸 남았어. 처음 보는 돌을 스캔하려면 일곱 칸, 다음 탐사차가 쓸 지도를 보내려면 여덟 칸이 들어. 지구에 뭘 보낼래?",
+      "educational_opportunity": "배터리 안에서 무엇을 보낼지 고르고, 지구에서 여전히 알 수 없는 게 뭔지 말하기",
+      "session_guide": {
+        "minutes": 10, "materials": ["작은 물건 열 개 (선택)"],
+        "explore": "부모는 지구에서 무전을 받고 아이가 먼저 결정합니다. 막히면 손가락 열 개에서 필요한 만큼 접어 보세요. 아이가 포기한 걸 아쉬워하면 탐사차의 다른 기능을 알려 주세요. ‘세 칸이면 길을 대충 그려서 보낼 수 있대. 자세한 갈림길은 빠지고. 꼭 그려야 할 건 뭘까?’ 아이가 이미 아끼는 방법을 냈다면, 지구에서 그 메시지만 받고 무엇을 알아낼 수 있는지 시험해 보세요.",
+        "wrap_up": "아이가 보낼 마지막 무전을 말합니다. 부모는 다음 탐사차가 그걸로 무엇을 할 수 있을지 말하고, 아이는 여전히 모르는 걸 하나 짚어 줍니다."
+      },
+      "inquiry_routes": [
+        {"kind": "QUESTION", "opening": "돌을 스캔해서 보내면 다음 탐사차는 우리한테 뭘 못 받게 돼?", "when": "아이가 돌을 조사하겠다고 고르면.", "next": "길을 대충 그려 보낸다면 뭐가 들어 있어야 다음 탐사차가 쓸 수 있을까?", "skip_when": "다음 탐사차에 필요한 걸 이미 짚었거나 자기 방법을 시험하고 있을 때."},
+        {"kind": "ACTION", "opening": "손가락 열 개가 배터리야. 네가 처음 할 일에 쓰고 나면 몇 칸 남아?", "when": "둘 다 보내고 싶어서 얼마나 쓸지 따져 볼 때.", "next": "세 칸으로 길을 대충 그려 보낼 수 있어. 뭘 넣고 뭘 뺄래? 말로 해도 돼.", "skip_when": "이미 계산했거나 다른 방법을 시험하고 있을 때."}
+      ]
+    },
+    {
+      "id": "EA202-ko", "title": "4시 55분, 공룡이 사라졌다", "kind": "mystery", "interest": "animals",
+      "opening": "4시 55분이야. 박물관 진열장에 있던 작은 공룡 모형이 사라졌어. 옆에는 젖은 발자국이 하나 있고, 문 닫기 전에 단서 딱 하나만 더 확인할 수 있어. 뭘 볼래?",
+      "educational_opportunity": "두 설명을 가를 단서를 고르고, 단서가 사건 전부터 있었다는 걸 알면 판단을 바꾸기",
+      "session_guide": {
+        "minutes": 10, "materials": [],
+        "explore": "아이는 탐정, 부모는 문을 닫으러 온 직원입니다. 막히면 ‘발자국을 남긴 사람이 범인이라고 하기 전에 뭘 더 알고 싶어?’라고 물어보세요. 언제 생긴 발자국인지 확인하고 싶어 하면 관람객의 4시 40분 사진을 보여 준다고 하세요. 같은 발자국 옆에 공룡이 아직 있습니다. 전시물을 옮긴 사람이 있는지 묻는다면 4시 50분에 직원 손수레가 지나갔지만 안에 뭐가 있었는지는 아무도 못 봤다고 답합니다. 아이가 택한 단서를 따라갑니다.",
+        "wrap_up": "내일 올 탐정에게 한 줄을 남깁니다. 확실히 아는 것과 다음에 확인할 것을 아이가 골라 말합니다. 원하면 역할을 바꾸고 아이가 부모에게 단서를 하나 내 줍니다."
+      },
+      "inquiry_routes": [
+        {"kind": "QUESTION", "opening": "발자국을 남긴 사람이 공룡을 건드리지 않았다면, 발자국이 왜 거기 있었을까?", "when": "아이가 발자국을 남긴 사람이 공룡을 가져갔다고 볼 때.", "next": "4시 40분 사진에 같은 발자국과 공룡이 둘 다 있어. 이제 이 발자국에 대해 어디까지 말할 수 있어?", "skip_when": "발자국과 사건 시각을 이미 구분했거나 다른 단서를 따라갈 때."},
+        {"kind": "ACTION", "opening": "문 닫기 전에 직원인 나한테 한 가지만 물어볼 수 있어. 무슨 답을 들으면 네 생각이 바뀔까?", "when": "아이가 자기 추측을 확인해 보고 싶어 할 때.", "next": "내 대답을 들으니 내일 탐정에게 남길 말 중 어느 부분을 바꾸고 싶어?", "skip_when": "이미 자기 단서를 확인하거나 직접 다음 단서를 만들고 싶어 할 때."}
+      ]
+    },
+    {
+      "id": "EA203-ko", "title": "동전 여섯 개가 건너야 해", "kind": "building", "interest": "inventions",
+      "opening": "한 뼘 떨어진 이 컵 두 개가 강 양쪽이야. 동전 여섯 개를 배달해야 해. 강 한가운데 받침 없이 종이 한 장으로 다리를 만들어서 다섯을 셀 때까지 버틸 수 있을까?",
+      "educational_opportunity": "첫 시도에서 무엇이 무너졌는지 보고 그 문제를 고칠 종이 모양을 선택하기",
+      "session_guide": {
+        "minutes": 15, "materials": ["종이 한 장", "같은 컵 두 개", "같은 동전 여섯 개"],
+        "explore": "종이 모양과 첫 동전 자리는 아이가 정합니다. 한 번 해 보고 다리 가운데가 휜 건지, 종이가 컵에서 미끄러진 건지, 한쪽으로 기운 건지 같이 보세요. 가운데가 휘어서 막히면 같은 종이를 평평할 때와 한쪽 가장자리를 접어 세웠을 때 휘어 보게 합니다. 그 느낌을 어떻게 쓸지는 아이가 고릅니다. 비교할 때 컵은 같은 자리에 둡니다. 처음부터 여섯 개가 버티면 같은 동전으로 더 까다로운 자리를 아이가 정합니다.",
+        "wrap_up": "아이가 마지막 다리를 세팅하고 부모가 다섯을 셉니다. 도움이 된 변화나 다음에 바꾸고 싶은 한 곳을 아이가 짚어 줍니다."
+      },
+      "inquiry_routes": [
+        {"kind": "QUESTION", "opening": "가운데가 먼저 휘었어, 아니면 종이가 컵에서 먼저 미끄러졌어?", "when": "다리가 무너졌는데 뭐가 먼저 움직였는지 아직 모를 때.", "next": "딱 그 움직임만 바꾸려면 어느 부분부터 손대고 싶어?", "skip_when": "이미 무엇이 움직였는지 짚었거나 아이가 자기 방식으로 비교할 때."},
+        {"kind": "ACTION", "opening": "종이를 평평할 때 한 번, 한쪽 가장자리를 접어 세우고 한 번 휘어 봐. 어느 쪽이 다르게 느껴져?", "when": "가운데가 휘고 아이가 단서를 원할 때.", "next": "그 모양을 다리에 어떻게 써 볼래? 컵은 그대로 두고 같은 동전으로 봐 보자.", "skip_when": "아이가 이미 쓸 만한 모양을 찾았거나, 문제는 미끄러짐이거나, 그만두고 싶어 할 때."}
+      ]
+    }
+  ]
+}

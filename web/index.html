@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="agora-token" content="__CSRF_TOKEN__">
+  <title>Agora · 오늘의 탐구</title>
+  <link rel="icon" href="/agora-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<header class="masthead"><a href="/" class="brand" aria-label="Agora 홈"><img src="/agora-icon.svg" width="34" height="34" alt="">Agora</a><span class="parent-label">부모를 위한 작은 탐구 공간</span></header>
+<main>
+  <div class="mode"><span class="status-dot"></span><span id="mode">텍스트 체험 · 연결 중</span></div>
+  <p id="error" class="error" role="alert" hidden></p>
+  <section id="home" class="view">
+    <div class="intro"><p class="eyebrow">오늘, 함께 궁금해하기</p><h1>작은 질문 하나가<br>내일의 탐구가 되도록.</h1><p class="lede">화면은 부모에게, 생각은 아이에게.<br>정답을 서두르지 않는 대화를 시작해 보세요.</p></div>
+    <div class="section-title"><h2>오늘은 무엇이 궁금할까?</h2><span>질문을 고르거나 직접 적어보세요</span></div>
+    <div id="questions" class="question-grid"></div>
+    <form id="start-form" class="panel start-panel">
+      <label for="topic">우리만의 탐구 주제</label>
+      <textarea id="topic" rows="2" maxlength="500" placeholder="지금 아이가 궁금해하는 건 무엇인가요?" required></textarea>
+      <p id="continuing" class="hint" hidden>부모가 확인한 지난 질문을 이어갑니다.</p>
+      <div class="consent"><label><input id="consent" type="checkbox" required> 입력한 대화를 이 컴퓨터에서 처리하는 데 동의합니다.</label><label><input id="assent" type="checkbox" required> 아이에게 설명했고, 함께 대화하기를 원합니다.</label></div>
+      <p class="hint">음성은 수집하지 않아요. 대화는 서버 메모리에만 두고, 검토한 질문만 이 컴퓨터에 저장합니다.</p>
+      <button class="primary" type="submit">함께 탐구 시작 <span aria-hidden="true">↗</span></button>
+    </form>
+    <section class="saved-section"><div class="section-title"><h2>다시 꺼내볼 질문</h2><span>어제의 궁금함, 오늘의 시작</span></div><div id="saved"></div></section>
+    <details class="data-controls"><summary>내 기록 관리</summary><p class="hint">저장한 질문을 내보내거나 이 컴퓨터의 모든 기록을 지울 수 있어요.</p><button id="export" class="secondary">질문 내보내기</button><button id="delete-all" class="text-button danger">모든 기록 삭제</button></details>
+  </section>
+  <section id="live" class="view" hidden>
+    <p class="eyebrow">함께 생각하는 시간</p><h1 id="live-topic" class="session-title"></h1>
+    <div class="live-controls"><span id="live-status" class="pill">대화 중</span><button id="pause" class="secondary">잠시 멈추기</button><button id="end" class="text-button">대화 마치기 →</button></div>
+    <div class="coaching-space"><p class="eyebrow">부모에게만 보이는 작은 도움</p><div id="coaching"></div><p class="hint">필요한 것만 참고하세요. 아이와의 대화가 먼저예요.</p></div>
+    <div class="requests"><button id="manual" class="secondary">다른 질문이 필요해요</button><button id="child-stop" class="text-button">아이가 그만하고 싶어해요</button></div>
+    <form id="turn-form" class="panel"><label for="utterance">방금 나눈 이야기</label><div class="turn-row"><select id="speaker" aria-label="발언한 사람"><option value="CHILD">아이</option><option value="PARENT">부모</option><option value="UNKNOWN">화자 불명</option></select><textarea id="utterance" rows="2" maxlength="4000" placeholder="부모나 아이가 한 말을 입력해 주세요" required></textarea></div><button id="send-turn" class="primary" type="submit">발언 추가</button><p class="hint">현재는 텍스트 입력으로 흐름을 확인하는 단계예요. 실제 음성 코칭은 아직 연결되지 않았습니다.</p></form>
+    <details id="transcript"><summary>대화 확인 · 발언과 화자 정정</summary><div id="turns"></div></details>
+    <p id="feedback-status" class="hint" role="status"></p>
+  </section>
+  <section id="editor" class="panel" hidden><h2 id="editor-title">기록 수정</h2><form id="editor-form"><label for="editor-text">문구</label><textarea id="editor-text" rows="3" maxlength="4000" required></textarea><label id="editor-speaker-label" for="editor-speaker">발언한 사람</label><select id="editor-speaker"><option value="CHILD">아이</option><option value="PARENT">부모</option><option value="UNKNOWN">화자 불명</option></select><div class="actions"><button class="primary" type="submit">확인하고 수정</button><button id="editor-cancel" type="button" class="text-button">취소</button></div></form></section>
+  <footer>Agora <span>·</span> 질문은 작게, 생각은 자유롭게.</footer>
+</main>
+</body>
+</html>

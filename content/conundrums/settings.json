@@ -1,0 +1,57 @@
+{
+  "LA012": {
+    "space": {
+      "title": "The Space Mission That Scores Without Exploring",
+      "situation": "In a space-exploration game, a player discovers a legal move that earns points while avoiding every encounter. Soon everyone copies it. Scores rise, but no one explores a new place.",
+      "question": "Should the move stay legal? What should this mission reward?",
+      "kid_opening": "Players found a way to score without exploring space. Now everyone does it. Would you keep the move?",
+      "try_it": "Invent a paper space mission with a scoring rule, deliberately exploit it, then repair the rule without banning every clever strategy."
+    }
+  },
+  "LA022": {
+    "games": {
+      "title": "Two Players, One Trail",
+      "situation": "In a building game, two trails of footprints head toward the same hidden room. A player says this proves two others were secretly working together. The game has no record of when each trail was made.",
+      "question": "What can the trails tell us, and what would we need to know before accusing the players?",
+      "kid_opening": "Two trails in a game lead to a secret room. Someone says that proves the players worked together. What do the tracks tell you?",
+      "twist": "Another player says the same trails prove one player was following the other without permission.",
+      "try_it": "Draw two player routes that leave the same visible trails but come from different events. Give a partner only the trails to interpret."
+    }
+  },
+  "LA031": {
+    "games": {
+      "title": "One Battery Left in the Exploration Game",
+      "situation": "In your exploration game, a robot has enough battery to examine one strange rock or upload its route map for the next player. The rock could reveal a secret; the map would help the next player avoid difficult ground.",
+      "question": "What should your robot spend its last battery on?",
+      "kid_opening": "Your game robot can use its last bit of power to check a strange rock or send the map to the next player. Which?",
+      "try_it": "Make a ten-token battery meter for the game. Compare spending it on discoveries, mapping, or a mix, and name what the next player would still not know."
+    }
+  },
+  "LA042": {
+    "stories": {
+      "title": "The Comic Helper That Takes Over",
+      "situation": "A fictional comic-making tool can finish a panel from one rough line. Its panels look polished. Some children enjoy making longer comics; others say the tool keeps choosing expressions and actions that change their story.",
+      "question": "Which parts of the comic should the helper draw, and which decisions should stay with its creator?",
+      "kid_opening": "A tool can finish your comic panel from one line, but it might change the story. Which decisions would you keep for yourself?",
+      "try_it": "Sketch three comic-helper buttons. Let each assist with a different task while leaving the character's important choices to the author."
+    }
+  },
+  "LA051": {
+    "space": {
+      "title": "The Captain's Missing Mission Page",
+      "situation": "In an invented space adventure, a captain leaves the crew's camp during a dust storm. A missing log page might show that the captain went for help or ran away. A publisher wants a cover calling the captain a villain.",
+      "question": "What can a reader reasonably say before the mission page is found?",
+      "kid_opening": "A captain left the crew in a dust storm. The page that says why is missing. Would you call the captain a villain?",
+      "try_it": "Write two short mission-log pages that fit the captain leaving camp but support different motives."
+    }
+  },
+  "LA071": {
+    "animals": {
+      "title": "The Dinosaur Answer With Three References",
+      "situation": "You ask an AI a dinosaur question. In this imagined case, it gives a confident answer with three websites. Two sites copied the first, and the first gives no evidence for its claim. The actual answer is still unknown.",
+      "question": "What would make you more confident in this dinosaur answer?",
+      "kid_opening": "An AI gives you three websites about dinosaurs. Two copied the first, and the first shows no proof. What would you check next?",
+      "try_it": "Draw a dinosaur-research source tree. Mark copied claims separately from independent observations and choose what to investigate next."
+    }
+  }
+}

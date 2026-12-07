@@ -1,0 +1,173 @@
+[
+  {
+    "id": "001",
+    "sources": [
+      {
+        "publisher": "NASA StarChild",
+        "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/parallax.html"
+      }
+    ],
+    "en": {
+      "title": "The thumb that jumps",
+      "aim": "Work out how looking from two places can make a still object seem to move.",
+      "opening": "My thumb is in front of the door. If I wink first one eye and then the other, which one moves?",
+      "explore": "Picture the view from each eye or try it from your seat. Put a near thumb and a distant doorframe into the same account. Then picture the thumb much farther away.",
+      "branches": [
+        [
+          "The thumb really moved",
+          "Could I keep it resting on the table and still get two different views?"
+        ],
+        [
+          "Changing eyes explains the jump",
+          "If I hold my thumb farther away, do you expect a bigger jump or a smaller one? Why?"
+        ]
+      ],
+      "finish": "Give a photographer two instructions for making a stationary object look as though it shifted.",
+      "readings": [
+        [
+          "Two views, one object",
+          "Each eye views the thumb along a different line against the distant background. A nearby object's apparent shift is larger than a distant object's for the same sideways change in viewpoint. Astronomers use this geometry to estimate distances.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "움직이지 않은 엄지가 왜 옆으로 뛸까?",
+      "aim": "보는 자리가 달라지면 가만있는 물체도 다른 곳에 보일 수 있음을 알아봄.",
+      "opening": "문 앞에 엄지를 세워 봐. 한쪽 눈씩 번갈아 감으면 엄지가 움직일까, 문이 움직일까?",
+      "explore": "앉은 자리에서 해 보거나 두 눈에 각각 어떻게 보일지 상상해 봄. 엄지와 뒤쪽 문틀을 함께 설명한 뒤 엄지를 멀리 하면 어떨지 생각해 봄.",
+      "branches": [
+        [
+          "엄지가 움직였다고 하면",
+          "엄지를 책상에 딱 붙여도 눈을 바꾸면 달라질까?"
+        ],
+        [
+          "눈을 바꿔서 그렇다고 하면",
+          "이번엔 팔을 쭉 뻗으면 엄지가 더 멀리 뛸까, 덜 뛸까?"
+        ]
+      ],
+      "finish": "움직이지 않는 물건이 옆으로 옮겨 간 것처럼 찍는 법을 사진가에게 알려주며 마침.",
+      "readings": [
+        [
+          "두 자리에서 본 같은 물건",
+          "두 눈에서 엄지를 지나 문틀까지 가는 선이 서로 다름. 보는 자리를 같은 만큼 옮겨도 가까운 물체일수록 배경을 기준으로 더 크게 움직여 보임. 천문학에서도 이 원리로 가까운 별까지의 거리를 잼.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "002",
+    "sources": [
+      {
+        "publisher": "University of Illinois Physics Van",
+        "url": "https://van.physics.illinois.edu/ask/listing/44029"
+      }
+    ],
+    "en": {
+      "title": "Which spoon would melt an ice chip first?",
+      "aim": "Separate how cold something feels from the temperature it has.",
+      "opening": "A metal spoon and a wooden spoon sat together all night. The metal feels colder. Which one would you put an ice chip on to melt it faster?",
+      "explore": "Follow the heat twice. First put an imaginary warm finger on each spoon. Then put a colder ice chip there. Ask what has changed about the direction heat travels.",
+      "branches": [
+        [
+          "Metal must be colder",
+          "If we left a thermometer on each overnight, what do you expect it to read?"
+        ],
+        [
+          "The metal should melt ice faster",
+          "How can the same spoon cool my finger and warm the ice?"
+        ]
+      ],
+      "finish": "Choose an observation that could distinguish colder material from faster heat transfer.",
+      "readings": [
+        [
+          "Touch senses a change",
+          "Left in the same room long enough, the spoons can be at the same temperature. Metal generally conducts heat faster than wood. Heat goes from the warmer finger into the spoon, and from a room-temperature spoon into colder ice. Size and contact matter in a real comparison.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "차갑게 느껴지는 숟가락이 얼음을 더 빨리 녹일까?",
+      "aim": "손에 차갑게 느껴지는 정도와 물체의 온도를 구별해 봄.",
+      "opening": "쇠숟가락이랑 나무 숟가락을 식탁에 밤새 뒀어. 쇠가 더 차갑게 느껴져. 얼음 조각을 빨리 녹이려면 어디에 올릴래?",
+      "explore": "따뜻한 손가락을 댈 때와 차가운 얼음을 올릴 때를 나눠 봄. 두 장면에서 열이 어디서 어디로 갈지 짚어 봄.",
+      "branches": [
+        [
+          "쇠가 더 차갑다고 하면",
+          "밤새 두 숟가락에 온도계를 대 두면 아침에 뭐라고 나올까?"
+        ],
+        [
+          "쇠에서 빨리 녹는다고 하면",
+          "어떻게 같은 숟가락이 손은 식히고 얼음은 데울 수 있지?"
+        ]
+      ],
+      "finish": "온도가 다르다는 설명과 열이 더 빨리 옮겨 간다는 설명을 가려낼 관찰 하나를 골라 봄.",
+      "readings": [
+        [
+          "손끝이 느끼는 변화",
+          "같은 방에 오래 두면 두 숟가락의 온도는 같아질 수 있음. 쇠는 보통 나무보다 열을 빨리 전달함. 열은 따뜻한 손에서 숟가락으로, 실온의 숟가락에서 더 차가운 얼음으로 감. 실제로 비교할 때는 크기와 닿는 면적도 영향을 줌.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "003",
+    "sources": [
+      {
+        "publisher": "American Chemical Society",
+        "url": "https://www.acs.org/education/whatischemistry/adventures-in-chemistry/experiments/condenstation-station.html"
+      }
+    ],
+    "en": {
+      "title": "Where did the water outside the can come from?",
+      "aim": "Use a case with no drink inside to work out where droplets come from.",
+      "opening": "You wipe a cold soda can dry. A minute later it's wet again. Where was that water a minute ago?",
+      "explore": "Let the child defend a leak, a spill, or the air. Imagine a cold solid metal block alongside an unopened can, and then a warm can. Decide which result each explanation predicts.",
+      "branches": [
+        [
+          "Water leaked through",
+          "What would your idea predict on a cold solid block with nothing inside?"
+        ],
+        [
+          "The water came from the air",
+          "Why doesn't an ordinary warm can sitting right beside it get just as wet?"
+        ]
+      ],
+      "finish": "Choose one of the imaginary objects and describe what finding drops on it would tell you.",
+      "readings": [
+        [
+          "Water in the air",
+          "Air carries invisible water vapor. When sufficiently moist air meets a surface cold enough, vapor condenses into liquid. Droplets on the outside can appear even when nothing liquid is stored inside.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "캔 겉의 물방울은 어디서 왔을까?",
+      "aim": "음료가 전혀 없는 경우까지 떠올려 물방울의 출처를 가려 봄.",
+      "opening": "찬 음료수 캔을 닦았는데 잠깐 뒤에 또 젖었어. 그 물은 조금 전엔 어디 있었을까?",
+      "explore": "새어 나온 물, 흘린 물, 공기 중의 물이라는 생각을 들어 봄. 속이 꽉 찬 차가운 쇳덩이와 미지근한 캔에서는 각각 무슨 일이 생길지 견줘 봄.",
+      "branches": [
+        [
+          "안에서 샜다고 하면",
+          "안에 음료가 없는 찬 쇳덩이에도 물방울이 맺히면 어떻게 설명할까?"
+        ],
+        [
+          "공기에서 왔다고 하면",
+          "바로 옆에 있는 미지근한 캔은 왜 똑같이 젖지 않을까?"
+        ]
+      ],
+      "finish": "어느 물건을 보면 두 설명을 가려낼 수 있을지 하나 골라 마침.",
+      "readings": [
+        [
+          "공기 속 보이지 않는 물",
+          "공기에는 눈에 보이지 않는 수증기가 있음. 습기가 있는 공기가 충분히 차가운 표면을 만나면 수증기가 액체 물방울로 변함. 안에 액체가 없는 물건에도 일어남.",
+          0
+        ]
+      ]
+    }
+  }
+]

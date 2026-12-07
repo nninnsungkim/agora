@@ -1,0 +1,27 @@
+[Unit]
+Description=Agora family accounts and project workbench
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=agora
+Group=agora
+WorkingDirectory=/opt/agora
+EnvironmentFile=/etc/agora/accounts.env
+Environment=HOME=/var/lib/agora
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=AGORA_ACCOUNT_OPERATIONS_DB=/var/lib/agora-operations/recovery.sqlite3
+ExecStart=/opt/agora/.venv/bin/python scripts/start-account-app.py --data-dir /var/lib/agora --account-proxy-address
+StateDirectory=agora agora-operations
+StateDirectoryMode=0700
+UMask=0077
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+NoNewPrivileges=yes
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=120
+
+[Install]
+WantedBy=multi-user.target

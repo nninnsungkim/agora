@@ -1,0 +1,102 @@
+{
+  "en": {
+    "page": {
+      "educational_opportunity": "Find out how two readers can notice different things on the very same page.",
+      "opening": "If you could put a little arrow anywhere on the last page we read, where would you point it?",
+      "explore": "Go back to the spot you mentioned. Take a quiet look. Let your child choose a word or something in a picture, then pick a different detail yourself. Tell each other what caught your eye.",
+      "wrap_up": "Each of you gets one bookmark. Leave it at the detail you'd like the other person to remember. They can go in different places.",
+      "responses": [
+        {"said": "I picked that bit because it was funny.", "reply": "Show me where it starts getting funny. I want to see if I laugh in the same place."},
+        {"said": "I can't tell what's happening.", "reply": "Let's look at just one sentence or one corner of the picture. What's one thing we can tell from that?"}
+      ],
+      "routes": [
+        {"kind": "QUESTION", "opening": "What caught your eye right here?", "when": "Your child says what they think the page means.", "next": "Which little bit gave you that idea? I'll show you the bit that gave me mine.", "skip_when": "They've already picked a detail and told you why it matters."},
+        {"kind": "ACTION", "opening": "Pick a spot to cover with your finger. I'll look again.", "when": "A single word or picture detail seems to change the whole page.", "next": "With that part covered, what might I miss?", "skip_when": "They want to stay with another part or would rather close the book."}
+      ]
+    },
+    "picture": {
+      "educational_opportunity": "See what a picture can tell you on its own and what you still have to find out.",
+      "opening": "If I covered the words on this page, what would you still be able to show me?",
+      "explore": "Look only at the picture, map, or diagram you mentioned. Take turns pointing to one thing you can see. Uncover any caption or label when your child wants to check a hunch.",
+      "wrap_up": "Pick one detail the picture settled for you and one thing you'd still like to ask the person who made it.",
+      "responses": [
+        {"said": "I can tell what this is.", "reply": "Which little bit would you leave showing if you wanted me to guess it too?"},
+        {"said": "How would I know?", "reply": "Which would you try first: uncover the words or look closer at the picture?"}
+      ],
+      "routes": [
+        {"kind": "QUESTION", "opening": "What's one thing this picture shows for sure?", "when": "Your child makes a guess about the picture.", "next": "What would you still need to find out to be sure?", "skip_when": "They've already checked their guess or are following another detail."},
+        {"kind": "ACTION", "opening": "Cover the words for a second. What can you still tell?", "when": "Your child wants to check their own reading.", "next": "Uncover the words. Did they give you a name, an explanation, or another question?", "skip_when": "They have no label to compare, or want to turn the page."}
+      ]
+    },
+    "web": {
+      "title": "Charlotte’s Web: What happened in that barn?",
+      "educational_opportunity": "Discover how two people can tell different, equally faithful stories about the same page. What each reader notices shapes what someone else will hear.",
+      "opening": "Let's open the book where the words first appear. Pick one thing you'd want me to see. I'll pick mine. Ready to point?",
+      "explore": "Choose quietly before either of you points. Show each other the spot and say why it caught your eye. Give your own reading, even if you both chose the same detail. If you wonder what difference the web makes, try the chalk question.",
+      "wrap_up": "Imagine telling someone who missed it. Each of you gets one sentence about what you saw in the barn. If your stories differ, show each other the detail you kept. If they match or you want to read on, turn the page.",
+      "responses": [
+        {"said": "The pig catches your child's eye", "reply": "What on this page made you want to see Wilbur? Let me show you where I stopped."},
+        {"said": "The writing in the web gets you talking", "reply": "Suppose I chalked those very same words on the gate. What would still be worth telling someone?"},
+        {"said": "You both picked the same spot", "reply": "Let me tell you why I picked it. Was it the same thing for you?"}
+      ],
+      "routes": [
+        {"kind": "QUESTION", "opening": "Say those same words were chalked on the gate. Would you come home with the same story?", "when": "You're wondering whether the surprise is in the words or in where they appear.", "next": "Look back at the real page. Is there something the chalk version leaves out that matters to you?", "skip_when": "You've already compared what was written with who could have written it, or something else on the page interests your child."},
+        {"kind": "ACTION", "opening": "Pick the one detail you'd keep if you had just one sentence. I'll pick mine too.", "when": "You have enough of your own ideas to tell someone about the scene.", "next": "I left part of the scene out of my story. What would someone miss if they only heard mine?", "skip_when": "You've already heard both accounts or either reader wants to turn the page."}
+      ]
+    },
+    "readings": {
+      "page": {"title": "A detail and a hunch", "text": "Put what you see beside what you think it means. A reader can point to a word, a drawing, a label, or an empty space. Let your child show you their clue before you offer yours."},
+      "web": {"title": "The message and its maker", "text": "The first words woven into the web describe Wilbur. The web itself gives a visitor another reason to stop. You can explore that difference using only the scene you've read."}
+    }
+  },
+  "ko": {
+    "page": {
+      "educational_opportunity": "같은 쪽을 읽은 두 사람이 무엇을 눈여겨봤는지 나눠 봐요.",
+      "opening": "방금 읽은 쪽에 작은 화살표를 하나 붙일 수 있다면 넌 어디에 붙일래?",
+      "explore": "말씀하신 대목을 다시 펴 보세요. 아이가 글 한 마디나 그림 한쪽을 고르면 부모도 눈길이 간 곳 하나를 짚어 보세요. 서로 다른 곳을 골랐다면 뭐가 눈에 들어왔는지 들어 보세요.",
+      "wrap_up": "책갈피가 하나씩 있다고 해 보세요. 상대가 기억해 줬으면 하는 곳을 각자 짚어 보고 책을 덮어도 좋아요.",
+      "responses": [
+        {"said": "여기가 웃겨.", "reply": "어디서부터 웃겼어? 나도 거기서부터 다시 볼래."},
+        {"said": "무슨 내용인지 모르겠어.", "reply": "그럼 딱 한 줄만, 아니면 그림 한쪽만 볼까? 여기서 확실히 알 수 있는 건 뭐가 있어?"}
+      ],
+      "routes": [
+        {"kind": "QUESTION", "opening": "여기서 넌 어디가 눈에 들어왔어?", "when": "아이가 읽은 대목을 자기 식으로 풀이하면", "next": "어디 보고 그런 생각이 들었어? 나는 여기 보고 다른 생각을 했어.", "skip_when": "아이가 이미 자기가 고른 부분과 그 이유까지 짚었을 때"},
+        {"kind": "ACTION", "opening": "한 군데만 손가락으로 가려 줘. 내가 다시 볼게.", "when": "글 한 마디나 그림 한쪽 때문에 다르게 보인다고 하면", "next": "여길 가리니까 내가 뭘 놓치게 될까?", "skip_when": "아이가 다른 데를 더 보고 싶어 하거나 책을 덮고 싶어 할 때"}
+      ]
+    },
+    "picture": {
+      "educational_opportunity": "그림에서 바로 볼 수 있는 것과 조금 더 알아봐야 하는 것을 구분해 봐요.",
+      "opening": "여기 적힌 글을 가려도 나한테 보여줄 수 있는 게 뭐가 있어?",
+      "explore": "말씀하신 사진이나 지도를 같이 보세요. 눈에 들어온 걸 하나씩 손가락으로 짚어 보세요. 아이가 짐작한 걸 확인하고 싶어 할 때 그림에 붙은 설명을 읽어 주세요.",
+      "wrap_up": "그림 덕분에 알게 된 것 하나, 그림을 그리거나 사진을 찍은 사람에게 묻고 싶은 것 하나를 골라 보세요.",
+      "responses": [
+        {"said": "뭔지 알 것 같아.", "reply": "나한테도 맞혀 보라고 하면 어디만 남겨 두고 가릴래?"},
+        {"said": "그림만 보고 어떻게 알아?", "reply": "설명을 먼저 볼까, 궁금한 부분을 좀 더 들여다볼까?"}
+      ],
+      "routes": [
+        {"kind": "QUESTION", "opening": "이 그림에서 확실하게 보이는 건 뭐야?", "when": "아이가 그림을 보고 짐작한 걸 말하면", "next": "네 짐작이 맞는지 알려면 뭘 더 알아봐야 할까?", "skip_when": "이미 확인해 봤거나 다른 부분이 눈에 들어왔을 때"},
+        {"kind": "ACTION", "opening": "글을 잠깐 가려 봐. 그래도 알 수 있는 게 있어?", "when": "자기 생각과 그림 설명을 비교하고 싶어 하면", "next": "글을 다시 보니 뭐가 달라졌어? 이름을 알게 됐어, 아니면 더 궁금해졌어?", "skip_when": "비교할 글이 없거나 아이가 다음 장을 보고 싶어 할 때"}
+      ]
+    },
+    "web": {
+      "title": "샬롯의 거미줄 · 헛간에서 뭘 봤어?",
+      "educational_opportunity": "둘 다 책에 있는 그대로 말해도 이야기는 달라질 수 있어요. 어느 대목에 눈이 갔는지에 따라 듣는 사람이 무엇을 알게 되는지 살펴봐요.",
+      "opening": "거미줄에 처음 글씨가 나온 쪽, 다시 펴 볼까? 여기서 나한테 꼭 보여 주고 싶은 데를 하나 골라 봐. 나도 고를게. 같이 짚어 볼까?",
+      "explore": "둘 다 고를 때까지 잠깐 기다렸다가 각자 어디에 눈길이 갔는지 짚어 보세요. 부모도 자기 생각을 들려주세요. 같은 곳을 골랐어도 이유는 다를 수 있어요. 글씨가 하필 거미줄에 있다는 게 이야깃거리가 되면 분필로 쓴 경우를 상상해 보세요.",
+      "wrap_up": "헛간에 못 온 사람한테 방금 본 걸 한마디씩 들려주세요. 두 이야기가 다르면 각자 책에서 어느 대목을 골라 말했는지 짚어 보세요. 둘의 이야기가 같거나 다음 장이 더 궁금하다면 그대로 책을 읽어도 좋아요.",
+      "responses": [
+        {"said": "아이가 윌버부터 보러 간다면", "reply": "어디를 보고 윌버가 궁금해졌어? 내가 눈여겨본 데도 보여 줄게."},
+        {"said": "거미줄에 글씨가 있다는 데 관심이 간다면", "reply": "내가 돼지우리 문에 분필로 똑같은 말을 써 놨다면 어땠을까? 집에 가서도 꼭 해 주고 싶은 얘기가 있을까?"},
+        {"said": "둘이 같은 곳을 짚었다면", "reply": "나는 왜 여길 골랐는지 얘기해 줄게. 너도 그래서 골랐어?"}
+      ],
+      "routes": [
+        {"kind": "QUESTION", "opening": "돼지우리 문에 분필로 같은 말을 써 놨다면 집에 가서도 똑같은 얘기를 할까?", "when": "글에 쓰인 말이 놀라운지, 거미줄에 썼다는 게 놀라운지 궁금해질 때", "next": "책을 다시 보자. 분필로 썼다고 하니까 이 장면에서 뭐가 빠진 것 같아?", "skip_when": "누가 어디에 쓴 말인지 이미 짚었거나 아이가 같은 쪽의 다른 대목을 더 보고 싶을 때"},
+        {"kind": "ACTION", "opening": "한마디만 할 수 있다면 뭘 빼놓고 싶지 않아? 나도 하나 고를게.", "when": "헛간에서 본 일을 각자 자기 말로 들려줄 만할 때", "next": "내 얘기만 들으면 헛간에서 무슨 일이 있었는지 뭘 모를까?", "skip_when": "이미 둘의 이야기를 다 들었거나 다음 장을 읽고 싶을 때"}
+      ]
+    },
+    "readings": {
+      "page": {"title": "책에서 본 것과 내가 짐작한 것", "text": "아이와 부모가 같은 글 한 줄이나 그림을 보고도 다른 생각을 할 수 있어요. 무엇을 보고 그렇게 생각했는지 한 군데씩 짚어 보세요. 도감이라면 사진에 붙은 이름이나 그림의 빈자리도 좋은 단서예요."},
+      "web": {"title": "글에 나온 건 윌버, 글을 쓴 건 샬롯", "text": "처음 거미줄에 적힌 말은 윌버를 가리켜요. 한편 글씨가 거미줄에 있다는 사실만으로도 발길이 멈출 만해요. 이 두 가지 중 무엇이 더 놀라운지는 지금 읽은 장면 안에서 충분히 이야기할 수 있어요."}
+    }
+  }
+}

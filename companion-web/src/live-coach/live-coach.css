@@ -1,0 +1,240 @@
+@import '../sds/sds.css';
+
+:host {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  container-type: inline-size;
+}
+
+.lc-layout {
+  /* Match the host palette inside the live workspace. */
+  --font-family-body: var(--ag-font);
+  --font-family-heading: var(--ag-font);
+  --color-text-primary: var(--ag-ink);
+  --color-text-secondary: var(--ag-muted);
+  --color-text-accent: var(--ag-accent);
+  --color-border: var(--ag-line);
+  --color-background-muted: var(--ag-wash);
+  --lc-pane: var(--ag-surface, var(--ag-glass-solid));
+  --lc-center: var(--ag-surface-focus, var(--ag-glass-solid));
+  --lc-edge: var(--ag-rim);
+  --lc-panel-radius: var(--ag-panel-radius, 1.35rem);
+  display: grid;
+  grid-template-columns: minmax(0, 24fr) minmax(0, 46fr) minmax(0, 30fr);
+  gap: clamp(var(--spacing-2), 1.2cqi, var(--spacing-4));
+  height: clamp(26rem, 70dvh, 50rem);
+  font-family: var(--ag-font);
+  color: var(--ag-ink);
+  overflow-wrap: anywhere;
+}
+
+:host(:lang(ko)) .lc-layout {
+  word-break: keep-all;
+}
+:host(:lang(ko)) :is(.lc-opening-lead, .lc-layout h2) {
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+
+.lc-layout > * {
+  min-width: 0;
+  min-height: 0;
+  padding: clamp(var(--spacing-3), 1.8cqi, var(--spacing-6));
+  background: var(--lc-pane);
+  border: thin solid var(--lc-edge);
+  border-radius: var(--lc-panel-radius);
+  box-shadow: var(--ag-shadow);
+}
+
+.lc-without-chat {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+}
+
+/* A single stationary blur behind the reading pane. The streaming transcript
+   and private chat only paint translucent colors while they update and scroll. */
+@supports (backdrop-filter: blur(1px)) {
+  .lc-layout > .lc-center { backdrop-filter: var(--ag-blur); }
+}
+
+.lc-layout h2 {
+  margin: 0;
+  color: var(--ag-ink);
+  font: 640 1.125rem/1.3 var(--ag-font);
+  letter-spacing: -.028em;
+}
+.lc-panel-title { color: var(--ag-accent); }
+.lc-layout p { margin: 0; }
+.lc-flow, .lc-guidance, .lc-knowledge { overflow-y: auto; overscroll-behavior: contain; }
+.lc-open-question {
+  margin-top: var(--spacing-4);
+  padding: var(--spacing-3);
+  border-inline-start: .175rem solid var(--ag-accent);
+  border-radius: 0 var(--radius-container) var(--radius-container) 0;
+  background: var(--ag-glass-solid);
+}
+.lc-center {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  background: var(--lc-center);
+}
+.lc-guidance { flex: 1; min-height: 0; scrollbar-gutter: stable; }
+.lc-plan-routes {
+  min-height: 0;
+  max-height: 35%;
+  flex: 0 1 auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-top: thin solid var(--ag-line);
+}
+.lc-plan-routes summary { cursor: pointer; color: var(--ag-accent); padding-block: var(--spacing-2); }
+.lc-plan-route {
+  padding: var(--spacing-3);
+  border: thin solid var(--ag-line);
+  border-radius: var(--radius-container);
+}
+.lc-plan-route h3 { margin-bottom: var(--spacing-2); }
+.lc-opening { padding-block: var(--spacing-1) var(--spacing-4); }
+.lc-opening h2 { color: var(--ag-accent); font-size: .95rem; }
+.lc-opening .lc-opening-lead {
+  margin-top: var(--spacing-3);
+  font-size: clamp(1.38rem, 2.25cqi, 2rem);
+  line-height: 1.26;
+  font-weight: 600;
+  letter-spacing: -.035em;
+  text-wrap: pretty;
+}
+.lc-first-words {
+  padding: clamp(var(--spacing-4), 3cqi, var(--spacing-8));
+  border: thin solid var(--ag-line);
+  border-radius: var(--lc-panel-radius);
+  background: var(--lc-center);
+  box-shadow: var(--ag-shadow);
+}
+.lc-first-words .lc-opening-lead {
+  margin-block: var(--spacing-3) var(--spacing-4);
+  font-size: clamp(1.45rem, 3cqi, 2.2rem);
+}
+.lc-suggestion-intro { padding-inline: var(--spacing-1); }
+.lc-suggestion-intro h2 { font-size: 1.1rem; }
+.lc-listening-cue {
+  padding: var(--spacing-4);
+  border-inline-start: thin solid var(--ag-line);
+}
+.lc-opening-next {
+  margin-top: var(--spacing-5);
+  padding-top: var(--spacing-4);
+  border-top: thin solid var(--ag-line);
+}
+.lc-knowledge {
+  flex: 0 1 auto;
+  max-height: 40%;
+  background: var(--ag-surface-inset, var(--ag-glass-solid));
+  border: thin solid var(--ag-line);
+  border-radius: var(--ag-inset-radius, var(--radius-container));
+  padding: var(--spacing-4);
+}
+.lc-knowledge .lc-panel-title { margin-bottom: var(--spacing-3); }
+.lc-knowledge .lc-panel-title h2 { font-size: 1rem; }
+.lc-knowledge a { color: var(--ag-accent); text-underline-offset: .16em; }
+.lc-reference { padding-block: var(--spacing-4); border-block-start: thin solid var(--ag-line); }
+.lc-reference h3 { margin: 0 0 var(--spacing-2); font: 620 1.12rem/1.38 var(--ag-font); }
+.lc-reference p { margin-block-end: var(--spacing-2); line-height: 1.6; }
+.lc-reference a, .lc-source-list a { font-size: .88rem; }
+.lc-source-list { margin-block: var(--spacing-3); }
+.lc-layout.lc-inquiry {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  height: auto;
+  align-items: start;
+}
+.lc-inquiry > .lc-guidance {
+  grid-column: 1;
+  padding: 0; background: none; border: 0; box-shadow: none; backdrop-filter: none;
+  max-height: none; overflow: visible;
+}
+.lc-inquiry > .lc-session-reference {
+  grid-column: 2;
+  position: sticky;
+  inset-block-start: var(--spacing-4);
+  max-height: 80dvh;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
+.lc-session-plan .lc-first-words { padding: 0; border: 0; background: transparent; margin: 0; box-shadow: none; }
+.lc-session-plan .lc-opening-lead { font-size: 1.125rem; margin-block: var(--spacing-1); }
+.lc-session-plan h3 { margin: 0 0 var(--spacing-1); }
+.lc-session-plan summary { cursor: pointer; color: var(--ag-accent); }
+.lc-plan-clock { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lc-session-reference > .lc-knowledge { padding-block-start: var(--spacing-3); border-block-start: thin solid var(--ag-line); }
+.lc-inquiry > .lc-session-tools {
+  grid-column: 1 / -1;
+  padding: 0; border: 0; background: none; box-shadow: none;
+}
+.lc-optional-chat > summary { cursor: pointer; color: var(--ag-accent); padding: var(--spacing-2) 0; }
+.lc-optional-chat > .lc-chat { max-width: 44rem; height: 23rem; }
+.lc-chat { display: flex; flex-direction: column; overflow: hidden; }
+.lc-chat > .lc-panel-title { margin-bottom: var(--spacing-1); }
+.lc-chat > :last-child { flex: 1; min-height: 0; margin-top: var(--spacing-3); }
+.lc-chat-body { display: flex; flex-direction: column; gap: var(--spacing-3); }
+.lc-chat-log { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.lc-chat-status { font-size: .875rem; color: var(--ag-muted); }
+.lc-chat-status:empty { margin: 0; }
+.lc-chat p { white-space: pre-wrap; }
+.lc-composer { --focus-outline-color: var(--ag-accent); }
+.lc-composer > button {
+  align-self: start;
+  height: auto;
+  min-height: 2.25rem;
+  padding-inline: var(--spacing-3);
+  border: thin solid var(--ag-line);
+  background: var(--ag-glass-solid);
+  color: var(--ag-accent);
+}
+.lc-composer > button:hover { background: var(--ag-wash); }
+.lc-layout :is(button, a):focus-visible {
+  outline: .125rem solid var(--ag-accent);
+  outline-offset: .125rem;
+}
+
+/* Keep the live question readable when there is only room for two columns. */
+@container (44rem < width <= 56rem) {
+  .lc-layout:not(.lc-without-chat):not(.lc-inquiry) {
+    grid-template-columns: minmax(0,1fr) minmax(0,2fr);
+    grid-template-rows: clamp(24rem, 65dvh, 38rem) 20rem;
+    height: auto;
+  }
+  .lc-chat { grid-column: 1 / -1; }
+}
+@container (max-width: 44rem) {
+  .lc-layout { display: flex; flex-direction: column; height: auto; overflow: visible; }
+  .lc-center { order: -1; }
+  .lc-guidance { max-height: 52dvh; }
+  .lc-knowledge { max-height: 30dvh; }
+  .lc-flow { max-height: 70dvh; }
+  .lc-chat { height: clamp(24rem, 65dvh, 34rem); }
+  .lc-layout.lc-inquiry { display: flex; align-items: stretch; }
+  .lc-inquiry > .lc-session-reference { display: contents; }
+  .lc-session-reference > :is(.lc-session-plan, .lc-knowledge) {
+    padding: var(--spacing-4);
+    background: var(--lc-pane);
+    border: thin solid var(--lc-edge);
+    border-radius: var(--lc-panel-radius);
+    box-shadow: var(--ag-shadow);
+  }
+  .lc-session-reference > .lc-session-plan { order: -2; }
+  .lc-card-first > .lc-guidance { order: -3; max-height: none; overflow: visible; }
+  .lc-card-first .lc-opening-wide { display: none; }
+  .lc-session-reference > .lc-knowledge { max-height: none; }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .lc-layout { --lc-edge: var(--ag-line); }
+  .lc-center { backdrop-filter: none; }
+}
+@media (forced-colors: active) {
+  .lc-layout { --lc-pane: Canvas; --lc-center: Canvas; --lc-edge: CanvasText; }
+  .lc-layout > * { box-shadow: none; backdrop-filter: none; }
+  .lc-composer { --focus-outline-color: Highlight; }
+  .lc-layout :is(button, a):focus-visible { outline-color: Highlight; }
+}

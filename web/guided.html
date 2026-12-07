@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Agora · Guided diagnostics</title>
+<link rel="icon" href="/agora-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/guided.css">
+  <script src="/guided.js" defer></script>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Agora · Development</p>
+  <h1>Follow the conversation data.</h1>
+  <p class="lede">Inspect transcript revisions, role attribution, recorded context, and coaching decisions. Synthetic text events let you check the pipeline while microphone trials are paused.</p>
+  <p id="error" class="error" role="alert" hidden></p>
+  <form id="connect" class="panel">
+    <label for="key">Development connection key</label>
+    <input id="key" type="password" autocomplete="off" required>
+    <p class="hint">Use AGORA_EXPERIMENT_TOKEN from the server process. The key stays in this page's memory.</p>
+    <label for="topic">Session topic</label>
+    <textarea id="topic" maxlength="500" rows="2" required>What gives money its value?</textarea>
+    <label class="review-check"><input id="consent" type="checkbox" required> I will enter synthetic development text. This session does not capture audio.</label>
+    <div class="actions">
+      <button class="primary" type="submit">Start synthetic text session</button>
+      <button id="inspect" type="button" class="secondary">Inspect active session</button>
+    </div>
+  </form>
+  <section id="session" hidden>
+    <div class="panel">
+      <h2>Session</h2>
+      <p id="status"></p>
+      <div class="actions">
+        <button id="refresh" class="secondary">Refresh</button>
+        <button id="end" class="secondary">End and clear session text</button>
+      </div>
+    </div>
+    <form id="event-form" class="panel">
+      <h2>Synthetic transcript event</h2>
+      <p class="hint">Each update uses the same turn ID and the next revision. Select a recorded turn to correct it. Declared confidence is test input, not a measured recognition score.</p>
+      <label for="turn-id">Turn ID</label><input id="turn-id" maxlength="100" required>
+      <label for="revision">Revision</label><input id="revision" type="number" min="1" max="10000" value="1" required>
+      <label for="event-type">Event type</label>
+      <select id="event-type">
+        <option>TRANSCRIPT_PARTIAL</option><option>TRANSCRIPT_FINAL</option>
+        <option>TRANSCRIPT_CORRECTED</option><option>SPEAKER_REASSIGNED</option>
+      </select>
+      <label for="text">Transcript</label><textarea id="text" maxlength="4000" rows="3" required></textarea>
+      <label for="role">Role</label>
+      <select id="role"><option>UNKNOWN</option><option>PARENT</option><option>CHILD</option><option>OTHER</option></select>
+      <label for="speaker-id">Session-scoped speaker ID, optional</label><input id="speaker-id" maxlength="100">
+      <label for="confidence">Declared test ASR confidence, 0–1</label><input id="confidence" type="number" min="0" max="1" step="0.01" value="0.95" required>
+      <label for="start-ms">Synthetic start time, milliseconds</label><input id="start-ms" type="number" min="0" value="0" required>
+      <label for="end-ms">Synthetic end time, milliseconds</label><input id="end-ms" type="number" min="0" value="0" required>
+      <div class="actions"><button class="primary" type="submit">Apply event</button><button id="new-turn" type="button" class="secondary">New turn</button></div>
+    </form>
+    <section class="panel"><h2>Parent coaching preview</h2><p id="coach-preview"></p><p class="hint">This browser preview confirms rendering, not reading or educational value. No iPhone latency is measured.</p></section>
+    <section class="panel"><h2>Current turns</h2><div id="turns"></div></section>
+    <details class="panel" open><summary>Recorded context and source turn IDs</summary><pre id="context"></pre></details>
+    <details class="panel" open><summary>Last coaching decision and reasons</summary><pre id="decision"></pre></details>
+    <details class="panel"><summary>Transcript and correction event history</summary><pre id="history"></pre></details>
+    <details class="panel"><summary>Audio processing and retention</summary><pre id="audio"></pre></details>
+    <p class="hint">Semantic question/hypothesis relationships are still under development. State is held in session memory and cleared on end. Voice-role detection and physical memory erasure have not been verified.</p>
+  </section>
+  <p><a href="/event-schema" target="_blank" rel="noopener">Open the provider-neutral event schema</a></p>
+</main>
+</body>
+</html>

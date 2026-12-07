@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Agora · 사람 검토</title>
+<link rel="icon" href="/agora-icon.svg" type="image/svg+xml">
+<style>
+[hidden]{display:none!important}body{font:16px/1.6 system-ui,sans-serif;background:#f5f3ed;color:#24352c;margin:0}main{max-width:1240px;margin:auto;padding:18px 24px}h1{font-size:25px;margin:0 0 5px}h2{font-size:19px;margin:0 0 10px}p{margin:8px 0}section{background:white;padding:20px;border-radius:10px;margin:12px 0}button,select,input,textarea{font:inherit;padding:8px;max-width:100%;box-sizing:border-box}button{cursor:pointer;background:#244e3e;color:white;border:0;border-radius:6px}button:disabled{opacity:.45}textarea{width:100%;min-height:80px}label{display:block;margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.turn{padding:11px;border-left:3px solid #ddd;margin:9px 0;white-space:pre-wrap}.evidence{background:#eaf2d9;border-color:#68934d}.muted{color:#59675e;font-size:14px}.warning{color:#8a3928}.columns{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.guidance{font-size:18px;padding:15px;background:#edf4e9;white-space:pre-wrap}.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}.settings{margin:10px 0}.settings label{display:inline-flex;gap:10px;align-items:center;margin:8px 18px 0 0}.settings input{width:170px}#message:empty{display:none}#message{color:#8a3928}#questions select{display:block;margin-top:5px;width:100%}.static-case{margin:14px 0;border-top:1px solid #cbd5cb;padding-top:12px}.static-case>summary{font-weight:700;cursor:pointer}.source-note{margin-bottom:12px}.source-note details{font-size:14px}#static-review{background:transparent;padding:0}@media(max-width:760px){.columns{grid-template-columns:1fr}main{padding:12px}.toolbar{gap:7px}.settings label{display:flex}}
+</style></head><body><main>
+<header class="source-note"><h1>Agora · 대화와 코칭 검토</h1>
+<p class="muted">기록된 실제 모델 응답 · 영어 작성 대화 · 이 검토 파일은 미평가 상태에서 시작합니다</p>
+<details><summary>자료와 저장 방식 안내</summary><p>각 원본 보고서의 실행 시점·설정에 따른 자료입니다. 실제 가족 대화·음성·교육 효과의 검증과 구별합니다. 이 화면은 통신이나 자동 저장 없이 동작합니다. 완료 후 내보내세요. 닫거나 새로고침하면 내보내지 않은 입력은 사라집니다.</p></details></header>
+<div id="review-app" hidden>
+<nav class="toolbar" aria-label="사례 이동"><button id="prev">이전</button><strong id="progress"></strong><button id="next">다음</button><button id="download">검토 결과 내보내기</button></nav>
+<details id="reviewer-settings" class="settings"><summary>검토자 설정 — 의견을 완료할 때 입력</summary>
+<label>이름 또는 별칭 <input id="reviewer" maxlength="80" autocomplete="off"></label>
+<label>검토 관점 <select id="reviewer-role"><option value="">선택</option><option value="PARENT">부모</option><option value="EDUCATOR">교육 전문가</option><option value="FOUNDER">창업자</option><option value="OTHER_HUMAN">기타 사람 검토자</option></select></label></details>
+<p id="message" role="status"></p>
+<div class="columns"><section><h2>부모·아이 대화</h2><p id="topic" class="muted"></p><div id="conversation"></div><details><summary>이전에 발행한 코칭</summary><pre id="history"></pre></details></section>
+<section><h2>실제 모델 응답</h2><p id="decision" class="muted"></p><div id="guidance" class="guidance"></div><p id="error" class="warning"></p>
+<details><summary>원본 출력·실행 출처·제공된 가족 맥락과 지식</summary><pre id="raw"></pre></details>
+<h2 style="margin-top:20px">이 코칭을 어떻게 보셨나요?</h2><div id="questions"></div><label>구체적인 이유 또는 더 나은 제안<textarea id="comment" maxlength="4000"></textarea></label><button id="complete">이 판단 검토 완료</button><p id="row-status"></p>
+</section></div>
+<p class="muted">강조한 발언은 모델이 인용한 근거입니다. 실제로 설명을 뒷받침하는지 확인해 주세요.</p>
+</div>
+<section id="static-review"><!--STATIC_REVIEW--></section>
+</main><script id="review-data" type="application/json">/*REVIEW_DATA*/</script><script>/*REVIEW_SCRIPT*/</script></body></html>

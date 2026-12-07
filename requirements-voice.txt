@@ -1,0 +1,3 @@
+# Optional xAI transport: Python 3.11+. Core/text evaluation stays Python 3.10+ and dependency-free.
+# Install into the Python environment that runs Little Agora; no workspace path injection.
+websockets==17.4

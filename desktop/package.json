@@ -1,0 +1,19 @@
+{
+  "name": "agora-desktop",
+  "version": "0.2.0",
+  "description": "Agora family conversations and project studio",
+  "author": "Agora",
+  "main": "main.cjs",
+  "private": true,
+  "scripts": {
+    "build:local": "node build.cjs --local",
+    "build:release": "node build.cjs"
+  },
+  "dependencies": {
+    "electron-updater": "6.8.11"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0"
+  }
+}

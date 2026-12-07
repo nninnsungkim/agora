@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agora · Family conversations</title><link rel="icon" href="/agora-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/library.css"><script type="module" src="/library.js"></script></head>
+<body><main>
+<header><a href="/library" class="brand"><img src="/agora-icon.svg" width="32" height="32" alt="">Agora</a><p>Family conversations</p><a id="parent-account" href="/account" hidden>Parent account</a></header>
+<p id="desktop-rehearsal" class="muted" hidden></p>
+<p id="error" role="alert" tabindex="-1" hidden></p>
+<section id="connect" class="panel"><h1>Open Agora</h1><p>Opening your family space…</p><form id="connection" hidden><label>Local connection key<input id="key" type="password" autocomplete="off" required></label><button>Open family space</button></form></section>
+<section id="onboarding" class="panel" hidden>
+  <section id="onboarding-legacy"><h1>Set up your family</h1><form id="setup"><label>Your name<input id="parent-name" maxlength="100" value="Parent" required></label><label>Child's name<input id="child-name" maxlength="100" required></label><label class="consent"><input id="consent" type="checkbox" required> Keep transcripts and context from sessions we start, and use them to personalize coaching. Audio is deleted after processing. I can correct or delete records and withdraw this permission.</label><button>Create family space</button></form></section>
+  <section id="onboarding-flow" hidden></section>
+  <p id="beta-browser-support" class="muted" hidden>For this beta, open the link in Chrome or Edge on a Mac or Windows computer.</p>
+</section>
+<div id="workspace" hidden>
+<nav><button data-view="companion" hidden>Explore</button><button data-view="projects" hidden>Projects</button><button data-view="history" class="selected">Family history</button><button data-view="note">Add a note</button><button data-view="conversation">Start a conversation</button></nav>
+<form id="workbench-entry" class="actions" hidden>
+  <label><span id="workbench-child-label">Child</span><select id="workbench-child" required></select></label>
+  <button id="workbench-open" type="submit">Open workbench</button>
+  <button id="workbench-onboarding-edit" type="button" class="secondary">Parent notes</button>
+  <a id="workbench-link" target="_blank" rel="noopener noreferrer" hidden>Open in a new tab</a>
+  <button id="workbench-gallery-open" type="button">Family gallery</button>
+  <a id="workbench-gallery-link" target="_blank" rel="noopener noreferrer" hidden>Open gallery in a new tab</a>
+</form>
+<dialog id="workbench-onboarding" aria-labelledby="workbench-notes-heading"><section id="workbench-notes-root"></section></dialog>
+<section id="companion" hidden><label id="family-language-control" class="pilot-language" hidden><span>Language · 언어</span><select id="family-language" aria-label="Language · 언어"><option value="en" lang="en">English</option><option value="ko" lang="ko">한국어</option></select></label>
+  <details id="family-recording-settings" hidden>
+    <summary>Recording settings</summary>
+    <p>OpenAI processes the transcript for the features you turn on here.</p>
+    <form id="family-recording-form">
+      <label class="consent"><input id="family-recording-coach" type="checkbox"> Live coaching</label>
+      <label class="consent"><input id="family-recording-review" type="checkbox"> Review after each conversation</label>
+      <button type="submit" class="secondary">Save recording settings</button>
+      <p id="family-recording-status" role="status"></p>
+    </form>
+  </details>
+  <div id="companion-root"></div>
+  <details id="memory-inbox" class="panel" hidden><summary>Keep a question or a find</summary>
+    <label>Child<select id="memory-inbox-child"></select></label>
+    <label>What would you like to keep?<textarea id="memory-inbox-text" rows="2" maxlength="500"></textarea></label>
+    <label id="memory-photo-picker">Describe a photo<input id="memory-photo" type="file" accept="image/jpeg,image/png"></label>
+    <small>Photograph the object or page. Leave faces and names out. Only the words you save go in the notebook.</small>
+    <div class="actions"><button id="question-mic" class="secondary" type="button">Say the question</button><button id="save-memory-input" type="button">Save question</button></div>
+    <p id="memory-inbox-status" role="status"></p>
+  </details>
+  <details id="child-notebook" class="panel" hidden><summary>Child notebook</summary>
+    <label>Child<select id="notebook-child"></select></label>
+    <div id="notebook-pages"></div>
+    <p id="notebook-status" role="status"></p>
+  </details>
+</section>
+<section id="projects" hidden></section>
+<section id="history"><div class="section-heading"><h1>Family history</h1><select id="filter" aria-label="Filter by person"><option value="">Everyone</option></select></div>
+<p id="family-retention" class="muted" hidden>You can read or correct individual lines for 30 days. After that, we keep a summary and up to three short quotes. You can delete them from your family history.</p>
+<p id="vault-status" class="muted" aria-live="polite" hidden></p>
+<section id="inquiries" class="panel" aria-labelledby="inquiry-heading" hidden><h2 id="inquiry-heading">What to explore next</h2><div id="inquiry-actions"></div></section>
+<form id="search" class="search"><label class="grow">Search family history<input id="question" placeholder="When did fairness come up?" maxlength="500" required></label><button>Search</button></form><div id="search-results" aria-live="polite"></div>
+<p id="organization-status" class="muted" role="status"></p><div class="columns"><div id="timeline"></div><aside id="detail" class="panel" aria-label="Record details" tabindex="-1" hidden></aside></div>
+<div class="actions"><button id="older" class="secondary" hidden>Load older records</button><button id="export" class="secondary">Export for Obsidian</button><button id="refresh" class="secondary">Refresh history</button></div>
+</section>
+<section id="note" class="panel" hidden><h1>Add a note</h1><form id="note-form"><label>About<select id="note-person"></select></label><label>Kind of note<select id="note-kind"><option value="GROWTH_OBSERVATION">Something I noticed</option><option value="PHILOSOPHY">My approach to parenting</option><option value="PARENT_NOTE">A question, experience or idea</option></select></label><label>Your note<textarea id="note-text" rows="6" maxlength="24000" required></textarea></label><div class="actions"><button id="voice-note" type="button" class="secondary">Record a voice note</button><button>Save note</button></div><p id="note-status" aria-live="polite"></p></form><button id="reflect" class="secondary" hidden>Discuss my approach</button></section>
+<section id="conversation" hidden>
+  <div id="conversation-setup" class="panel">
+    <p id="experience-step" class="eyebrow" hidden>YOUR CONVERSATION</p>
+    <h1 id="setup-heading">Explore a question together</h1>
+    <p id="experience-intro" class="experience-intro" hidden>Bring a question, a book, an idea—or see where the conversation goes.</p>
+    <button id="own-conversation" type="button" class="link" hidden>Start with my topic</button>
+    <div id="conundrum-picker"></div>
+    <form id="start-form">
+      <label id="session-participants">Who is joining?<select id="session-child"></select></label>
+      <label>What are you exploring?<input id="topic" maxlength="500" placeholder="What makes a rule fair?" required></label>
+      <label class="consent"><input id="audio-assent" type="checkbox"> Everyone taking part agrees to have their voice transcribed.</label>
+      <div class="actions"><button>Start text conversation</button><button id="start-voice" type="button" class="secondary">Start voice conversation</button></div>
+    </form>
+    <form id="recording-form" hidden>
+      <section id="companion-recording-starting-point" hidden aria-label="Companion question">
+        <button type="button" id="back-to-companion" class="link">Back to ideas</button>
+        <h1 id="companion-recording-title" tabindex="-1"></h1>
+        <p id="companion-plan-version" class="muted"></p>
+        <section id="companion-opening-guide" aria-label="Start here">
+          <h2>Start here</h2>
+          <p id="companion-recording-opening"></p>
+          <div id="companion-recording-follow-up" hidden><h3>If you need a follow-up</h3><p></p></div>
+        </section>
+        <p id="preparation-status" class="muted" role="status" hidden></p>
+        <div id="companion-recording-guide"></div>
+        <button type="button" id="review-recording-plan" class="link">Review &amp; save this plan</button>
+      </section>
+      <div class="recording-controls">
+      <h2 id="companion-recording-controls" hidden>Before you record</h2>
+      <section id="first-recording-preview" class="recording-primer" aria-labelledby="recording-primer-title" hidden>
+        <h3 id="recording-primer-title">Your first conversation · 30 seconds</h3>
+        <ol>
+          <li>Put the laptop or phone to one side where it can hear you both. The screen is for you.</li>
+          <li>Start recording and read the opening question. Agora listens while recording is on. If you get stuck, glance at the screen and pick a suggestion that helps.</li>
+          <li id="recording-primer-end">Tap End conversation when you’re done. If you turn on the review below, Agora prepares it after you finish.</li>
+        </ol>
+      </section>
+      <p id="guided-pilot-note" class="muted" hidden>You can turn on the review even with live coaching off.</p>
+      <p id="experience-ready" hidden>Start with the question below or follow your child’s lead.</p>
+      <section id="choose-recording-settings" hidden aria-label="Recording settings">
+        <p>Choose once for future conversations. Soniox transcribes the audio. OpenAI processes the transcript for live coaching and review when those features are on.</p>
+        <div class="actions">
+          <button type="button" id="enable-recording-features">Turn on coaching and review</button>
+          <button type="button" class="secondary" id="recording-only-default">Keep transcription only</button>
+        </div>
+      </section>
+      <label class="consent" id="recording-assent-option"><input id="recording-assent" type="checkbox" required><span id="recording-assent-text"> Everyone taking part agrees to live transcription.</span></label>
+      <label id="recording-coach-option" class="consent"><input id="recording-coach" type="checkbox"><span><strong>Show ideas as we talk</strong><small>Everyone agrees to send the topic and transcript to OpenAI for coaching.</small></span></label>
+      <label id="recording-review-option" class="consent" hidden><input id="recording-review" type="checkbox"><span><strong>Look back after we finish</strong><small>Everyone agrees to share the transcript with OpenAI for the review after this conversation.</small></span></label>
+      <button id="start-recording" aria-labelledby="recording-start-label" aria-describedby="recording-start-mode"><span id="recording-start-label">Start recording</span><small id="recording-start-mode" aria-live="polite"></small></button>
+      <p id="beta-recording-tip" class="muted" hidden>Use Chrome or Edge and keep this tab visible during your conversation.</p>
+      <details id="recording-extras" open><summary>More recording options</summary>
+      <label id="recording-knowledge-option" class="consent" hidden><input id="recording-knowledge" type="checkbox" disabled><span><strong>Look up relevant facts</strong><small>Send topic queries to web search for sources during this session. Uses API credits.</small></span></label>
+      <details id="recording-settings" open><summary>Microphone &amp; privacy</summary>
+      <p id="recording-provider" class="muted">Speak in English. Audio is processed for live transcription and discarded.</p>
+      <label>Microphone<select id="recording-device"><option value="">System default microphone</option></select></label>
+      <label class="consent"><input id="recording-noise" type="checkbox"> Reduce background noise</label>
+      <div id="coaching-connection" hidden><p id="coaching-connection-status" class="muted" role="status"></p><button id="check-coaching" type="button" class="secondary">Check coaching connection</button></div>
+      </details>
+      </details>
+      <p id="experience-scope" class="muted" hidden>Adult prototype · English · up to 15 minutes per recording. Soniox and OpenAI usage is billed to the host. Typing your own topic skips question generation. No audio files are saved. Conversation text stays in this server’s memory until you start another conversation or stop the server. Starting points last until the server stops.</p>
+      </div>
+    </form>
+  </div>
+  <section id="session-review" class="panel session-review" aria-labelledby="session-review-heading" hidden>
+    <h1 id="session-review-heading" tabindex="-1">After the conversation</h1>
+    <p id="session-review-topic" class="muted" hidden></p>
+    <p id="session-review-status" role="status"></p>
+    <div id="session-review-content"></div>
+    <details id="closing-line" hidden><summary>Keep your child’s last thought</summary>
+      <label>What would you tell someone about today?<textarea id="closing-text" rows="2" maxlength="500"></textarea></label>
+      <div class="actions"><button id="closing-mic" type="button" class="secondary">Record up to 10 seconds</button><button id="save-closing" type="button">Save their words</button></div>
+      <p id="closing-status" role="status"></p>
+    </details>
+    <div class="actions">
+      <button id="request-session-review" type="button">See how it went</button>
+      <button id="close-session-review" type="button" class="secondary">Done</button>
+      <button id="save-reviewed-recording" type="button" class="link" hidden>Download session record</button>
+    </div>
+  </section>
+  <div id="live" hidden>
+    <div class="session-header">
+      <div><h1 id="session-topic" tabindex="-1"></h1><div id="recording-status" hidden><span id="recording-indicator"></span> <time id="recording-clock">0:00</time><meter id="input-level" min="-80" max="0" value="-80" aria-label="Microphone input level"></meter><small id="input-level-text">Waiting for microphone audio.</small></div><p id="session-mode" class="session-mode"></p></div>
+      <div class="actions session-actions"><button id="star-child-turn" class="secondary" type="button" hidden>☆ Keep this thought</button><button id="listen" class="secondary">Start live listening</button><button id="pause" class="secondary">Pause</button><button id="end" class="secondary">End conversation</button></div>
+    </div>
+    <p id="live-tab-tip" class="muted" hidden>Keep this tab visible. If you switch tabs, recording continues here. When you return, you’ll see the ideas that still fit.</p>
+    <small id="star-status" role="status"></small>
+    <p id="wake-lock-note" class="muted" role="status" hidden></p>
+    <p id="capture-error" role="status" hidden></p>
+    <p id="speaker-continuity" class="session-status" role="status" hidden></p>
+    <details id="live-project" class="live-project" hidden>
+      <summary>Turn an idea into a project</summary>
+      <p id="live-project-status" role="status"></p>
+      <form id="live-project-form" hidden>
+        <label>Which idea does your child want to keep exploring?<select id="live-project-turn" required></select></label>
+        <blockquote id="live-project-quote" hidden></blockquote>
+        <label>What do they want to make or find out?<input id="live-project-goal" maxlength="500" required></label>
+        <label>How will you know it is finished?<textarea id="live-project-finish" maxlength="500" rows="2" required></textarea></label>
+        <button type="submit">Save as a project</button>
+      </form>
+    </details>
+    <div id="comparison" hidden>
+      <p id="comparison-error" role="status" hidden></p>
+      <p class="muted">Both listen to the same microphone. Faded text may change. Speaker numbers are independent and may reset after a pause.</p>
+      <div class="comparison-columns">
+        <section class="transcript-panel"><h2>xAI <small>Cloud</small></h2><p id="xai-state" class="muted"></p><div id="xai-transcript" class="comparison-turns"></div></section>
+        <section class="transcript-panel"><h2>Moonshine <small>On this PC</small></h2><p id="moonshine-state" class="muted"></p><div id="moonshine-transcript" class="comparison-turns"></div></section>
+      </div>
+      <details><summary>Timing and input checks</summary><p id="comparison-metrics"></p><p class="muted">Final delay is estimated from the server's audio clock, not measured from your mouth to the screen. CPU includes this backend, with one full core = 100%. Word accuracy needs your review.</p></details>
+      <button id="comparison-export" class="secondary" hidden>Save comparison results</button>
+    </div>
+    <button id="recording-export" class="secondary" hidden>Save transcript for review</button>
+    <div id="live-coach-root" hidden></div>
+    <div id="session-layout" class="session-layout">
+      <section class="coach-panel" aria-labelledby="coach-heading">
+        <h2 id="coach-heading">Talking points</h2>
+        <div id="coaching" class="coach" aria-live="off"></div>
+        <p id="session-status" role="status" class="session-status"></p>
+        <details id="session-starting-point" class="starting-point" hidden><summary>Starting question</summary><div id="session-starting-content"></div></details>
+        <details id="coaching-history" class="coaching-history" hidden><summary>Earlier talking points</summary><div id="coaching-history-cards"></div></details>
+        <details id="coach-diagnostics" class="coach-diagnostics"><summary>Diagnostics</summary>
+        <details id="coach-health" class="timing-explanation" hidden><summary id="coach-health-summary"></summary><p id="coach-health-detail"></p></details>
+        <p id="card-timing" class="card-timing" hidden></p>
+        <details id="timing-explanation" class="timing-explanation" hidden><summary>What the timing means</summary><p>Final text → display confirmation includes waiting, generation, any relevance check, delivery and browser confirmation. The speech-to-card estimate also includes transcription, using the provider’s last-word timestamp and the browser’s audio clock. Device buffering and physical display latency are not measured. Both start from the original input behind this card, even when later speech arrives.</p></details>
+        </details>
+      </section>
+      <details id="conversation-transcript" class="transcript-panel" open>
+        <summary>Transcript</summary>
+        <div id="turns" class="session-turns" aria-label="Conversation transcript"></div>
+        <form id="turn-form">
+          <label>Who is speaking?<select id="turn-role"><option value="CHILD">Child</option><option value="PARENT">Parent</option></select></label>
+          <label>Words from the conversation<textarea id="turn-text" rows="3" maxlength="4000" required></textarea></label>
+          <button>Add words</button>
+        </form>
+      </details>
+    </div>
+  </div>
+</section>
+<footer><details><summary>Data controls</summary><p>Downloaded copies stay on your device when you delete service records.</p><button id="revoke" class="danger">Withdraw storage permission and delete service records</button></details></footer>
+</div></main></body></html>

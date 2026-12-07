@@ -1,0 +1,19 @@
+{
+  "name": "little-agora-companion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build": "vite build && vite build --mode live-coach && vite build --mode workbench && vite build --mode account"
+  },
+  "devDependencies": {
+    "vite": "6.4.6"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

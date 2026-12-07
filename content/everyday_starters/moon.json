@@ -1,0 +1,64 @@
+{
+  "en": {
+    "id": "EA013",
+    "kind": "experiment",
+    "interest": "everyday",
+    "title": "What's behind my thumb?",
+    "opening": "Help me hide something across the room with my thumb. Tell me when I've covered it. I'll keep my hand still and tell you what I see from here.",
+    "educational_opportunity": "Find out how two people can see a still thumb hiding different things. Can you use what you find to predict someone else's view?",
+    "session_guide": {
+      "minutes": 6,
+      "materials": [],
+      "explore": "Sit side by side facing the room. Let your child pick a small target, like the edge of a door. Each of you looks with one eye. Say what you actually see, even if your answers match.",
+      "wrap_up": "Give your child the last turn. They pick a new spot and you guess what their thumb will hide when they switch eyes. Try it. If you already settled what puzzled you, you can finish there."
+    },
+    "parent_briefing": {
+      "format": "one_page",
+      "responses": [
+        {"said": "You see different things", "reply": "I'll hold still. Where could you put your head to see what I see? Let's find out."},
+        {"said": "You both see the door", "reply": "Which edge of my thumb is the door handle on for you? Let me look from here."},
+        {"said": "Your child already knows the seat matters", "reply": "Try it with your own thumb. Close one eye, then the other. Want to make the jump bigger or smaller? I'll guess where you'll hold your hand."}
+      ]
+    },
+    "inquiry_routes": [
+      {"kind": "QUESTION", "when": "You disagree about what the thumb hides.", "opening": "What do you think I'd see from your spot?", "next": "I'll lean over to look. What can we leave exactly where it is so it's a fair try?", "skip_when": "You have already checked the two views or your child has another way to settle it."},
+      {"kind": "ACTION", "when": "Your child wants to make the thumb jump farther across the wall.", "opening": "Hold your thumb still and switch which eye is open. Where did it land?", "next": "Now try with your thumb closer to your face. I'll guess which jump will be bigger before you tell me.", "skip_when": "You've already tried both distances, your child has a test of their own, or they're ready to stop."}
+    ],
+    "background_facts": [
+      {"id": "thumb-parallax", "title": "Why a still thumb can seem to jump", "text": "Each eye looks past the thumb from a slightly different spot. The closer the thumb is to your face, the farther it appears to jump against a distant wall when you switch eyes. Keep your head and thumb still during each try.", "publisher": "NASA · StarChild", "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/parallax.html"},
+      {"id": "moon-follow-view", "title": "What changes when the car moves?", "text": "A short ride changes the direction you look at a nearby streetlight by a lot. It barely changes the direction you look at the distant Moon. Trees can cross in front of the Moon even while it seems to keep you company.", "publisher": "Caltech/IPAC · Cool Cosmos", "url": "https://coolcosmos.ipac.caltech.edu/ask/177-Why-does-the-moon-follow-me-when-I-move?theme=cool_andromeda"},
+      {"id": "moon-follow-distance", "title": "If they ask whether the Moon really moves", "text": "It does. The Moon goes around Earth about once in 27 days. It's about 239,000 miles away on average. Over a few seconds in the car, your change of viewpoint shows up much more clearly in the passing trees.", "publisher": "NASA · Moon Facts", "url": "https://science.nasa.gov/moon/facts/"}
+    ]
+  },
+  "ko": {
+    "id": "EA013-ko",
+    "kind": "experiment",
+    "interest": "everyday",
+    "title": "내 엄지 뒤에 뭐가 보일까?",
+    "opening": "저쪽에 있는 거 하나 골라 봐. 내 엄지로 그걸 가려 볼게. 네 자리에서 딱 가려지면 알려 줘. 그때 내 쪽에선 뭐가 보이나 볼게.",
+    "educational_opportunity": "가만히 있는 엄지가 왜 둘에게 서로 다른 곳을 가릴까요? 알아낸 걸로 상대방 자리에서 뭐가 보일지도 맞혀 봐요.",
+    "session_guide": {
+      "minutes": 6,
+      "materials": [],
+      "explore": "나란히 앉아서 같은 쪽을 보세요. 문틀 모서리처럼 작고 눈에 띄는 곳을 아이가 고르면, 한쪽 눈을 감고 각자 뭐가 가려지는지 말해 보세요. 둘이 똑같이 보여도 그대로 말하면 돼요.",
+      "wrap_up": "마지막 문제는 아이가 내요. 아이가 새로 고른 곳에 자기 엄지를 맞추면, 반대쪽 눈으로 볼 때 엄지가 어디로 가 보일지 부모가 맞혀 보세요. 둘이 바로 확인하고 마쳐요. 궁금한 게 이미 풀렸다면 여기까지 오지 않아도 돼요."
+    },
+    "parent_briefing": {
+      "format": "one_page",
+      "responses": [
+        {"said": "서로 다른 곳이 가려진다면", "reply": "내 손은 그대로 둘게. 네가 어디서 보면 나랑 똑같이 보일까?"},
+        {"said": "둘 다 문이 가려진다고 하면", "reply": "그럼 문손잡이를 보자. 네 쪽에선 내 엄지 어느 쪽에 있어? 여기서도 볼게."},
+        {"said": "아이가 앉은 자리 때문인 걸 이미 안다면", "reply": "이번엔 네 엄지로 해 봐. 한쪽 눈씩 번갈아 뜨면 엄지가 옆으로 튀어 보이지? 더 많이 튀게 할래, 덜 튀게 할래? 네가 손을 어디에 둘지 내가 맞혀 볼게."}
+      ]
+    },
+    "inquiry_routes": [
+      {"kind": "QUESTION", "when": "엄지가 뭘 가리는지 서로 다르게 보일 때", "opening": "내가 네 자리에서 보면 뭐가 보일까?", "next": "내가 고개를 옮겨 볼게. 뭘 그대로 둬야 아까랑 비교할 수 있을까?", "skip_when": "두 자리에서 이미 확인했거나 아이가 다른 방법으로 확인하고 싶으면 건너뛰세요."},
+      {"kind": "ACTION", "when": "아이가 엄지를 더 멀리 튀어 보이게 하고 싶을 때", "opening": "엄지를 가만히 두고 한쪽 눈씩 번갈아 떠 봐. 어디에서 어디로 옮겨간 것 같아?", "next": "이번엔 엄지를 얼굴 가까이에 두고 해 봐. 어느 쪽이 더 많이 튈지 네가 말하기 전에 내가 맞혀 볼게.", "skip_when": "두 거리에서 이미 비교했거나, 아이에게 자기 방법이 있거나, 그만하고 싶으면 건너뛰세요."}
+    ],
+    "background_facts": [
+      {"id": "thumb-parallax", "title": "가만히 있는 엄지가 옆으로 튀어 보이는 까닭", "text": "왼쪽 눈과 오른쪽 눈은 조금 다른 자리에서 엄지 너머를 봐요. 엄지를 얼굴 가까이 두고 한쪽 눈씩 번갈아 뜨면 먼 벽을 배경으로 엄지가 더 많이 움직인 듯 보여요. 눈을 바꿀 때는 고개와 엄지를 그대로 두세요.", "publisher": "NASA · 스타차일드", "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/parallax.html"},
+      {"id": "moon-follow-view", "title": "차가 움직일 때 달과 가로등이 다르게 보이는 까닭", "text": "차가 조금만 가도 가까운 가로등을 바라보는 방향은 크게 바뀌어요. 훨씬 먼 달을 보는 방향은 거의 그대로예요. 그래서 가로수가 달 앞을 가로질러도 달은 나란히 따라오는 듯 보입니다.", "publisher": "칼텍/IPAC · 쿨 코스모스", "url": "https://coolcosmos.ipac.caltech.edu/ask/177-Why-does-the-moon-follow-me-when-I-move?theme=cool_andromeda"},
+      {"id": "moon-follow-distance", "title": "달도 실제로 움직이지 않느냐고 물으면", "text": "달은 약 27일에 한 번 지구를 돌아요. 지구에서 달까지는 평균 약 38만 4천 km예요. 차가 달리는 몇 초 동안에는 자리 옮긴 효과가 달보다 가까운 가로수에서 훨씬 잘 드러나요.", "publisher": "NASA · 달에 관한 사실", "url": "https://science.nasa.gov/moon/facts/"}
+    ]
+  }
+}

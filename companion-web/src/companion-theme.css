@@ -1,0 +1,424 @@
+/* SDS surface and type choices shared with the live workspace. */
+body.companion-app {
+    --ag-ink: var(--agora-ink);
+    --ag-muted: var(--agora-muted);
+    --ag-accent: var(--agora-accent);
+    --ag-wash: var(--agora-wash);
+    --ag-on-accent: #fff;
+    --ag-line: var(--agora-line);
+    --ag-rim: var(--agora-line);
+    --ag-glass-solid: white;
+    --ag-glass: white;
+    --ag-blur: none;
+    --ag-surface: var(--ag-glass-solid);
+    --ag-surface-focus: color-mix(in srgb, white 83%, var(--agora-wash));
+    --ag-surface-inset: color-mix(in srgb, var(--ag-glass-solid) 70%, var(--ag-wash));
+    --ag-surface-field: var(--ag-glass-solid);
+    --ag-panel-radius: var(--radius-container);
+    --ag-inset-radius: var(--sds-size-radius-200);
+    --ag-field-radius: var(--sds-size-radius-200);
+    --ag-shadow: 0 1px 2px rgb(16 36 62 / .05);
+    --ag-shadow-focus: 0 8px 20px -10px rgb(16 36 62 / .27);
+    --ag-error: #922e43;
+    --ag-error-wash: #ffebee;
+    --ag-font: var(--ag-reading-font, system-ui);
+    --font-family-body: var(--ag-font);
+    --font-family-heading: var(--ag-font);
+    --ag-canvas: var(--agora-canvas);
+    min-height: 100vh;
+    color-scheme: light;
+    background: var(--ag-canvas);
+    background-attachment: fixed;
+    color: var(--ag-ink);
+    font: 400 16px/1.5 var(--ag-font);
+    accent-color: var(--ag-accent);
+}
+.companion-app :is(h1, #session-review-heading, .conundrum-create > summary, .conundrum-preview h3) {
+    font-family: inherit;
+    font-weight: 600;
+    letter-spacing: -.033em;
+}
+.companion-app :is(.muted, .eyebrow, time, #recording-status, .session-mode, .session-status,
+    .session-turn small, .session-turn.provisional p, .coach-diagnostics, .card-timing,
+    .session-review blockquote small, .conundrum-card small, .conundrum-create small) {
+    color: var(--ag-muted);
+}
+.companion-app :is(.panel, .record, .coach-panel, .transcript-panel, .starting-point,
+    .conundrum-picker, .conundrum-card, .conundrum-create, .conundrum-preview) {
+    background: var(--ag-surface);
+    border: thin solid var(--ag-rim);
+    border-radius: var(--ag-panel-radius);
+    box-shadow: var(--ag-shadow);
+}
+.companion-app :is(#connect, #onboarding, #note, #session-review, #detail) {
+    backdrop-filter: var(--ag-blur);
+}
+.companion-app :is(#history .session-journal details .record, #search-results .record, .starting-point) {
+    background: var(--ag-surface-inset);
+    border-color: var(--ag-line);
+    border-radius: var(--ag-inset-radius);
+    box-shadow: none;
+}
+.companion-app :is(.record, #session-review-content > section, .session-turn,
+    #companion-recording-starting-point, .session-candidate, #recording-settings) {
+    border-color: var(--ag-line);
+    color: var(--ag-ink);
+}
+.companion-app :is(input:not([type=checkbox],[type=radio]), textarea, select) {
+    background: var(--ag-surface-field);
+    color: var(--ag-ink);
+    border-color: var(--ag-line);
+    border-radius: var(--ag-field-radius);
+}
+.companion-app :is(button, input, select, textarea, summary, a):focus-visible {
+    outline: 2px solid var(--ag-accent);
+    outline-offset: 2px;
+}
+.companion-app button {
+    background: var(--ag-accent);
+    color: var(--ag-on-accent);
+    border-radius: var(--ag-field-radius);
+}
+.companion-app :is(button.secondary, nav button) {
+    background: var(--ag-surface-field);
+    color: var(--ag-ink);
+    border: thin solid var(--ag-line);
+}
+.companion-app nav .selected {
+    background: var(--ag-wash);
+    color: var(--ag-accent);
+}
+.companion-app button.link {
+    background: transparent;
+    color: var(--ag-accent);
+    border-radius: 8px;
+}
+.companion-app button.danger {
+    background: var(--ag-error);
+    color: var(--ag-on-accent);
+}
+.companion-app #error {
+    background: var(--ag-error-wash);
+    color: var(--ag-error);
+    border-radius: 12px;
+}
+
+.companion-app > main { width: 100%; max-width: 1440px; padding: clamp(12px, 1.5vw, 22px) clamp(16px, 3.3vw, 52px) 40px; }
+.companion-app :is(#history, #connect, #onboarding) { max-width: 1090px; margin-inline: auto; }
+.companion-app :is(#connect, #onboarding) { max-width: 620px; }
+.companion-app .app-header {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 16px;
+    min-height: 46px;
+    margin: 0 0 clamp(14px, 2vw, 24px);
+    padding: .65rem clamp(.75rem, 1.6vw, 1.4rem);
+    background: var(--agora-navy);
+    border: 1px solid var(--agora-navy-raised);
+    border-radius: var(--ag-panel-radius);
+}
+.companion-app .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-2, .5rem);
+    min-height: 34px;
+    color: #fff;
+    font-size: 21px;
+    font-weight: 680;
+    letter-spacing: -.055em;
+    white-space: nowrap;
+}
+.companion-app .brand > img { border-radius: .4rem; }
+.companion-app .app-header > p { display: none; }
+.companion-app .app-header #parent-account {
+    display:inline-flex;
+    align-items:center;
+    color:var(--agora-on-navy);
+    text-decoration:none;
+    font-size:.875rem;
+    min-height:2.25rem;
+    padding-inline:.55rem;
+    margin-inline-start:auto;
+    order:2;
+    border-radius:var(--ag-field-radius);
+}
+.companion-app .app-header #parent-account[hidden] {display:none}
+.companion-app .app-header #parent-account:hover {background:var(--agora-navy-raised);color:#fff}
+.companion-app .app-header :is(a,button):focus-visible {outline-color:#accdf4}
+.companion-app #workbench-entry {
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:.5rem;
+    max-width:none;
+    margin:0 0 1rem;
+    padding:.55rem .7rem;
+    border:1px solid var(--ag-line);
+    border-radius:var(--ag-inset-radius);
+    background:var(--ag-surface-focus);
+}
+.companion-app #workbench-entry label {
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap:.5rem;
+    font-size:.875rem;
+    margin:0 .3rem 0 0;
+}
+.companion-app #workbench-entry select {width:auto; margin:0; padding:.45rem .6rem;}
+.companion-app #workbench-entry button {min-height:2.25rem; font-size:.875rem;}
+.companion-app #workbench-gallery-open {
+    background:var(--ag-surface-field); color:var(--ag-ink); border:1px solid var(--ag-line);
+}
+.companion-recording #workbench-entry, .companion-recording #parent-account {display:none;}
+.companion-app .app-header nav {
+    margin: 0;
+    gap: 2px;
+    padding: 4px;
+    max-width: 100%;
+    border: 0;
+    background: transparent;
+}
+.companion-app .app-header nav button { min-height: 36px; padding: 6px 12px; border-color: transparent; border-radius: var(--ag-field-radius); font-size: 14px; color: var(--agora-on-navy); }
+.companion-app .app-header nav button:not(.selected) { background: transparent; }
+.companion-app .app-header nav .selected { background: var(--agora-navy-raised); color: #fff; font-weight:600; }
+.companion-app .app-header nav button:not(.selected):hover { background: var(--agora-navy-raised); color: #fff; }
+@media (max-width: 48rem) {
+    .companion-app .app-header { gap:.4rem .75rem; }
+    .companion-app .app-header nav { order:3; width:100%; padding:0; }
+}
+.companion-recording .app-header nav { display: none; }
+.companion-app #history .section-heading { margin-bottom: 14px; }
+.companion-app #history .section-heading h1 { margin: 0; }
+.companion-app #history #search {
+    padding: var(--spacing-4, 1rem);
+    background: var(--ag-surface);
+    border: thin solid var(--ag-rim);
+    border-radius: var(--ag-panel-radius);
+    box-shadow: var(--ag-shadow);
+}
+.companion-app #history .session-journal blockquote {
+    padding-block: var(--spacing-2, .5rem);
+    padding-inline-end: var(--spacing-3, .75rem);
+    background: var(--ag-surface-inset);
+    border-radius: 0 var(--ag-field-radius) var(--ag-field-radius) 0;
+}
+.companion-app #note { max-width: 680px; margin-inline: auto; }
+
+.companion-recording #conversation-setup {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: clamp(12px, 3vw, 28px) 0;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+}
+.companion-recording #recording-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(290px, .88fr);
+    align-items: start;
+    max-width: none;
+    gap: clamp(16px, 2.7vw, 34px);
+}
+.companion-recording #companion-recording-starting-point, .companion-recording .recording-controls {
+    padding: clamp(20px, 3.1vw, 42px);
+    border: 1px solid var(--ag-rim);
+    border-radius: var(--ag-panel-radius);
+    background: var(--ag-surface);
+    backdrop-filter: var(--ag-blur);
+    box-shadow: var(--ag-shadow);
+}
+.companion-recording #companion-recording-starting-point { gap: 16px; }
+.companion-recording #companion-recording-title { font-size: clamp(30px, 4vw, 48px); line-height: 1.25; overflow-wrap: anywhere; }
+.companion-recording #back-to-companion { justify-self: start; text-decoration: none; }
+.companion-recording #companion-recording-guide { margin-top: 6px; }
+.companion-recording #companion-recording-guide details { margin: 10px 0; }
+.companion-recording #companion-recording-guide summary { cursor: pointer; font-size: 14px; }
+.companion-recording .recording-controls { gap: 17px; }
+.companion-recording #start-recording { width: 100%; font-weight: 620; }
+.companion-recording :is(#companion-opening-guide, #companion-recording-guide) { border-top: 1px solid var(--ag-line); }
+.companion-recording #companion-recording-guide:empty { display: none; }
+.companion-recording .recording-controls small { color: var(--ag-muted); }
+.companion-recording #recording-settings { background: var(--ag-surface-inset); }
+.companion-recording .session-header { margin-bottom: 18px; }
+.companion-recording #session-mode { display: none; }
+.companion-recording #recording-status { flex-wrap: wrap; }
+.companion-recording #input-level { width: 56px; margin-inline: 4px; }
+.companion-recording #input-level-text { font-size: 12px; }
+.companion-recording #recording-status:has([data-active="false"]) :is(meter, small) { display: none; }
+.companion-recording #capture-error {
+    padding: 10px 14px;
+    border-radius: 12px;
+    color: var(--ag-error);
+    background: var(--ag-error-wash);
+}
+.companion-recording .session-review { margin-inline: auto; }
+.companion-app .session-header > div { min-width: 0; max-width: 100%; }
+.companion-app :is(#session-topic, #companion-recording-opening, #companion-recording-follow-up, .session-review) {
+    overflow-wrap: anywhere;
+}
+.companion-app:lang(ko) :is(#session-topic, #companion-recording-title, #companion-recording-opening, #agora-recommendations) {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
+.companion-recording .coach-panel { min-height: 0; }
+.companion-recording .starting-point { margin: 10px 0 0; padding: 0; border: 0; background: transparent; }
+.companion-recording :is(.starting-point, .coaching-history, .coach-diagnostics) > summary {
+    min-height: 36px;
+    padding: 7px 0;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 550;
+}
+.companion-recording .coach-diagnostics { margin-top: 10px; }
+.companion-recording #recording-export { margin: 0 0 14px; }
+.companion-recording .session-actions #end { background: var(--ag-accent); color: var(--ag-on-accent); }
+
+@media (max-width: 700px) {
+    .companion-recording #recording-form { grid-template-columns: minmax(0, 1fr); }
+    .companion-app .app-header { align-items: flex-start; }
+    .companion-app .app-header nav button { padding-inline: 9px; }
+    .companion-app .app-header nav { flex-wrap: nowrap; overflow-x: auto; }
+    .companion-app .app-header nav button { flex: none; }
+}
+@media (max-width: 36rem) {
+    .companion-app .app-header nav {
+        display: grid;
+        width: 100%;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        overflow: visible;
+    }
+    .companion-app .app-header nav button { width:100%; line-height:1.25; white-space:normal; }
+    .companion-recording .app-header nav { display: none; }
+}
+
+.companion-app #companion-recording-opening {
+    font-family: inherit;
+    font-size: clamp(21px, 3vw, 27px);
+    font-weight: 500;
+    line-height: 1.4;
+    margin-top: 0;
+}
+.companion-app #recording-settings {
+    border: 1px solid var(--ag-line);
+    border-radius: 12px;
+    padding: 12px 16px;
+}
+.companion-app #recording-settings[open] > summary { margin-bottom: 8px; }
+.companion-app #recording-settings > :not(summary) + :not(summary) { margin-top: 8px; }
+
+.companion-app .coach-panel .coach {
+    padding: 16px 18px;
+    background: var(--ag-surface-focus);
+    border-radius: var(--ag-inset-radius);
+    font-family: inherit;
+}
+.companion-app .coach-panel .coach .talking-point-lead {
+    color: var(--ag-ink);
+    font-family: inherit;
+    font-size: clamp(19px, 2.25vw, 25px);
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 0;
+}
+.companion-app .coach-panel .coach .talking-point-detail { font-family: inherit; margin: 10px 0 0; }
+.companion-app :is(.talking-point-context, .coaching-history, .coaching-history .earlier-card small) {
+    color: var(--ag-muted);
+    font-family: inherit;
+    border-color: var(--ag-line);
+}
+.companion-app .coach-panel .coach .talking-point-context { color: var(--ag-muted); }
+.companion-app .coach-panel .coach :is(.talking-point-basis, .talking-point-evidence) {
+    color: var(--ag-muted);
+    border-color: var(--ag-line);
+    font-family: inherit;
+    margin-top: 12px;
+}
+.companion-app :is(.coach-diagnostics, .coach-panel .coach .link, .coach-panel .coach .source-text) {
+    font-family: inherit;
+}
+.companion-app :is(.conundrum-chosen, .session-review blockquote, .talking-point-evidence blockquote) {
+    border-color: var(--ag-accent);
+}
+.companion-app .conundrum-chosen { background: var(--ag-wash); }
+.companion-app :is(.session-review summary, .talking-point-evidence small) {
+    color: var(--ag-muted);
+}
+.companion-app .session-review blockquote {
+    background: var(--ag-surface-inset);
+    border-radius: 0 var(--ag-field-radius) var(--ag-field-radius) 0;
+}
+
+/* The transcript and coach slots live in the document, outside the coach shadow root. */
+body.companion-app.landscape-coach { background: var(--ag-canvas); background-attachment: fixed; }
+body.companion-app.landscape-coach > main { max-width: 1620px; padding: 18px clamp(16px, 3vw, 48px) 28px; }
+body.companion-app.landscape-coach .app-header { min-height: 44px; margin: 0 0 14px; }
+.companion-app.landscape-coach #session-topic { color: var(--ag-ink); font-family: var(--ag-font); }
+.companion-app.landscape-coach .session-header { align-items: center; }
+.companion-app.landscape-coach #live .session-header {
+    padding: clamp(.65rem, 1.5vw, 1.05rem);
+    background: var(--ag-surface);
+    border: thin solid var(--ag-rim);
+    border-radius: var(--ag-panel-radius);
+    box-shadow: var(--ag-shadow);
+}
+.companion-app.landscape-coach .session-actions { gap: 8px; }
+.companion-app.landscape-coach .session-actions button { min-height: 40px; padding: 8px 16px; font-size: 14px; }
+.companion-app.landscape-coach .session-actions #end { background: var(--agora-navy); color: var(--ag-on-accent); }
+.companion-app #session-review {
+    border-block-start: 3px solid var(--agora-navy);
+    box-shadow: var(--ag-shadow-focus);
+}
+.companion-app.landscape-coach #live-coach-root :is(.coach-panel, .transcript-panel) {
+    background: transparent;
+    color: var(--ag-ink);
+    box-shadow: none;
+}
+.companion-app.landscape-coach #coaching article:first-child {
+    border-inline-start: .22rem solid var(--agora-link);
+    padding-inline-start: var(--spacing-3, .75rem);
+}
+.companion-app.landscape-coach #live-coach-root :is(#coach-heading, .talking-point-lead, .talking-point-detail,
+    .transcript-panel > summary, .talking-point-evidence, .session-turns) { font-family: var(--ag-font); }
+.companion-app.landscape-coach #live-coach-root #coach-heading {
+    font-size: 1.125rem; letter-spacing: -.028em;
+}
+.companion-app.landscape-coach #live-coach-root .talking-point-lead {
+    font-size: clamp(1.3rem, 2vw, 1.78rem); font-weight: 590; line-height: 1.3;
+    color: var(--ag-ink); text-wrap: pretty;
+}
+.companion-app.landscape-coach #live-coach-root .stack-point + .stack-point { border-color: var(--ag-line); }
+.companion-app.landscape-coach #live-coach-root .session-turn { border-color: var(--ag-line); }
+.companion-app.landscape-coach #live-coach-root .session-turn small { font-weight: 600; }
+.companion-app.landscape-coach #live-coach-root .session-turn p { line-height: 1.48; }
+.companion-app.landscape-coach #live-coach-root :is(.transcript-panel, .talking-point-evidence) { border-color: var(--ag-line); }
+.companion-app :is(#start-recording, .session-actions button):enabled:hover { filter: brightness(.93); }
+
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+    body.companion-app {
+        --ag-glass: var(--ag-glass-solid); --ag-blur: none; --ag-canvas: #edf0f8;
+        --ag-surface: var(--ag-glass-solid); --ag-surface-focus: #fff;
+        --ag-surface-field: #fff; --ag-rim: var(--ag-line);
+    }
+}
+@media (forced-colors: active) {
+    body.companion-app {
+        --ag-ink: CanvasText; --ag-muted: CanvasText; --ag-accent: LinkText; --ag-on-accent: Canvas;
+        --ag-line: ButtonBorder; --ag-rim: ButtonBorder; --ag-glass: Canvas; --ag-glass-solid: Canvas;
+        --ag-wash: Canvas; --ag-canvas: Canvas; --ag-blur: none; --ag-shadow: none;
+        --ag-surface: Canvas; --ag-surface-focus: Canvas; --ag-surface-field: Canvas;
+        --ag-surface-inset: Canvas; --ag-shadow-focus: none;
+    }
+    .companion-app .app-header nav .selected { outline: 2px solid Highlight; outline-offset: -3px; }
+    .companion-app .brand::before { border: 1px solid CanvasText; }
+    .companion-app .brand::after { background: CanvasText; }
+}
+
+/* Make the visible planning and review controls comfortable to hit in either language. */
+.companion-app details > summary,
+.companion-app .sds-field input {
+    min-block-size: max(24px, 1.5rem);
+}

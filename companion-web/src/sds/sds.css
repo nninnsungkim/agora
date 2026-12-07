@@ -1,0 +1,101 @@
+@import './vendor/theme.css';
+@import './vendor/button.css';
+@import './vendor/input.css';
+@import './vendor/text.css';
+
+@font-face {
+    font-family: "Pretendard Variable";
+    src: url("/fonts/PretendardVariable-1.3.9.woff2") format("woff2");
+    font-display: swap;
+}
+
+:root {
+    --spacing-1: var(--sds-size-space-100);
+    --spacing-2: var(--sds-size-space-200);
+    --spacing-3: var(--sds-size-space-300);
+    --spacing-4: var(--sds-size-space-400);
+    --spacing-5: var(--sds-size-space-500);
+    --spacing-6: var(--sds-size-space-600);
+    --spacing-8: var(--sds-size-space-800);
+    --radius-container: .75rem;
+    --radius-lg: var(--radius-container);
+    --global-focus-ring-color: #285eaa;
+    --global-focus-ring-size: 2px;
+    --global-line-height-body: 1.55;
+    --agora-canvas: #f5f7fa;
+    --agora-ink: #15243b;
+    --agora-muted: #4b5d75;
+    --agora-accent: #18375f;
+    --agora-accent-hover: #244977;
+    --agora-link: #235388;
+    --agora-wash: #eaf1f8;
+    --agora-line: #dbe3ed;
+    --agora-navy: #10243e;
+    --agora-navy-raised: #1b3658;
+    --agora-on-navy: #d9e5f3;
+    --agora-font: "Pretendard Variable", "Segoe UI", system-ui, sans-serif;
+    --color-border-secondary: var(--agora-line);
+    --color-foreground-primary: var(--agora-ink);
+    --color-background-primary: #fff;
+}
+
+.sds-theme {
+    --sds-typography-body-font-family: var(--agora-font);
+    --sds-color-background-brand-default: var(--agora-accent);
+    --sds-color-background-brand-hover: var(--agora-accent-hover);
+    --sds-color-border-brand-default: var(--agora-accent);
+    --sds-color-text-brand-default: var(--agora-accent);
+    --sds-color-text-brand-on-brand: white;
+    --sds-color-background-default-default: white;
+    --sds-color-background-default-secondary: var(--agora-canvas);
+    --sds-color-background-default-secondary-hover: var(--agora-wash);
+    --sds-color-text-default-default: var(--agora-ink);
+    --sds-color-text-default-secondary: var(--agora-muted);
+    --sds-color-text-default-tertiary: var(--agora-muted);
+    --sds-color-border-default-default: var(--agora-line);
+    --sds-font-body-base: 400 1rem/1.5 var(--agora-font);
+    --sds-font-body-small: 400 .875rem/1.45 var(--agora-font);
+    --sds-font-body-small-strong: 600 .875rem/1.45 var(--agora-font);
+    --sds-font-body-strong: 600 1rem/1.5 var(--agora-font);
+    color-scheme: light;
+    color: var(--agora-ink);
+    font: var(--sds-font-body-base);
+    min-width: 0;
+    overflow-wrap: anywhere;
+    word-break: keep-all;
+}
+.sds-theme *, .sds-theme *::before, .sds-theme *::after {box-sizing: border-box}
+.sds-stack {display:flex; flex-direction:column; min-width:0}
+.sds-row {flex-direction:row}
+.sds-theme .sds-heading {font-weight:650; line-height:1.18; letter-spacing:-.022em; margin:0}
+.sds-heading-lg {font-size:clamp(1.6rem, 4vw, 2.05rem)}
+.sds-heading-sm {font-size:1.1rem}
+.sds-text-secondary {color:var(--agora-muted)}
+.sds-text {margin:0}
+.sds-card {background:#fff; border:1px solid var(--agora-line); border-radius:var(--radius-container)}
+.sds-theme .sds-button {border:0; min-height:2.5rem; white-space:normal; text-align:center; word-break:keep-all}
+.sds-theme .sds-button[data-variant="primary"] {background:var(--agora-accent); color:white}
+.sds-theme .sds-button[data-variant="primary"]:hover:enabled {background:var(--agora-accent-hover)}
+.sds-theme .sds-button[data-variant="secondary"] {background:white; color:var(--agora-ink); box-shadow:inset 0 0 0 1px var(--agora-line)}
+.sds-theme .sds-button[data-variant="ghost"] {background:transparent; color:var(--agora-accent)}
+.sds-theme .sds-button:is([data-variant="secondary"],[data-variant="ghost"]):hover:enabled {background:var(--agora-wash)}
+.sds-theme .sds-button[data-disabled] {opacity:.65}
+.sds-theme .sds-button:focus-visible, .sds-theme .input:focus-visible {
+    outline:2px solid var(--global-focus-ring-color);
+    outline-offset:2px;
+}
+.sds-theme :is(button,input,textarea,select) {font-family:inherit}
+.sds-theme .input {min-height:2.625rem; border:0; min-width:0}
+.sds-theme textarea.input {resize:vertical; line-height:1.45}
+.sds-field {display:grid; gap:var(--spacing-1); min-width:0}
+.sds-field label {font-size:.875rem; font-weight:600}
+.sds-field small, .sds-checkbox small {color:var(--agora-muted); display:block; font-size:.85rem}
+.sds-field .sds-field-error {color:#9f2726}
+.sds-checkbox {display:flex; align-items:flex-start; gap:var(--spacing-2)}
+.sds-checkbox input {height:1rem; width:1rem; margin:.25rem 0 0; flex:none; accent-color:var(--agora-accent)}
+.sds-theme progress {width:100%; accent-color:var(--agora-accent)}
+.sds-sr-only {position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%)}
+.sds-composer {display:grid; gap:var(--spacing-2)}
+.sds-composer button {justify-self:end}
+.sds-message-user {justify-self:end; align-self:end}
+.sds-bubble {background:var(--agora-wash); border-radius:var(--radius-lg); padding:var(--spacing-2) var(--spacing-3)}

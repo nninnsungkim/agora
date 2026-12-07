@@ -1,0 +1,35 @@
+body {margin:0; background:var(--agora-canvas);}
+#account { min-height: 100vh; display: grid; align-content: center; justify-items: center; padding: clamp(1rem, 4vw, 3rem); }
+#account > .sds-theme {width:min(100%, 54rem)}
+.account-column { width: 100%; margin-inline: auto; min-width: 0; overflow-wrap: anywhere; }
+.account-column header {
+    padding: .65rem 1rem;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    color:#fff;
+    background: var(--agora-navy);
+    border-radius: var(--radius-container);
+}
+.account-brand {display:inline-flex; align-items:center; gap:.6rem; font-size:1.5rem; font-weight:700}
+.account-column header img {border-radius:.55rem}
+.account-column header .sds-button[data-variant="ghost"] {color:var(--agora-on-navy)}
+.account-column header .sds-button[data-variant="ghost"]:hover:enabled {background:var(--agora-navy-raised); color:#fff}
+.account-column header .sds-button:focus-visible {outline-color:#accdf4}
+.account-column .sds-card {box-shadow:0 8px 20px -15px rgb(16 36 62 / .25);}
+.account-column :is(h1, p, button) { word-break: keep-all; overflow-wrap: anywhere; }
+.account-column h1[tabindex="-1"]:focus { outline:none; }
+.account-column .account-code { font-family: monospace; user-select: all; overflow-wrap: anywhere; }
+.account-column input { min-width: 0; }
+@media (min-width: 48rem) {
+    .account-column {display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.18fr)}
+    .account-column header {
+        grid-row:span 2;
+        padding:1.65rem;
+        min-height:24rem;
+        flex-direction:column;
+        align-items:start;
+        background: repeating-radial-gradient(circle at 90% 100%, transparent 0 19px, rgb(172 205 244 / .12) 20px 21px), var(--agora-navy);
+    }
+    .account-column > .sds-button {grid-column:2; justify-self:start}
+}

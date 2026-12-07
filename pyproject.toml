@@ -1,0 +1,13 @@
+[project]
+name = "little-agora"
+version = "0.1.0"
+description = "Agora family conversations and project studio"
+license = "AGPL-3.0-only"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+prepared-encoder = ["numpy>=1.26,<3", "onnxruntime>=1.19,<2", "tokenizers>=0.20,<1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

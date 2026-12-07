@@ -1,0 +1,21 @@
+# Set AGORA_PUBLIC_HOST on the proxy to the parent-facing hostname.
+{$AGORA_PUBLIC_HOST} {
+    handle /healthz {
+        respond 404
+    }
+    handle_path /downloads/* {
+        root * /srv/agora-downloads
+        @release path_regexp release (?i)^/[^/]+(?:/[^/]+)*\.(exe|dmg|zip|yml|blockmap|sha256)$
+        handle @release {
+            file_server
+        }
+        handle {
+            respond 404
+        }
+    }
+    handle {
+        reverse_proxy 127.0.0.1:8796 {
+            header_up X-Agora-Client-IP {remote_host}
+        }
+    }
+}
