@@ -1,0 +1,48 @@
+{
+  "ai-story-prize": [
+    {
+      "id": "story-prize-purpose",
+      "compare": "Hold the winning story and published rule constant. Imagine one contest rewards the story readers most enjoy, and a second rewards the entrant's storytelling decisions.",
+      "distinction": "Quality of the finished work and contribution by the entrant are different prize goals.",
+      "leave_to_child": "Pick what each prize should recognize and decide whether that changes the verdict under the rule everyone had.",
+      "skip_when": "The family already distinguished those prize goals or is working solely on how to find evidence of contribution."
+    },
+    {
+      "id": "story-decision-trace",
+      "compare": "Imagine two identical endings. One entrant chose one of several endings suggested by a helper. The other first decided what should happen and why, then had a helper put it into words.",
+      "distinction": "An identical final text can come from different creative decisions.",
+      "leave_to_child": "Decide which choices should count and what a judge could reasonably learn about them.",
+      "skip_when": "The family has already tested whether a finished draft reveals these choices or is deciding a different contest question."
+    },
+    {
+      "id": "story-access",
+      "compare": "Imagine two entrants with similar starting ideas and the same published rule. Only one can use a powerful optional writing tool. Keep the resulting stories unspecified.",
+      "distinction": "Permission to use a tool and practical access to it are different issues.",
+      "leave_to_child": "Decide if access matters to this contest and propose a future rule only if they think it does.",
+      "skip_when": "Access has already been explored or the family wants to settle what happened in the current story first."
+    }
+  ],
+  "garden-vote": [
+    {
+      "id": "garden-size-of-stake",
+      "compare": "Keep the vote tally and the loss of a quiet space fixed. In one version the bigger field saves a few minutes of waiting; in the other it supplies the only place anyone can play.",
+      "distinction": "The same tally can represent different consequences.",
+      "leave_to_child": "Decide whether both votes deserve the same decision and what information should count.",
+      "skip_when": "They already weighed comparable consequences or are investigating a specific layout."
+    },
+    {
+      "id": "garden-reversible-trial",
+      "compare": "Imagine marking out a small passing lane for one week without changing the garden permanently. Agree in advance what evidence would justify keeping or removing the lane.",
+      "distinction": "A reversible trial can test a compromise before a hard-to-undo decision.",
+      "leave_to_child": "Choose what to observe for both uses and decide how the trial could be stopped.",
+      "skip_when": "The family already proposed and specified a trial or is focused on who gets to decide."
+    },
+    {
+      "id": "garden-ballot",
+      "compare": "Imagine the same students voting first on full conversion versus no change, then choosing among keeping the garden, trying shared use or converting it.",
+      "distinction": "A vote reveals preferences among the options it includes.",
+      "leave_to_child": "Decide what the first tally can support and which options deserve a vote.",
+      "skip_when": "They already examined how the ballot shaped the result or are checking what physical designs could work."
+    }
+  ]
+}

@@ -1,1 +1,116 @@
-[]
+[
+  {
+    "id": "LG001",
+    "educational_opportunity": "Choose whose experience to ask about, then use what you learn to make a case for the field.",
+    "title": "Save the Soccer Field",
+    "kind": "discussion",
+    "interest": "community",
+    "age_min": 7,
+    "age_max": 9,
+    "opening": "Pretend I'm the principal. I just gave the soccer field to the teachers at lunch, and the kids don't get a vote. You've got until the bell to change my mind. What's your move?",
+    "session_guide": {
+      "minutes": 15,
+      "materials": [],
+      "explore": "Play the principal and let the child try their plan on you. Give it a real effect: a good argument can change your mind. If their plan draws a crowd without reaching you, tell them everybody heard it and your rule is still up. What do they try next? If they wonder why people march, tell them about the 1913 Washington march for women's right to vote. Those marchers were fighting for a right, and the school rule is a pretend problem.",
+      "wrap_up": "Ring an imaginary bell. Let the child say what happens tomorrow: what rule goes on the field sign, or what their first move will be if the rule stays."
+    },
+    "source": {
+      "title": "Analyzing a Photograph of a Suffrage Parade",
+      "publisher": "National Archives Foundation, DocsTeach",
+      "url": "https://docsteach.org/lesson/analyzing-a-photograph-of-a-suffrage-parade/",
+      "rights_label": "CC0 1.0",
+      "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptation": "Little Agora wrote the fictional school role-play and used the source's historical suffrage march as optional context."
+    },
+    "prepared_investigations": [
+      {
+        "id": "march-test-objection",
+        "distinction": "Getting a yes may depend on what the other side stands to lose.",
+        "move": "If the principal hears the plan and is unconvinced, give the child's idea a specific objection to work with, such as when the teachers would get their turn. Let the child decide whether to bargain or push for a different process.",
+        "skip_when": "The child has already dealt with the principal's objection or has changed the rule."
+      },
+      {
+        "id": "march-audience",
+        "distinction": "Reaching a crowd and reaching the person who can act",
+        "move": "If the child can get a crowd's attention, ask who in that crowd could get the principal to act and what they might do.",
+        "skip_when": "The child has already compared the audiences or moved to a new question."
+      }
+    ]
+  },
+  {
+    "id": "LG002",
+    "educational_opportunity": "Choose a detail you want to see and use it to work out what the mystery device might do.",
+    "title": "The Invention With No Label",
+    "kind": "discussion",
+    "interest": "inventions",
+    "age_min": 8,
+    "age_max": 11,
+    "opening": "I found an old drawing of a gadget with the label torn off. There's a glass bubble, a tiny loop, and wires. You get one close-up before you guess. Where should I zoom in?",
+    "session_guide": {
+      "minutes": 15,
+      "materials": [],
+      "explore": "Give just the clue they pick: the glass holds almost no air, the loop is hair-thin, or the wires bring electricity to the loop. If they make a guess, let them ask for one clue that would settle it. Reveal that the loop glows and the drawing shows an early electric lamp. If they spot it right away, jump straight to the rematch.",
+      "wrap_up": "Swap roles. The child invents a gadget and gives one detail at a time while you guess. Let them choose when a clue is clear enough to give the game away."
+    },
+    "source": {
+      "title": "Patent Analysis: Thomas Edison's Lightbulb",
+      "publisher": "National Archives Foundation, DocsTeach",
+      "url": "https://docsteach.org/lesson/patent-analysis-thomas-edisons-lightbulb/",
+      "rights_label": "CC0 1.0",
+      "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptation": "Adapted from an obscured patent drawing into a fictional clue game with a child-designed rematch."
+    },
+    "prepared_investigations": [
+      {
+        "id": "lamp-test-two-guesses",
+        "distinction": "A clue that fits a guess and a clue that distinguishes two guesses",
+        "move": "Ask which feature would make more sense if it were a lamp than if it were the child's other candidate invention.",
+        "skip_when": "The child has compared two credible explanations using specific clues."
+      },
+      {
+        "id": "lamp-rematch-clue",
+        "distinction": "A clue can narrow the possibilities without revealing the answer.",
+        "move": "If the child's opening clue could describe nearly anything, ask for one part that would rule out your best wrong guess.",
+        "skip_when": "The child's clues already let the adult make and revise a plausible guess."
+      }
+    ]
+  },
+  {
+    "id": "LG003",
+    "educational_opportunity": "Invent a way to make someone want to remove a coat, then change your idea after hearing their reason.",
+    "title": "Bet You Can't Get My Coat Off",
+    "kind": "story",
+    "interest": "stories",
+    "age_min": 7,
+    "age_max": 10,
+    "opening": "I'm wearing my biggest coat and I'm keeping it on. You get one weather power. Can you make me want to take it off?",
+    "session_guide": {
+      "minutes": 12,
+      "materials": [],
+      "explore": "Play the traveler and react to the child's idea. If they send a freezing gust, pull the pretend coat tighter and let them try a different move. If they warm you up, start fanning yourself. When it fits, tell how the Wind made the traveler grip the cloak and the Sun made them take it off and seek shade.",
+      "wrap_up": "Play a rematch on a scorching day. This time your traveler wants to cool off. Let the child call which power wins, or invent a new one and tell you what it would do."
+    },
+    "source": {
+      "title": "The North Wind & the Sun, The Aesop for Children (1919)",
+      "publisher": "Rand, McNally & Co., via the Library of Congress",
+      "url": "https://www.read.gov/aesop/143.html",
+      "rights_label": "U.S. public domain",
+      "rights_url": "https://www.loc.gov/item/19014083/",
+      "adaptation": "Little Agora added a weather-power role-play and a rematch to an original retelling of the public-domain fable."
+    },
+    "prepared_investigations": [
+      {
+        "id": "wind-incentive-effect",
+        "distinction": "Trying harder and changing what the traveler wants to do",
+        "move": "If the child keeps making the gust stronger, play the traveler gripping harder each time. Ask what would make you loosen your grip by choice.",
+        "skip_when": "The child already connected the traveler's choices to feeling cold or hot."
+      },
+      {
+        "id": "wind-change-the-rule",
+        "distinction": "Winning one contest and being stronger in every situation",
+        "move": "Change the goal to cooling a hot traveler and ask what evidence would decide the new contest.",
+        "skip_when": "The child already distinguished the contest rule from having greater power in general."
+      }
+    ]
+  }
+]

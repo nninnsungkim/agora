@@ -1,1 +1,78 @@
-[]
+[
+  {
+    "id": "LG201",
+    "educational_opportunity": "Try a rule on two visitors and decide whether to keep it, change it or make an exception.",
+    "title": "The Door in Your Kitchen",
+    "kind": "discussion",
+    "interest": "community",
+    "age_min": 8,
+    "age_max": 11,
+    "opening": "Pretend a door in your kitchen opens right onto the train station. I'm a neighbor who's about to miss the last train. I knock on your front door. Do you let me use the shortcut?",
+    "session_guide": {
+      "minutes": 10,
+      "materials": [],
+      "explore": "Play the neighbor and let the child's first decision stand. Next morning, word about the shortcut has spread and there are three people on the doorstep. Ask what they would put on a sign so you can work out who gets in. Try their rule as one new visitor. If everyone can use it, knock while the family is asleep. If only friends can use it, play a new neighbor who knows nobody. If the shortcut stays closed, play a neighbor who wants to arrange one trip in advance. If they invent a different rule, try an edge case of that rule. Let them keep it, change it, or decide this visitor can be an exception.",
+      "wrap_up": "Swap roles. The child knocks as a visitor of their choice and you follow their rule as written. Give them the last word on what goes on the door."
+    },
+    "source": {
+      "title": "The Masterpiece Conundrum",
+      "publisher": "Astra Nova and ClassDojo",
+      "url": "https://ideas.classdojo.com/i/the-masterpiece-conundrum/",
+      "rights_label": "Reference only",
+      "rights_url": "https://www.classdojo.com/terms/",
+      "adaptation": "Little Agora wrote this original shortcut scenario and role-play. Astra Nova's discussion design informed the use of a choice that becomes harder when another person is affected."
+    },
+    "prepared_investigations": [
+      {
+        "id": "kitchen-shortcut-read-the-sign",
+        "distinction": "An owner can make a one-time decision or set a rule a visitor could follow without knowing them.",
+        "move": "After the first decision, play a second visitor whose situation differs in just one respect. Point back to the child's own words and let the child decide whether they apply here.",
+        "skip_when": "The child is still making a first decision, has already tested the rule on another visitor, or has moved to a different question."
+      },
+      {
+        "id": "kitchen-shortcut-build-an-exception",
+        "distinction": "An exception made for one person can become a condition another person can rely on.",
+        "move": "If the child would make an exception, play a visitor who qualifies for the same reason. Let the child decide how to explain the exception on the sign.",
+        "skip_when": "The child has already said when an exception applies or chooses to handle visits case by case."
+      }
+    ]
+  },
+  {
+    "id": "LG202",
+    "educational_opportunity": "Choose what a museum visitor might see in a mark and revise how you present it without changing the mark.",
+    "title": "The Museum of One Mark",
+    "kind": "story",
+    "interest": "stories",
+    "age_min": 7,
+    "age_max": 11,
+    "opening": "I've got a museum with one empty frame. Let's each put one mark on a scrap of paper. You're the curator. Which one would you hang, or would you leave the frame empty?",
+    "session_guide": {
+      "minutes": 10,
+      "materials": ["Three scraps of paper", "A pencil or marker"],
+      "explore": "Make a mark each and let the child choose. Ask what earned that spot. Then make a third entry that puts their criterion to the test. If a signature counts, sign a blank scrap. If the mark must be deliberate, make a look-alike mark with a pretend pen slip. If being in the frame is what counts, swap the displayed scrap for the one they left out. Let the child decide whether this new entry fits their rule. If they are happy with more than one kind of art, have them decide what they would display together when there's room for a second frame.",
+      "wrap_up": "Swap jobs. You name something you'd look for in an exhibit and the child makes a surprise entry for it. Hang it, leave it out, or let the child talk you into a different exhibition."
+    },
+    "source": {
+      "title": "The Dot, Teaching Children Philosophy discussion guide",
+      "publisher": "Sarah Magid and Daniel Gorter, edited by the Janet Prindle Institute for Ethics",
+      "url": "https://www.prindleinstitute.org/books/the-dot/",
+      "rights_label": "CC BY 4.0",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "adaptation": "Little Agora adapted the guide's one-mark activity and art counterexamples into a two-person mini-museum and role swap. A family copy of Peter H. Reynolds's book is an optional companion."
+    },
+    "prepared_investigations": [
+      {
+        "id": "one-mark-test-the-criterion",
+        "distinction": "A reason for hanging one mark can become a rule with surprising consequences for a different piece.",
+        "move": "After the child gives a reason, change just the feature their reason depends on. Compare the same mark with and without a signature or take it out of the frame, whichever fits what the child said. Let them decide what still counts.",
+        "skip_when": "The child has already tested their own rule on a second work or is still happily making marks."
+      },
+      {
+        "id": "one-mark-art-versus-favorite",
+        "distinction": "Counting as art and earning the only exhibition spot can be separate decisions.",
+        "move": "If they reject one mark because they like the other better, give the rejected work its own empty frame in a pretend second room. Ask whether it could go there and what kind of exhibit would suit it.",
+        "skip_when": "The child already separates personal taste from what can count as art or has another reason for rejecting the work."
+      }
+    ]
+  }
+]

@@ -1,0 +1,413 @@
+{
+  "schema_version": "coaching.benchmark.registry.v1",
+  "created_at": "2026-11-22",
+  "policy": {
+    "split_unit": "Whole source conversation and shared family/student/tutor; derived variants stay together.",
+    "unknown_existing_cases": "DEVELOPMENT_UNTIL_EXPLICITLY_REGISTERED",
+    "validation": "Reserved only; no model execution or quality claims in an offline regression run.",
+    "quality": "Historical responses reviewed separately; no automatic quality grade from technical PASS.",
+    "paid_execution": "Not available in this runner. New diagnostics need a declared experiment and user authorization."
+  },
+  "validation_reserve": "evaluations/coaching_loop/validation_reserve.json",
+  "development_conversations": [
+    {
+      "conversation_id": "tree-origins-parent-child",
+      "split": "development",
+      "source_path": "evaluations/coaching_loop/development_sources/tree-origins-parent-child.json",
+      "content_sha256": "b777752f9adb09ce12f2e388fe6c295367cf3d7e550fa6cc072fa391a462e79f",
+      "leakage_keys": [
+        "published-family:tree-origins-parent-child"
+      ],
+      "status": "USED_FOR_DEVELOPMENT",
+      "evidence_kind": "PUBLIC_LICENSED_TRANSCRIPT"
+    },
+    {
+      "conversation_id": "black-box-parent-daughter",
+      "split": "development",
+      "source_path": "evaluations/coaching_loop/development_sources/black-box-parent-daughter.json",
+      "content_sha256": "7b8360d0dae72d42436ad3dc542bee46de2277f4c863ea8312f234d1df9f0f3a",
+      "leakage_keys": [
+        "published-family:black-box-parent-daughter"
+      ],
+      "status": "USED_FOR_DEVELOPMENT",
+      "evidence_kind": "PUBLIC_LICENSED_TRANSCRIPT"
+    },
+    {
+      "conversation_id": "conundrum:ai-story-prize",
+      "split": "development",
+      "source_path": "reports/conundrum-glances-20261115/real/audit.json",
+      "leakage_keys": [
+        "authored-discussion:ai-story-prize"
+      ],
+      "status": "USED_FOR_DEVELOPMENT",
+      "evidence_kind": "AUTHORED_ENGLISH_TEXT"
+    },
+    {
+      "conversation_id": "conundrum:rescued-map",
+      "split": "development",
+      "source_path": "reports/conundrum-glances-20261115/real/audit.json",
+      "leakage_keys": [
+        "authored-discussion:rescued-map"
+      ],
+      "status": "USED_FOR_DEVELOPMENT",
+      "evidence_kind": "AUTHORED_ENGLISH_TEXT"
+    }
+  ],
+  "feedback_archive": [
+    {
+      "id": "feedback-explicit-use-and-reasoning-1",
+      "case_id": "explicit-use-and-reasoning",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/explicit-use-and-reasoning-1-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-1-output.json",
+      "decision_path": "reports/feedback-loop-20261121/explicit-use-and-reasoning-1-decision.json"
+    },
+    {
+      "id": "feedback-prior-intention-not-coach-use-1",
+      "case_id": "prior-intention-not-coach-use",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/prior-intention-not-coach-use-1-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-2-output.json",
+      "decision_path": "reports/feedback-loop-20261121/prior-intention-not-coach-use-1-decision.json"
+    },
+    {
+      "id": "feedback-independent-child-idea-1",
+      "case_id": "independent-child-idea",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/independent-child-idea-1-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-3-output.json",
+      "decision_path": "reports/feedback-loop-20261121/independent-child-idea-1-decision.json"
+    },
+    {
+      "id": "feedback-unrendered-matching-parent-1",
+      "case_id": "unrendered-matching-parent",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/unrendered-matching-parent-1-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-4-output.json",
+      "decision_path": "reports/feedback-loop-20261121/unrendered-matching-parent-1-decision.json"
+    },
+    {
+      "id": "feedback-parent-started-before-render-1",
+      "case_id": "parent-started-before-render",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/parent-started-before-render-1-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-5-output.json",
+      "decision_path": "reports/feedback-loop-20261121/parent-started-before-render-1-decision.json"
+    },
+    {
+      "id": "feedback-use-without-demonstrated-understanding-1",
+      "case_id": "use-without-demonstrated-understanding",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/use-without-demonstrated-understanding-1-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-6-output.json",
+      "decision_path": "reports/feedback-loop-20261121/use-without-demonstrated-understanding-1-decision.json"
+    },
+    {
+      "id": "feedback-use-without-demonstrated-understanding-2",
+      "case_id": "use-without-demonstrated-understanding",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/use-without-demonstrated-understanding-2-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-7-output.json",
+      "decision_path": "reports/feedback-loop-20261121/use-without-demonstrated-understanding-2-decision.json"
+    },
+    {
+      "id": "feedback-parent-started-before-render-2",
+      "case_id": "parent-started-before-render",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/parent-started-before-render-2-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-8-output.json",
+      "decision_path": "reports/feedback-loop-20261121/parent-started-before-render-2-decision.json"
+    },
+    {
+      "id": "feedback-unrendered-matching-parent-2",
+      "case_id": "unrendered-matching-parent",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/unrendered-matching-parent-2-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-9-output.json",
+      "decision_path": "reports/feedback-loop-20261121/unrendered-matching-parent-2-decision.json"
+    },
+    {
+      "id": "feedback-independent-child-idea-2",
+      "case_id": "independent-child-idea",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/independent-child-idea-2-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-10-output.json",
+      "decision_path": "reports/feedback-loop-20261121/independent-child-idea-2-decision.json"
+    },
+    {
+      "id": "feedback-prior-intention-not-coach-use-2",
+      "case_id": "prior-intention-not-coach-use",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/prior-intention-not-coach-use-2-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-11-output.json",
+      "decision_path": "reports/feedback-loop-20261121/prior-intention-not-coach-use-2-decision.json"
+    },
+    {
+      "id": "feedback-explicit-use-and-reasoning-2",
+      "case_id": "explicit-use-and-reasoning",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-loop-20261121/explicit-use-and-reasoning-2-snapshot.json",
+      "output_path": "reports/feedback-loop-20261121/request-12-output.json",
+      "decision_path": "reports/feedback-loop-20261121/explicit-use-and-reasoning-2-decision.json"
+    }
+  ],
+  "followup_archive": [
+    {
+      "id": "followup-independent-child-idea",
+      "case_id": "independent-child-idea",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-continuing-20261121/independent-fix/independent-child-idea/checkpoint-45000-snapshot.json",
+      "output_path": "reports/feedback-continuing-20261121/independent-fix/request-1-output.json",
+      "decision_path": "reports/feedback-continuing-20261121/independent-fix/independent-child-idea/checkpoint-45000-decision.json"
+    },
+    {
+      "id": "followup-use-without-demonstrated-understanding",
+      "case_id": "use-without-demonstrated-understanding",
+      "conversation_id": "tree-origins-parent-child",
+      "recorded_model": "gpt-6.1-terra",
+      "evidence_kind": "AUTHORED_WITH_PUBLIC_OPENING",
+      "snapshot_path": "reports/feedback-continuing-20261121/fixed/use-without-demonstrated-understanding/checkpoint-45000-snapshot.json",
+      "output_path": "reports/feedback-continuing-20261121/fixed/request-5-output.json",
+      "decision_path": "reports/feedback-continuing-20261121/fixed/use-without-demonstrated-understanding/checkpoint-45000-decision.json"
+    }
+  ],
+  "metadata_audit": {
+    "path": "reports/conundrum-glances-20261115/real/audit.json",
+    "sha256": "e9554eeba68a4948ef0ea59f33c146c4e5d6db1bf37fe4cf393f3aecd5665d42"
+  },
+  "regression_modules": [
+    "tests.test_learning_feedback",
+    "tests.test_learning_attribution",
+    "tests.test_metadata_isolation",
+    "tests.test_pending_learning_followup",
+    "tests.test_coaching_cadence"
+  ],
+  "sources": [
+    {
+      "path": "evaluations/coaching_loop/development_sources/black-box-parent-daughter.json",
+      "sha256": "7039763349ea17bed1e3db541df26e586bebf56414459838c06ade81059d7dc8"
+    },
+    {
+      "path": "evaluations/coaching_loop/development_sources/tree-origins-parent-child.json",
+      "sha256": "9f86464fd88947469395930241d20ae772ef12ed9cb9674a11eb753a52c1ac97"
+    },
+    {
+      "path": "evaluations/coaching_loop/validation_reserve.json",
+      "sha256": "2cced1367ab082ce57c2d541a66eba2f8b3269bd3a455af06196d6053eb291bd"
+    },
+    {
+      "path": "evaluations/coaching_loop/validation_sources/tutormoments-README.md",
+      "sha256": "1984f1990f533ded9c45c256e85734a38236c3a6957f15997df248fedfa85709"
+    },
+    {
+      "path": "reports/conundrum-glances-20261115/real/audit.json",
+      "sha256": "e9554eeba68a4948ef0ea59f33c146c4e5d6db1bf37fe4cf393f3aecd5665d42"
+    },
+    {
+      "path": "reports/feedback-continuing-20261121/fixed/request-5-output.json",
+      "sha256": "89336f1801b4a2eae980829a76c48c8adc9049f08746e43ce98650263c5c25bf"
+    },
+    {
+      "path": "reports/feedback-continuing-20261121/fixed/use-without-demonstrated-understanding/checkpoint-45000-decision.json",
+      "sha256": "54dee7e5a32652eb025b4d354905f9ef3d62f93e08a229357c8fe0120f1ef4e4"
+    },
+    {
+      "path": "reports/feedback-continuing-20261121/fixed/use-without-demonstrated-understanding/checkpoint-45000-snapshot.json",
+      "sha256": "10e97626d85aaed32374efa34ec15022946297b2f018fd6bf56fa2efba9a6921"
+    },
+    {
+      "path": "reports/feedback-continuing-20261121/independent-fix/independent-child-idea/checkpoint-45000-decision.json",
+      "sha256": "cd4562cdae96d87dff2eb8abf7ab198eac07bb017c99b1d570e526df68ea0930"
+    },
+    {
+      "path": "reports/feedback-continuing-20261121/independent-fix/independent-child-idea/checkpoint-45000-snapshot.json",
+      "sha256": "e1fda363aae966c924bc8a548823584998a57c57dbd392178fd2ddf254e10eb1"
+    },
+    {
+      "path": "reports/feedback-continuing-20261121/independent-fix/request-1-output.json",
+      "sha256": "8209b921e67d6ecdd9f90b488b23361d3edfd6da21cb5ec8a75aa15347f0ee6e"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/explicit-use-and-reasoning-1-decision.json",
+      "sha256": "0e1816115d6bf4fa2813fa481791cc19fdbaf95b8dbff27ab7e754e905a6a1d6"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/explicit-use-and-reasoning-1-snapshot.json",
+      "sha256": "f41b414ff6a879a7c73d5647ad58d6f6ca4826e686841a0cd892043cd2f02aaf"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/explicit-use-and-reasoning-2-decision.json",
+      "sha256": "77540299954679681d68bd8154260199e3d7d8f0cd541c233edbd785bd49e763"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/explicit-use-and-reasoning-2-snapshot.json",
+      "sha256": "f41b414ff6a879a7c73d5647ad58d6f6ca4826e686841a0cd892043cd2f02aaf"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/independent-child-idea-1-decision.json",
+      "sha256": "bc2b138f4ba5a3784b3df7f825e5f5ad812866c5156ce05f831d07014f8d7deb"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/independent-child-idea-1-snapshot.json",
+      "sha256": "a7410b3b3f68922d79a56070c6cac4ec91701fc7a4f7d420236f4e1bccacb52a"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/independent-child-idea-2-decision.json",
+      "sha256": "20c93f3046b2e0e24925958527f5afccfa8e9fb4bbb999fbd94f4fc1097ca5e9"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/independent-child-idea-2-snapshot.json",
+      "sha256": "a7410b3b3f68922d79a56070c6cac4ec91701fc7a4f7d420236f4e1bccacb52a"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/parent-started-before-render-1-decision.json",
+      "sha256": "1156c440efe43c3981a5172ca74857cff5cfb5dcbc2b068146de032bfa00f2b3"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/parent-started-before-render-1-snapshot.json",
+      "sha256": "8b9675d11352fbd8a26bfc177cec9b35bd75d027b1d0631a0d118e841ac195f7"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/parent-started-before-render-2-decision.json",
+      "sha256": "8142b8213ce76abaaeefd93f314e4429e04395b86a571ceb0d54ad1c0bb225c7"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/parent-started-before-render-2-snapshot.json",
+      "sha256": "8b9675d11352fbd8a26bfc177cec9b35bd75d027b1d0631a0d118e841ac195f7"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/prior-intention-not-coach-use-1-decision.json",
+      "sha256": "84b7bae9ccac3f8e5765898e6af6fe9014a093cc7507f3db47866941186cc1dd"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/prior-intention-not-coach-use-1-snapshot.json",
+      "sha256": "b5e540c7b62b30b4ef649a0f24e7aa811c219fa4ff49966ad8085a8346ed812e"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/prior-intention-not-coach-use-2-decision.json",
+      "sha256": "736f633d482e7566835acb5532879be2b29993b41359c1d6e3fc7d96c8ef777a"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/prior-intention-not-coach-use-2-snapshot.json",
+      "sha256": "b5e540c7b62b30b4ef649a0f24e7aa811c219fa4ff49966ad8085a8346ed812e"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-1-output.json",
+      "sha256": "bba32d687f0eb7fccfaae2f1fd6d2291646f76af509bed5b4af21afb3e88497e"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-10-output.json",
+      "sha256": "ae1029be057eb6f022e3d139bae5e8bf6db489966c5254233aaa8aa859dad7c7"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-11-output.json",
+      "sha256": "7352a8d9617f342937d5230b6e3ccca1b6d8bafac90c128ef8ca5fc886774408"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-12-output.json",
+      "sha256": "7fd01922811752d1dd89830bda28bed9d1665ed62b0844c4372e389bfadaf23c"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-2-output.json",
+      "sha256": "7352a8d9617f342937d5230b6e3ccca1b6d8bafac90c128ef8ca5fc886774408"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-3-output.json",
+      "sha256": "a16cee6b31eb6503bfd22a22cfa4206098fc240edb96eda2cab412f5cf5455c1"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-4-output.json",
+      "sha256": "1e11d882cd6b07581797c6d79c6f8b49fdaab565f361d50a28bc8ef9cd484827"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-5-output.json",
+      "sha256": "31729475f5b75e3deeab2205a36aefefec2d9b30880cba97c9b01a56ccd8e514"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-6-output.json",
+      "sha256": "32ddc744283cd908918506e40791c31e1c9a3adf1e4403f56460fdbc0dccd2b7"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-7-output.json",
+      "sha256": "e507d2d3f48162c76799abdeab7c48c6047c23576cb186ae286be76b2f1acde8"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-8-output.json",
+      "sha256": "b29bbc166beb49027c209e5b5f1f2707a6c41966c81633bd9aced2a09873df0f"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/request-9-output.json",
+      "sha256": "0816dc718b43144a8d9e54be5a4dab484132f6b5694d8c71e2186bf457c0e654"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/result.json",
+      "sha256": "ce878e77e0ecadcee871b97cea8e40e96485385cea10fde358706290eea3c652"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/unrendered-matching-parent-1-decision.json",
+      "sha256": "bf2c3450d218de5ccf2c0deada2d6d7918ba429426b6a1c73d5d0099ae135c89"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/unrendered-matching-parent-1-snapshot.json",
+      "sha256": "94a7520f29915facbbe568e8fb8429b6d24a4931dd94d351372f2e196007dbfe"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/unrendered-matching-parent-2-decision.json",
+      "sha256": "b0202ac01021fde535af29dccc4fec272324a437a3e035de6a5cafd1dcf1d463"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/unrendered-matching-parent-2-snapshot.json",
+      "sha256": "94a7520f29915facbbe568e8fb8429b6d24a4931dd94d351372f2e196007dbfe"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/use-without-demonstrated-understanding-1-decision.json",
+      "sha256": "255a2c9f25d87eee978a09fce79dcb5e76b55212f126c3346e1f0e989b0ddfe4"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/use-without-demonstrated-understanding-1-snapshot.json",
+      "sha256": "03cafb07f6a5af6429e5159669bda64b5409d76c8b476665cc9320d42fa08a57"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/use-without-demonstrated-understanding-2-decision.json",
+      "sha256": "5883c79e70e232d18d61ebac555ee1566f320f005d3bd9115598cd3a14a64b2a"
+    },
+    {
+      "path": "reports/feedback-loop-20261121/use-without-demonstrated-understanding-2-snapshot.json",
+      "sha256": "03cafb07f6a5af6429e5159669bda64b5409d76c8b476665cc9320d42fa08a57"
+    },
+    {
+      "path": "reports/session-preparation-20261121/preview-cases/tree-origins-parent-child.json",
+      "sha256": "81b129588042af933bd73062e9c870346d0a030892ebe7d082a633b904e68517"
+    },
+    {
+      "path": "reports/session-preparation-20261121/preview-tree-origins/audit.json",
+      "sha256": "154e8c646038856fcdad744fa4c68bdb48eda6feaaba20e55195611d0da8b610"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "LG101": {
+    "markers": ["What Did I Create?", "without revealing the total number of squares"],
+    "rights_markers": ["Creative Commons Attribution 4.0"],
+    "rights_evidence_url": "https://illustrativemathematics.org/terms-of-use/"
+  },
+  "LG102": {
+    "markers": ["Locate Unit Fractions on the Number Line", "partitioning number lines that extend beyond one"],
+    "rights_markers": ["Creative Commons Attribution 4.0"],
+    "rights_evidence_url": "https://illustrativemathematics.org/terms-of-use/"
+  },
+  "LG103": {
+    "markers": ["Condensation and the Water Cycle", "water on the outside of a cold glass"],
+    "rights_markers": ["in the U.S. public domain"]
+  },
+  "LG104": {
+    "markers": ["Paper Rockets", "the importance of having fins for control"],
+    "rights_markers": ["This publication is in the Public Domain", "credit NASA as the source"]
+  }
+}

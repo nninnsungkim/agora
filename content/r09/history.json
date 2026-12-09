@@ -1,1 +1,914 @@
-[]
+[
+  {
+    "id": "037",
+    "sources": [
+      {
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/item/today-in-history/november-18/"
+      }
+    ],
+    "en": {
+      "title": "Whose noon is on the ticket?",
+      "aim": "See what two people have to agree on for a time to be useful.",
+      "opening": "Towns once set their own clocks. In 1883 railroads started using time zones. Suppose the railroads hadn't switched. Your ticket says noon. Which clock should I look at?",
+      "explore": "Invent two trains that meet at Willow. The first company prints its arrival as noon by its home-town clock. The other prints its departure as noon by Willow's clock. What information would let a traveler decide whether to run?",
+      "branches": [
+        [
+          "Your child wants both clocks on the ticket",
+          "I'm holding the ticket upside down in a hurry. How can I tell which time belongs to my stop?"
+        ],
+        [
+          "Your child says to count minutes instead",
+          "Twenty minutes from when? Show me what we'd both see that starts the count."
+        ]
+      ],
+      "finish": "Take turns being the traveler and the conductor. Finish when you can tell whether the connection works, or can name what the ticket leaves out.",
+      "readings": [
+        [
+          "A local noon and a railroad noon",
+          "Railroads adopted common time zones on November 18, 1883. A standard clock let stations within one zone give passengers the same reference. Our two-stop journey is invented.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "기차표에 적힌 열두 시는 어느 마을 열두 시일까?",
+      "aim": "시간 하나가 두 사람에게 통하려면 먼저 무엇을 약속해야 하는지 살펴봐요.",
+      "opening": "옛날에는 마을마다 자기 시계를 맞췄대. 1883년에 철도 회사들이 시간대를 정했어. 계속 마을 시계를 썼다면, 표에 적힌 열두 시는 어느 시계로 봐야 할까?",
+      "explore": "두 기차가 버들역에서 만난다고 해 보세요. 첫 회사 표에는 본사가 있는 마을 시계로 정오 도착, 다음 회사 표에는 버들역 시계로 정오 출발이라고 적혀 있어요. 손님이 뛰어갈지 결정하려면 무엇을 더 알아야 할까요?",
+      "branches": [
+        [
+          "표에 시각을 둘 다 적자고 하면",
+          "급해서 표를 거꾸로 들고 봐도 어느 게 내 역 시간인지 알 수 있을까?"
+        ],
+        [
+          "몇 분 남았는지 쓰자고 하면",
+          "언제부터 세는 몇 분이야? 우리 둘 다 보고 셀 수 있는 걸 골라 볼까?"
+        ]
+      ],
+      "finish": "손님과 차장을 바꿔 맡아 보세요. 갈아탈 수 있는지 알게 되거나 표에서 빠진 정보를 찾으면 마쳐요.",
+      "readings": [
+        [
+          "마을의 정오와 기차의 정오",
+          "1883년 11월 18일 북미 철도 회사들이 공통 시간대를 도입했어요. 같은 시간대 안에 있는 역들은 승객에게 같은 기준으로 시각을 알릴 수 있게 됐어요. 앞의 두 정거장은 우리가 상상한 여행이에요.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "038",
+    "sources": [
+      {
+        "publisher": "US National Park Service",
+        "url": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm"
+      }
+    ],
+    "en": {
+      "title": "Yellowstone without a single picture",
+      "aim": "Work out what would help someone judge a place from far away.",
+      "opening": "In 1871 an expedition recorded Yellowstone. In 1872 it became a national park. Imagine the pictures never made it to Congress. What would make me believe the place was worth protecting?",
+      "explore": "Take opposite jobs. Your child has been there and may describe one sight. You decide what evidence you'd need before setting the land aside. Let them question your test, too.",
+      "branches": [
+        [
+          "Your child would send a witness",
+          "What could a second visitor check that the first might have gotten wrong?"
+        ],
+        [
+          "Your child invents a map or measurements",
+          "What part of being there would I still miss if that was all you sent?"
+        ]
+      ],
+      "finish": "Choose what to send with the report and one thing you'd have to go and see for yourself.",
+      "readings": [
+        [
+          "What Congress could see",
+          "The Hayden expedition brought back records including photographs and paintings. These made distant features visible to people considering the park. The record cannot tell us how Congress would have voted without pictures. William Henry Jackson photographed the landscape and Thomas Moran painted it. A photograph records what fell within its frame. A painting can direct attention across a wider scene. Compare what each could contribute before calling either one proof.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "옐로스톤 사진을 한 장도 못 본 의원이라면?",
+      "aim": "멀리 있는 장소의 가치를 판단할 때 어떤 증거가 도움이 되는지 생각해요.",
+      "opening": "1871년 조사대가 옐로스톤을 기록했고 이듬해 그곳이 국립공원이 됐어. 그림과 사진이 의회에 도착하지 않았다면 넌 나한테 뭘 보내겠어?",
+      "explore": "아이는 그곳에 다녀온 사람, 부모는 한 번도 못 본 사람이 되세요. 아이가 한 장면을 들려주면 부모도 땅을 보호하기 전에 꼭 확인하고 싶은 점을 이야기해요. 아이가 그 기준에 이의를 제기해도 좋아요.",
+      "branches": [
+        [
+          "다녀온 사람을 한 명 더 보내겠다면",
+          "먼저 간 사람이 잘못 봤을 수도 있는 것 중에 두 번째 사람이 확인할 수 있는 건 뭘까?"
+        ],
+        [
+          "지도나 측정값을 보내겠다면",
+          "그것만 보면 내가 거기 가야 알 수 있는 건 뭐가 남을까?"
+        ]
+      ],
+      "finish": "보고서와 함께 보낼 것 하나, 직접 가봐야 알 것 하나를 골라 마쳐요.",
+      "readings": [
+        [
+          "의회가 볼 수 있었던 것",
+          "헤이든 조사대는 사진과 그림을 포함한 기록을 가져왔어요. 멀리 있는 의원들도 그 풍경을 볼 수 있었죠. 사진이 없었을 때의 표결 결과는 역사 기록으로 알 수 없어요. 윌리엄 헨리 잭슨은 현장을 사진에 담았고 토머스 모런은 그림으로 남겼음. 사진에는 카메라가 향한 범위가 담기고, 그림은 넓은 풍경 중 특정 부분을 강조할 수 있음. 어느 쪽이 더 믿을 만한지 묻기 전에 각자 무엇을 보여 주는지 살펴볼 만함.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "039",
+    "sources": [
+      {
+        "publisher": "London Museum",
+        "url": "https://www.londonmuseum.org.uk/collections/london-stories/penny-post-sparked-letter-writing-revolution/"
+      }
+    ],
+    "en": {
+      "title": "A birthday invitation with postage due",
+      "aim": "Explore how paying for an invitation can change who hears about a party.",
+      "opening": "In Britain people often paid to receive a letter. In 1840 a prepaid penny stamp arrived. Suppose a birthday invitation still cost the guest a penny to receive. Would you send the same ones?",
+      "explore": "Make up two guests. One can come but might leave a letter unpaid. Another can't come but loves getting mail. Each of you decides how to invite one of them. Neither guest owes you an answer.",
+      "branches": [
+        [
+          "Your child offers to pay for everybody",
+          "What if the post office only collects from the person at the door? How else could we make that invitation feel welcome?"
+        ],
+        [
+          "Your child sends fewer letters",
+          "Who might think we left them out? Could we let them know without putting a charge on their doorstep?"
+        ]
+      ],
+      "finish": "Describe the change in the friendship as well as the change in who pays. Stop wherever the two of you would feel happy sending the invitation.",
+      "readings": [
+        [
+          "Postage before stamps",
+          "In the older British system, distance and sheets of paper could affect the charge, often paid by the recipient. Cheap uniform postage and prepaid stamps changed both the price and how it was collected.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "생일 초대장을 받으려면 친구가 돈을 내야 한다면?",
+      "aim": "누가 우편료를 내는지가 누구에게 초대장이 닿을지 바꿀 수 있어요.",
+      "opening": "예전 영국에서는 편지를 받는 사람이 돈을 내곤 했대. 1840년에 미리 사서 붙이는 1페니 우표가 나왔어. 초대장을 받을 때 친구가 꼭 1페니를 내야 한다면 누구한테 어떻게 보낼래?",
+      "explore": "파티에 올 수 있지만 편짓값이 부담스러운 친구와, 올 수 없어도 편지 받기를 좋아하는 친구를 상상해 보세요. 한 사람씩 맡아 부담 없이 초대받을 방법을 골라요.",
+      "branches": [
+        [
+          "내가 전부 내주겠다고 하면",
+          "우체국은 문 앞에서 받는 사람한테만 돈을 받는대. 그래도 기분 좋게 초대할 길이 있을까?"
+        ],
+        [
+          "편지를 몇 통 덜 보내겠다고 하면",
+          "빠진 친구는 어떤 생각이 들까? 돈 안 들이고 초대했다는 걸 알릴 수 있을까?"
+        ]
+      ],
+      "finish": "우편료가 달라지면 두 친구 마음은 어떨지도 얘기해 보세요. 이 정도면 보내고 싶다는 방법이 생기면 마쳐요.",
+      "readings": [
+        [
+          "우표가 생기기 전",
+          "예전 영국에서는 편지가 간 거리와 종이 장수가 요금에 영향을 줬고 받는 사람이 값을 내는 일이 흔했어요. 균일한 낮은 요금과 선불 우표가 생기며 가격도 돈을 내는 방식도 달라졌어요.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "040",
+    "sources": [
+      {
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/history/50-years-ago-apollo-8-is-go-for-the-moon/"
+      }
+    ],
+    "en": {
+      "title": "One flight, two things we could learn",
+      "aim": "Distinguish testing a machine from learning the route it must travel.",
+      "opening": "Apollo 8 was going to test a lunar module near Earth. The module ran late. The crew orbited the Moon instead in December 1968. If the module had been ready, which trip would you have argued for?",
+      "explore": "Give each trip a question. One concerns the landing craft in space. The other concerns reaching the Moon and getting home. Choose which uncertainty you'd rather carry into the following mission.",
+      "branches": [
+        [
+          "Your child says going farther teaches more",
+          "What's one question about the landing craft that flying farther without it couldn't answer?"
+        ],
+        [
+          "Your child wants the safest test first",
+          "What would we still want to know about the route before anyone tried to land?"
+        ]
+      ],
+      "finish": "Each give the next crew one thing your chosen flight could tell them and one thing it couldn't. Different choices can both stand.",
+      "readings": [
+        [
+          "What flew on Apollo 8",
+          "A delay in the lunar module helped prompt the change from the planned Earth-orbit test. Apollo 8 went into lunar orbit without the module. Landing on the Moon was a separate, later achievement.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "달 착륙선이 제때 준비됐다면 어느 비행부터 했을까?",
+      "aim": "기계를 시험하는 비행과 그 기계가 갈 길을 알아보는 비행은 서로 다른 궁금증을 풀어줘요.",
+      "opening": "아폴로 8호는 지구 근처에서 달 착륙선을 시험할 예정이었어. 준비가 늦어져서 1968년 12월에는 착륙선 없이 달 주위를 돌았대. 착륙선이 준비됐다면 어느 쪽부터 해 보자고 할래?",
+      "explore": "두 비행으로 답할 질문을 하나씩 정하세요. 하나는 우주에서 착륙선이 어떻게 작동하는지, 다른 하나는 달까지 다녀오는 길에 관한 거예요. 다음 비행 때까지 어떤 궁금증을 남겨 둬도 좋을지 서로 골라요.",
+      "branches": [
+        [
+          "더 멀리 가면 더 많이 알 거라고 하면",
+          "아무리 멀리 가도 착륙선 없이 가면 알기 어려운 게 뭐가 있을까?"
+        ],
+        [
+          "안전한 시험부터 하고 싶어 하면",
+          "그걸 마쳐도 착륙하러 떠나기 전에 가는 길에 대해 더 알아야 할 게 있을까?"
+        ]
+      ],
+      "finish": "다음 승무원에게 우리 비행이 알려줄 것과 아직 모를 것을 하나씩 말해 보세요. 두 사람이 다른 비행을 골라도 좋아요.",
+      "readings": [
+        [
+          "아폴로 8호에 실린 것",
+          "착륙선 준비가 늦어지면서 원래 계획했던 지구 궤도 시험을 변경하게 됐어요. 아폴로 8호는 착륙선 없이 달 궤도에 들어갔고, 사람이 달에 착륙한 것은 그 뒤의 다른 임무였어요.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "041",
+    "sources": [
+      {
+        "publisher": "Golden Gate Bridge, Highway and Transportation District",
+        "url": "https://www.goldengate.org/bridge/history-research/moments-events/key-dates/"
+      }
+    ],
+    "en": {
+      "title": "Whose opening day makes the front page?",
+      "aim": "See how a change in the order of events changes the story a picture can tell.",
+      "opening": "On May 27, 1937, people walked across the new Golden Gate Bridge. Cars got their turn the next day. Imagine cars had gone first. What picture would you put on tomorrow's front page?",
+      "explore": "Each choose where to put one photographer. A view from high above might show the whole bridge. A view at foot level might show the people crossing. Tell each other who's missing.",
+      "branches": [
+        [
+          "Your child wants one photo of everything",
+          "Could I tell what it felt like to cross from your picture? What would I see?"
+        ],
+        [
+          "Your child wants to show the drivers",
+          "A kid crossed on foot the next day. What might they wish our paper had saved room for?"
+        ]
+      ],
+      "finish": "Give the photo a caption. Decide whether the caption tells the story of a bridge opening or of one person's first crossing.",
+      "readings": [
+        [
+          "Two opening days",
+          "The bridge district lists a pedestrian opening on May 27 and a vehicle opening on May 28, 1937. Reversing the order is our imaginary editing assignment. Photographs from different days answer different questions.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "금문교가 자동차부터 받았다면 첫날 신문엔 뭐가 나올까?",
+      "aim": "사건의 순서가 바뀌면 한 장의 사진에 남는 주인공도 달라질 수 있어요.",
+      "opening": "1937년 5월 27일에는 사람들이 새 금문교를 걸어서 건넜고, 자동차는 이튿날 들어왔어. 차가 먼저였다면 내일 신문에는 어떤 사진을 실을래?",
+      "explore": "사진기자 한 명을 어디에 세울지 각자 골라요. 위에서 찍으면 다리 전체가, 발 가까이에서 찍으면 건너는 사람들이 보일 수 있어요. 상대 사진에서 누가 빠졌는지 이야기해 보세요.",
+      "branches": [
+        [
+          "한 장에 전부 담고 싶어 하면",
+          "그 사진을 보고 내가 다리를 건널 때 어떤 기분일지 짐작할 수 있을까? 뭐가 보일까?"
+        ],
+        [
+          "운전자를 찍고 싶어 하면",
+          "다음 날 걸어서 건넌 아이는 우리가 어떤 자리도 남겨 놓으면 좋겠다고 할까?"
+        ]
+      ],
+      "finish": "사진 설명을 한 줄 붙여요. 다리가 문을 연 날의 기사인지, 한 사람이 처음 건넌 이야기인지 살펴보고 마쳐요.",
+      "readings": [
+        [
+          "이틀에 걸친 개통",
+          "금문교 운영기관 기록에는 1937년 5월 27일은 보행자 개통일, 28일은 차량 개통일로 적혀 있어요. 순서를 바꾸는 것은 가족에게 주는 가상 편집 과제예요.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "042",
+    "sources": [
+      {
+        "publisher": "US National Park Service",
+        "url": "https://home.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
+      }
+    ],
+    "en": {
+      "title": "What if Wilbur kept his turn until he flew?",
+      "aim": "Explore who gets remembered for a shared invention.",
+      "opening": "In 1903 Wilbur won a coin toss and tried the Flyer first. That try failed. After repairs, Orville made the first successful flight on December 17. What if Wilbur had kept his turn until he succeeded?",
+      "explore": "Make room for just one sentence on a museum sign. Decide whether it should tell visitors who took the controls, who helped build the plane, or how the brothers shared chances. Ask what the sign would leave out.",
+      "branches": [
+        [
+          "Your child wants the pilot's name first",
+          "If they had swapped turns, what part of the sign would still be true?"
+        ],
+        [
+          "Your child wants to name both brothers",
+          "How could your sign mention the first flight without making it sound as if they were both in the pilot's seat?"
+        ]
+      ],
+      "finish": "Read each other's signs aloud. A visitor should be able to tell what came from a choice of turns and what took years of work.",
+      "readings": [
+        [
+          "The toss picked a pilot",
+          "The brothers had already worked together on flying machines before the December 14 attempt. The coin settled the first turn. The Flyer needed repairs before Orville's successful flight three days later.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "동전 던지기에서 이긴 형이 성공할 때까지 계속했다면?",
+      "aim": "함께 만든 발명품에서 누구의 어떤 일이 기억되는지 이야기해요.",
+      "opening": "1903년 윌버는 동전 던지기에서 이겨 먼저 비행에 나섰지만 실패했어. 수리를 마친 뒤 12월 17일에 오빌이 첫 비행에 성공했지. 윌버가 성공할 때까지 자기 차례였다면 어땠을까?",
+      "explore": "박물관 표지판에 한 문장만 들어가요. 조종한 사람, 비행기를 함께 만든 사람, 차례를 정한 방법 중 무엇을 넣고 무엇이 빠지는지 살펴보세요.",
+      "branches": [
+        [
+          "조종한 사람의 이름을 먼저 쓰면",
+          "차례가 바뀌었어도 표지판에서 그대로 남을 부분은 어디일까?"
+        ],
+        [
+          "둘 다 쓰자고 하면",
+          "둘이 한꺼번에 조종석에 앉았다고 오해하지 않게 쓰려면 어떡하지?"
+        ]
+      ],
+      "finish": "서로의 표지판을 읽어보세요. 방문객이 우연히 정한 차례와 오랫동안 함께한 일을 구분할 수 있으면 충분해요.",
+      "readings": [
+        [
+          "동전으로 정한 것",
+          "형제는 12월 14일 첫 시도 전부터 함께 비행기를 연구하고 있었어요. 동전은 첫 차례를 정해 줬고, 비행기를 수리한 뒤 사흘 후 오빌이 조종해 비행에 성공했어요.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "043",
+    "sources": [
+      {
+        "publisher": "US National Park Service",
+        "url": "https://www.nps.gov/articles/000/pony-express-trail-timeline.htm"
+      }
+    ],
+    "en": {
+      "title": "Which news should take the last horse?",
+      "aim": "See how faster communication changes what a messenger is for.",
+      "opening": "Riders carried Pony Express mail from 1860. In October 1861 the telegraph line reached across the continent, and the last Pony mail went the next month. Imagine the wire was one winter late. What would you put on the next horse?",
+      "explore": "Invent three messages: a family needs a reply, a store needs supplies, and a friend sent a drawing. Pick what travels first. Then picture the wire working and decide what still needs a rider.",
+      "branches": [
+        [
+          "Your child sends only the shortest note",
+          "What is the family waiting to do until they hear back?"
+        ],
+        [
+          "Your child sends everything by wire",
+          "How would the person at the other end get the drawing just the way your friend made it?"
+        ]
+      ],
+      "finish": "Tell the rider what they'd still be needed for. A late message and a missing object can be two different problems.",
+      "readings": [
+        [
+          "The changeover",
+          "The National Park Service dates the transcontinental telegraph link to October 1861 and the Pony's final mail delivery to November. A wire could carry a coded message while a rider could carry the actual letter.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "전신이 한 겨울 늦었으면 어떤 소식을 말에 실을까?",
+      "aim": "소식이 빨라져도 배달하는 사람이 여전히 필요한 때를 찾아봐요.",
+      "opening": "1860년에 포니 익스프레스가 말로 우편을 나르기 시작했어. 1861년 10월 대륙을 가로지르는 전신이 연결됐고 이듬달 마지막 우편이 배달됐대. 전신이 한 겨울 늦었다면 다음 말에 뭘 실을래?",
+      "explore": "답장을 기다리는 가족, 물건이 필요한 가게, 그림을 보내고 싶은 친구를 떠올려요. 무엇부터 보낼지 고르고 전신이 생긴 뒤에도 말에게 맡길 게 있는지 봐요.",
+      "branches": [
+        [
+          "가장 짧은 쪽지만 보내겠다면",
+          "그 집은 답을 받아야 무슨 일을 할 수 있을까?"
+        ],
+        [
+          "전부 전신으로 보내면 된다고 하면",
+          "친구가 그린 그대로의 그림은 어떻게 건네줄까?"
+        ]
+      ],
+      "finish": "기수에게 그래도 당신이 필요한 일을 한 가지 말해 주세요. 소식이 늦는 일과 물건이 안 오는 일은 다를 수 있어요.",
+      "readings": [
+        [
+          "전신과 말 우편",
+          "미 국립공원관리청에 따르면 대륙횡단 전신은 1861년 10월에 연결됐고 마지막 포니 우편은 11월에 배달됐어요. 전선에는 부호로 바꾼 소식이, 말에는 편지 자체가 실릴 수 있었어요.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "044",
+    "sources": [
+      {
+        "publisher": "Canadian Heritage",
+        "url": "https://www.canada.ca/en/canadian-heritage/services/flag-canada-history.html"
+      }
+    ],
+    "en": {
+      "title": "A Canadian flag with three leaves",
+      "aim": "Consider how a symbol can work differently up close and across a field.",
+      "opening": "In 1964 Canada considered several flag designs. A single maple leaf was chosen, and the flag went up in 1965. One rival design had three leaves. Which version would you want on a tiny flag across a field?",
+      "explore": "Picture one job for the flag, then give it a different job. A runner wants to spot it in a crowd. A visitor at a museum has time to ask about every detail. See if your choices change.",
+      "branches": [
+        [
+          "Your child likes the extra detail",
+          "What could a person far away actually notice from your favorite version?"
+        ],
+        [
+          "Your child picks one leaf immediately",
+          "If you had a little card beside the flag, what would you put back into the story there?"
+        ]
+      ],
+      "finish": "Let one person choose the flag and the other choose what visitors should learn when they stop for a closer look.",
+      "readings": [
+        [
+          "Two designs that were considered",
+          "The three-leaf proposal was a real design, as was the single leaf that became the flag. The Canadian government's illustrated history shows the proposals and the raising of the adopted flag on February 15, 1965. The committee considered designs against competing wishes to retain ties to colonial history or introduce a distinct national emblem. Recognizing a flag from a distance and feeling represented by it are different tests of a design.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "캐나다 국기에 단풍잎이 세 장이었다면?",
+      "aim": "가까이서 볼 때 좋은 상징이 멀리서도 좋은지 살펴봐요.",
+      "opening": "1964년 캐나다에서 여러 국기 도안을 놓고 고르다가 단풍잎 하나인 안을 선택했고 1965년에 그 깃발을 올렸어. 잎이 세 장인 후보도 있었대. 운동장 저편에서 작은 깃발을 찾는다면 어느 쪽을 들래?",
+      "explore": "사람 사이로 달리면서 국기를 찾아야 할 때와 박물관에서 설명을 들으며 자세히 볼 때를 떠올려요. 둘이 맡은 일이 바뀌면 고르고 싶은 도안도 달라질까요?",
+      "branches": [
+        [
+          "잎이 많아 볼거리가 좋다고 하면",
+          "멀리 있는 사람이 네가 좋아한 것 중 어디까지 알아볼까?"
+        ],
+        [
+          "잎 하나를 바로 고르면",
+          "국기 옆에 작은 카드를 둘 수 있다면 거기엔 어떤 이야기를 더 담고 싶어?"
+        ]
+      ],
+      "finish": "한 사람은 깃발을, 한 사람은 가까이 와서 볼 사람에게 전할 이야기를 골라 마쳐요.",
+      "readings": [
+        [
+          "실제로 검토한 도안",
+          "잎 세 장 도안은 실제로 논의된 안이고 잎 하나 도안은 지금의 국기가 됐어요. 캐나다 정부 자료에서 당시 도안과 1965년 2월 15일 새 국기 게양 기록을 볼 수 있어요. 위원회에서는 식민지 시대와의 연결을 남기자는 뜻과 독자적인 상징을 갖자는 뜻이 맞섰음. 멀리서 알아볼 수 있는가와 이 깃발이 나를 나타낸다고 느끼는가는 서로 다른 설계 기준임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "045",
+    "sources": [
+      {
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/exhibits/thomas-jeffersons-library/overview.html"
+      }
+    ],
+    "en": {
+      "title": "The books Congress almost didn't buy",
+      "aim": "Decide what a public library should keep in reserve for questions no one can predict.",
+      "opening": "The Library of Congress burned in 1814. Thomas Jefferson offered Congress his own books. If we could buy only one shelf today, would you pick law books or a shelf that surprises you?",
+      "explore": "Congress bought the collection in 1815. Imagine Congress had restricted the purchase to books needed that week. Take turns being a lawmaker writing a shipping law and a reader with a question the lawmaker never thought of.",
+      "branches": [
+        [
+          "If law books seem sufficient",
+          "A ship brings in a plant nobody recognizes. Which shelf do you wish we'd kept?"
+        ],
+        [
+          "If every subject sounds worth saving",
+          "Where would you make space if another thousand books arrived tomorrow?"
+        ]
+      ],
+      "finish": "Each name one book you would keep for an unknown future reader and give that reader a question it might help answer.",
+      "readings": [
+        [
+          "Why the collection mattered",
+          "Jefferson's books covered fields well beyond law. Buying a whole personal collection after the fire gave Congress a way to replace what it had lost and broaden what it could consult. The one-shelf budget belongs to our game. Jefferson arranged his collection under history, philosophy, and the fine arts, then divided it into forty-four subject groups. Invite a child to decide which of those shelves a new problem might need to borrow from.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "의회에 법률책만 있으면 될까?",
+      "aim": "어떤 질문이 들어올지 모를 때 도서관에 무엇을 남길지 정해 봄.",
+      "opening": "1814년 미국 의회도서관이 불에 탔어. 제퍼슨이 자기 책들을 사 가라고 했지. 우리가 책장 하나만 살 수 있다면 법률책과 뜻밖의 책 중 뭘 고를까?",
+      "explore": "의회는 1815년에 제퍼슨의 장서를 샀음. 당장 그 주에 쓸 책만 사기로 했다고 상상함. 배에 관한 법을 만들 사람과 그 사람이 미처 생각 못 한 질문을 가져올 독자를 번갈아 맡음.",
+      "branches": [
+        [
+          "법률책이면 충분하다고 하면",
+          "배에 처음 보는 식물이 실려 왔대. 어느 책장을 남겨 두면 좋았을까?"
+        ],
+        [
+          "모든 분야가 필요하다고 하면",
+          "내일 책 천 권이 더 오면 어디를 비울래?"
+        ]
+      ],
+      "finish": "아직 만난 적 없는 독자를 위해 남길 책 하나와 그 책으로 풀 만한 질문 하나를 서로 고름.",
+      "readings": [
+        [
+          "장서를 통째로 산 까닭",
+          "제퍼슨의 책은 법률 밖의 여러 분야를 다뤘음. 의회는 화재로 잃어버린 책을 보충하면서 앞으로 참고할 분야도 넓혔음. 책장 하나라는 조건은 가족이 만든 가정임. 제퍼슨은 장서를 역사·철학·예술로 크게 나누고 다시 44개 주제로 분류했음. 새로 생긴 문제 하나를 풀 때 그중 어떤 책장을 함께 찾아야 할지 이야기할 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "046",
+    "sources": [
+      {
+        "publisher": "US National Park Service",
+        "url": "https://home.nps.gov/stli/learn/historyculture/joseph-pulitzer.htm"
+      }
+    ],
+    "en": {
+      "title": "Whose name belongs under the statue?",
+      "aim": "Explore how small gifts can change a public work and what recognition owes its contributors.",
+      "opening": "New York had a statue on the way and a pedestal it couldn't finish. Would you wait for one big donor or invite people who could spare a few cents?",
+      "explore": "Pedestal work stalled in 1884. In 1885 Joseph Pulitzer asked newspaper readers to give. Imagine that only big gifts had been accepted. Think about the money, the wait, and who might feel the statue was theirs.",
+      "branches": [
+        [
+          "If big gifts sound faster",
+          "If the first big donor wants their own name carved across the front, would you still wait?"
+        ],
+        [
+          "If everyone gets a place on the plaque",
+          "What could the plaque say if thousands of names wouldn't fit?"
+        ]
+      ],
+      "finish": "Say one line for the pedestal that tells a visitor how it got there.",
+      "readings": [
+        [
+          "What the public paid for",
+          "The American fundraising effort supported the pedestal for the French statue. Pulitzer's appeal drew many small contributions. The single donor and the demand for a name are imagined conditions. The National Park Service reports roughly 125,000 contributors and says most gifts were about a dollar or less. That makes the distinction between the size of a gift and the number of people behind a project tangible.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "자유의 여신상 받침대엔 누구 이름을 새길까?",
+      "aim": "작은 기부가 모인 일과 그 공을 누구에게 어떻게 돌릴지 살펴봄.",
+      "opening": "뉴욕에 여신상이 오는데 받침대 공사비가 바닥났어. 큰돈을 낼 한 사람을 기다릴까, 몇 푼이라도 보탤 사람을 모을까?",
+      "explore": "1884년 공사가 멈췄고 1885년 신문 발행인 조지프 퓰리처가 독자들에게 기부를 청했음. 큰돈만 받았다고 가정하고 공사비와 기다릴 시간, 사람들이 이 기념물을 대하는 마음을 차례로 생각함.",
+      "branches": [
+        [
+          "큰 기부가 빠르다고 하면",
+          "그 사람이 받침대 앞에 자기 이름을 크게 새겨 달라면 그래도 기다릴까?"
+        ],
+        [
+          "모든 기부자 이름을 넣자고 하면",
+          "이름을 다 새길 자리가 없으면 뭐라고 적을까?"
+        ]
+      ],
+      "finish": "지나가는 사람에게 받침대가 생긴 사연을 전할 한 문장을 지음.",
+      "readings": [
+        [
+          "어디에 쓴 기부금인가",
+          "미국에서 모은 돈은 프랑스가 선물한 조각상을 세울 받침대에 쓰였음. 신문을 통한 모금에는 소액 기부자가 많았음. 큰 기부자가 이름을 요구했다는 부분은 대화를 위한 가정임. 미국 국립공원관리청에 따르면 약 12만 5천 명이 참여했고 대개 1달러 안팎이나 그 이하를 냈음. 이 사례에선 기부 한 건의 크기와 그 사업에 힘을 보탠 사람 수가 전혀 다른 이야기를 들려줌.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "047",
+    "sources": [
+      {
+        "publisher": "Manatū Taonga · New Zealand History",
+        "url": "https://nzhistory.govt.nz/politics/womens-suffrage/suffrage-milestones"
+      }
+    ],
+    "en": {
+      "title": "What if the right to vote came a day too late?",
+      "aim": "Separate getting a right on paper from getting a chance to use it.",
+      "opening": "In New Zealand in 1893, a petition reached Parliament, women won the right to vote, and an election followed. What if the law had arrived just one day after the election?",
+      "explore": "Put three events in order. The suffrage law received assent on September 19 and the general election followed on November 28. Switch those events. Who could tell a candidate what they wanted, and who could also put a ballot in the box?",
+      "branches": [
+        [
+          "If the result feels the same in the long run",
+          "What choice would someone lose while waiting for the next election?"
+        ],
+        [
+          "If the child predicts a different winner",
+          "What would we need to know about the voters before we could say who won?"
+        ]
+      ],
+      "finish": "Give a two-sentence alternate ending. Keep one sentence about a consequence you can defend and one about something we can't know.",
+      "readings": [
+        [
+          "A petition, a law, a ballot",
+          "Signing or organizing a petition was a way to influence a decision before having a ballot. The law and the election were separate events. Changing their order gives us no evidence that people would all have voted alike.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "투표권이 선거보다 하루 늦게 생겼다면?",
+      "aim": "권리가 생기는 날과 직접 행사할 기회가 오는 날을 나눠 봄.",
+      "opening": "1893년 뉴질랜드에선 청원이 의회에 올라갔고, 여성이 투표권을 얻었고, 선거가 열렸어. 법이 선거 끝난 다음 날 통과됐다면 뭐가 달랐을까?",
+      "explore": "세 사건을 순서대로 말해 봄. 법은 9월 19일 재가를 받았고 11월 28일 총선이 열렸음. 둘의 순서를 바꿔 보면 후보에게 바라는 걸 얘기할 수 있는 사람은 누구고, 투표함에 표까지 넣을 수 있는 사람은 누구일까?",
+      "branches": [
+        [
+          "결국 같은 결과라고 하면",
+          "다음 선거를 기다리는 동안 어떤 선택은 다시 할 수 없을까?"
+        ],
+        [
+          "당선자가 바뀌었을 거라고 하면",
+          "누가 이겼을지 알려면 유권자들에 대해 뭘 더 알아야 할까?"
+        ]
+      ],
+      "finish": "달라졌을 거라고 설명할 수 있는 일 하나와 아무도 단정할 수 없는 일 하나로 새 결말을 만듦.",
+      "readings": [
+        [
+          "청원서와 투표용지",
+          "투표권을 얻기 전에도 청원을 조직하거나 서명해 결정에 영향을 줄 수 있었음. 법과 선거는 별개의 사건임. 두 사건의 순서만 바꿔서는 사람들이 누구를 뽑았을지 알 수 없음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "048",
+    "sources": [
+      {
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/exhibitions/rosa-parks-in-her-own-words/about-this-exhibition/the-bus-boycott/the-montgomery-improvement-association/"
+      }
+    ],
+    "en": {
+      "title": "Could the bus boycott have lasted without shared rides?",
+      "aim": "Connect a public decision with the everyday work that lets different people participate.",
+      "opening": "In Montgomery in 1955, Rosa Parks was arrested on December 1. On December 5 people stayed off the buses. If you still had to get to work, what would make it possible to keep going?",
+      "explore": "The Montgomery Improvement Association helped organize shared rides during the boycott. Imagine those rides were unavailable. Compare a worker living two blocks away with someone miles away who starts before dawn.",
+      "branches": [
+        [
+          "If everyone could walk",
+          "Who can make that trip once but can't make it twice every day?"
+        ],
+        [
+          "If one car sounds enough",
+          "A driver can take one neighbor at six or two at seven. What information is missing?"
+        ]
+      ],
+      "finish": "Explain one way a missing ride could affect who gets to participate. Keep the boycott's possible outcome open.",
+      "readings": [
+        [
+          "The organizing behind the decision",
+          "The boycott challenged segregated buses. Carpools were among the practical arrangements that sustained it. Our two commuters are invented to explore differences in distance and schedule, not descriptions of a particular participant.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "함께 타는 차가 없었다면?",
+      "aim": "공동의 뜻을 매일 행동으로 옮기려면 사람마다 어떤 지원이 필요한지 알아봄.",
+      "opening": "1955년 몽고메리에서 12월 1일 로자 파크스가 체포됐고, 5일 시민들이 버스를 타지 않았어. 그래도 매일 출근해야 한다면 뭘 마련해야 할까?",
+      "explore": "몽고메리개선협회는 버스 보이콧 기간에 차를 나눠 타는 일을 도왔음. 그 차가 없었다고 가정함. 직장이 두 블록 거리인 사람과 먼 곳에 새벽 출근하는 사람의 하루를 비교함.",
+      "branches": [
+        [
+          "다 걸으면 된다고 하면",
+          "하루는 걸을 수 있지만 매일 두 번은 걷기 힘든 사람은 누굴까?"
+        ],
+        [
+          "차 한 대면 된다고 하면",
+          "여섯 시엔 한 명, 일곱 시엔 두 명을 태울 수 있대. 정하기 전에 뭘 물어볼까?"
+        ]
+      ],
+      "finish": "차 한 번을 놓치는 일이 누군가의 참여에 어떤 영향을 줄지 이야기함. 보이콧의 결말은 열어 둠.",
+      "readings": [
+        [
+          "매일의 이동을 가능하게 한 사람들",
+          "이 보이콧은 버스의 인종 분리에 맞선 운동이었음. 함께 타는 차는 참여를 뒷받침한 방법 가운데 하나였음. 두 통근자는 거리와 출근 시간이 미치는 영향을 생각하기 위해 만든 예임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "049",
+    "sources": [
+      {
+        "publisher": "US National Park Service",
+        "url": "https://www.nps.gov/media/video/view.htm?id=A719E0CC-E623-400E-8E91-4AAF91173659"
+      }
+    ],
+    "en": {
+      "title": "When the last spike isn't the last decision",
+      "aim": "Distinguish the best place to meet once from the best place to transfer every day.",
+      "opening": "Two railroads met at Promontory Summit in Utah in 1869. There was a celebration. If you'd just joined the tracks there, would you move the transfer point the very next year?",
+      "explore": "Promontory served as a junction before the transfer point moved to Ogden in 1870. Water was hard to come by at the summit. Imagine keeping the old junction. Walk through a train change with a passenger, then with a crew trying to run the next train.",
+      "branches": [
+        [
+          "If the celebration settles the choice",
+          "What does a train need on a Tuesday that a ceremony doesn't?"
+        ],
+        [
+          "If moving everything sounds easy",
+          "What could stay at the summit to show what happened there?"
+        ]
+      ],
+      "finish": "Give each site a job. Say which part of your choice rests on a fact and which part is your own idea.",
+      "readings": [
+        [
+          "A meeting place and a working junction",
+          "The ceremony marked the joining of the two railroads. Afterwards the junction had to work for travelers and crews. The National Park Service describes scarce water and the subsequent move to Ogden.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "기찻길이 만난 자리에 환승역을 둘까?",
+      "aim": "딱 한 번 만나기 좋은 곳과 날마다 갈아타기 좋은 곳에 필요한 조건을 찾아봄.",
+      "opening": "1869년 유타의 프로몬토리 서밋에서 두 철도가 만났어. 축하 행사도 열렸지. 그런데 바로 이듬해 환승역을 옮기자고 하면 찬성할래?",
+      "explore": "처음엔 여기서 열차를 갈아탔지만 1870년에 환승 지점이 오그던으로 옮겨갔음. 정상엔 물이 귀했음. 그대로 두었다고 상상하고, 갈아타는 승객과 다음 차를 준비하는 승무원의 하루를 따라가 봄.",
+      "branches": [
+        [
+          "기념행사를 했으니 그대로 두자고 하면",
+          "행사 날에는 안 보여도 평범한 화요일엔 꼭 필요한 게 뭘까?"
+        ],
+        [
+          "모든 걸 옮기자고 하면",
+          "처음 철도가 만난 일을 알려 주려면 거기에 뭘 남길까?"
+        ]
+      ],
+      "finish": "두 장소에 어울리는 역할을 하나씩 고르고, 역사에서 얻은 단서와 우리 생각을 하나씩 말함.",
+      "readings": [
+        [
+          "기념식 장소와 환승역",
+          "기념식은 두 철도가 연결됐다는 사실을 기렸음. 그 뒤에는 승객과 승무원이 매일 이용할 환승역이 필요했음. 미국 국립공원관리청은 당시 물 부족과 오그던으로의 이전을 설명함.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "050",
+    "sources": [
+      {
+        "publisher": "Parliamentary Education Office · Australia",
+        "url": "https://peo.gov.au/understand-our-parliament/history-of-parliament/history-milestones/australian-parliament-history-timeline/events/seat-of-government-act-1908"
+      }
+    ],
+    "en": {
+      "title": "Australia's almost-capital",
+      "aim": "Explore the distance between selecting a place and getting others to make it work.",
+      "opening": "Australia's Parliament picked Dalgety for its capital in 1904. New South Wales objected. What if Parliament had stuck to its choice?",
+      "explore": "In 1908 Parliament chose the Yass–Canberra district instead. Imagine you support Dalgety and I speak for a worried neighbor. Let's each ask one question we'd need answered before we could agree on a site.",
+      "branches": [
+        [
+          "If a vote should settle it",
+          "Once the vote is over, whose cooperation would a new city still need?"
+        ],
+        [
+          "If you want to switch sites right away",
+          "What concern would follow us to the new site?"
+        ]
+      ],
+      "finish": "Make one promise to a neighbor if Dalgety is kept. Then name one condition any capital site would need to meet, even if you disagree on the town.",
+      "readings": [
+        [
+          "Picking the federal capital",
+          "Australia's Parliamentary Education Office describes a choice that took more than a single vote. Dalgety was selected, the state objected, and another district was eventually chosen. The family's negotiation is an imagined conversation. The Australian Constitution had already narrowed the choice to New South Wales, at least 100 miles from Sydney. The state's objection to Dalgety concerned its proximity to Melbourne. Some constraints were fixed, while others remained open to negotiation.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "수도로 정했다가 마음을 바꿀 수 있을까?",
+      "aim": "후보지를 고르는 결정과 실제 도시를 세우는 데 필요한 협력을 구별해 봄.",
+      "opening": "호주 의회는 1904년 달게티를 수도로 골랐어. 그 땅이 있는 뉴사우스웨일스주는 반대했지. 의회가 끝까지 고집했다면 어땠을까?",
+      "explore": "1908년 의회는 야스·캔버라 지역을 선택했음. 한 명은 달게티를 지지하는 사람, 다른 한 명은 걱정하는 이웃이 되어 땅을 고르기 전에 꼭 듣고 싶은 답을 하나씩 물어봄.",
+      "branches": [
+        [
+          "투표로 끝이라고 하면",
+          "표를 다 센 뒤에 도시를 지으려면 누구의 도움이 또 필요할까?"
+        ],
+        [
+          "당장 장소를 바꾸자고 하면",
+          "다른 데로 옮겨도 사라지지 않을 걱정은 뭘까?"
+        ]
+      ],
+      "finish": "달게티를 고수한다면 이웃에게 무슨 약속을 할지 정함. 마을 선택엔 의견이 갈려도 어떤 후보지든 지켜야 할 조건 하나를 찾음.",
+      "readings": [
+        [
+          "연방 수도를 고른 과정",
+          "호주 의회교육청 자료에는 달게티 선정, 주의 반대, 다른 지역 선정이 차례로 나옴. 수도를 정하는 데는 의회 표결 한 번보다 많은 과정이 필요했음. 가족의 협상은 가정임. 당시 헌법은 뉴사우스웨일스주 안에서 시드니와 최소 100마일 떨어진 곳이라는 조건을 이미 정했음. 주는 달게티가 멜버른에 지나치게 가깝다고 여겼음. 이미 정해진 조건과 협상할 수 있던 조건을 나누면 선택이 더 선명해짐.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "051",
+    "sources": [
+      {
+        "publisher": "Library of Congress · National Library Service",
+        "url": "https://www.loc.gov/nls/who-we-are/history/"
+      }
+    ],
+    "en": {
+      "title": "A talking book with nothing to play it on",
+      "aim": "Design a lending service around the whole trip from receiving a book to reading it.",
+      "opening": "In the 1930s, the US library service for blind readers began adding recorded books. Imagine getting the story you wanted in the mail, with no machine to play it. Has the library reached you yet?",
+      "explore": "Federal library service was authorized in 1931. By 1934 enough readers had players for the library to begin buying recordings. Give an imaginary town three books, two players, and three readers. Work out who can finish a story this week.",
+      "branches": [
+        [
+          "If one player can be shared",
+          "What happens when two readers reach the exciting part on the same night?"
+        ],
+        [
+          "If the child wants more machines",
+          "Would your answer change if everyone already owned a player but all the books had the same ending?"
+        ]
+      ],
+      "finish": "Give the librarian one question to ask before deciding the next purchase.",
+      "readings": [
+        [
+          "What had to come together",
+          "A recording requires compatible playback equipment. The Library of Congress traces the service's early move into talking books alongside the development of players. The town and waiting list are invented.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "재생기가 없는 오디오북",
+      "aim": "책을 받는 순간부터 이야기를 끝까지 듣기까지 필요한 것을 찾아봄.",
+      "opening": "1930년대 미국에서 시각장애인 독자를 위한 도서관이 녹음 도서를 들이기 시작했어. 듣고 싶은 책이 도착했는데 재생기가 없으면 책을 전달한 걸까?",
+      "explore": "1931년 관련 도서관 서비스의 법적 근거가 생겼고, 1934년에는 재생기를 갖춘 독자가 충분히 늘어 도서관이 녹음 도서를 살 여건이 됐음. 가상의 마을에 책 세 권과 재생기 두 대, 독자 세 명을 두고 이번 주에 이야기를 끝까지 들을 방법을 생각함.",
+      "branches": [
+        [
+          "재생기를 나눠 쓰면 된다고 하면",
+          "두 사람이 같은 날 밤 제일 흥미진진한 대목에 다다르면 어떡할까?"
+        ],
+        [
+          "재생기를 더 사자고 하면",
+          "집마다 재생기는 있지만 책이 전부 같은 이야기라면 다음엔 뭘 살까?"
+        ]
+      ],
+      "finish": "다음 물건을 사기 전에 사서가 독자들에게 물어볼 질문 하나를 남김.",
+      "readings": [
+        [
+          "책과 함께 필요했던 것",
+          "녹음 도서를 들으려면 호환되는 기기가 필요함. 미국 의회도서관 자료는 녹음 도서와 재생기가 함께 발전한 과정을 설명함. 마을과 대기 명단은 가족이 따져 보기 위한 가정임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "052",
+    "sources": [
+      {
+        "publisher": "Arbor Day Foundation",
+        "url": "https://www.arborday.org/celebrate/history"
+      }
+    ],
+    "en": {
+      "title": "An Arbor Day prize, a year later",
+      "aim": "See how the rule for a prize can change the work people do.",
+      "opening": "In Nebraska in 1872, organizers proposed a tree-planting day in January and held it on April 10. Suppose the prize depended on trees still growing a year later. Would you plant the same way?",
+      "explore": "The original prizes encouraged planting many trees properly. Invent two neighboring gardens. One has room for many saplings and little water, the other has room for just a few and someone to care for them. Judge them twice.",
+      "branches": [
+        [
+          "If the number living is all that matters",
+          "A storm hit one garden and missed the other. Would the prize still tell us who cared for the trees?"
+        ],
+        [
+          "If everyone deserves the same prize",
+          "What would tell next year's gardeners which method to try?"
+        ]
+      ],
+      "finish": "Name the award and one thing the judges should look for when they come back.",
+      "readings": [
+        [
+          "What the first prizes rewarded",
+          "The Arbor Day Foundation describes prizes for counties and individuals who planted the largest number of trees properly. Waiting a year to count survivors is our change to the original rule.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "나무 심는 상을 내년에 준다면?",
+      "aim": "상을 주는 기준에 따라 사람들이 무엇에 힘을 쓰는지 살펴봄.",
+      "opening": "1872년 미국 네브래스카에서 1월에 나무 심는 날을 제안하고 4월 10일에 첫 행사를 열었어. 일 년 뒤 살아 있는 나무를 보고 상을 준다면 심는 방법도 달라질까?",
+      "explore": "처음 상은 많은 나무를 제대로 심는 일을 장려했음. 두 정원을 상상함. 한 곳은 땅이 넓고 물이 귀함. 다른 곳은 작지만 돌봐 줄 사람이 있음. 심은 직후와 일 년 뒤 두 번 심사해 봄.",
+      "branches": [
+        [
+          "살아남은 나무 수만 세자고 하면",
+          "한 정원에만 폭풍이 지나갔다면 그 수로 누가 잘 돌봤는지 알 수 있을까?"
+        ],
+        [
+          "모두 같은 상을 주자고 하면",
+          "내년에 새로 심을 사람은 어떤 방법을 따라 해 보면 좋을까?"
+        ]
+      ],
+      "finish": "상의 이름을 정하고, 심사하는 날 꼭 들여다볼 것 하나를 고름.",
+      "readings": [
+        [
+          "첫 식목일의 시상 기준",
+          "미국 식목일재단의 기록에 따르면 나무를 가장 많이 제대로 심은 군과 개인에게 상이 걸렸음. 이듬해 살아남은 나무를 세는 것은 이 대화에서 바꿔 본 조건임.",
+          0
+        ]
+      ]
+    }
+  }
+]

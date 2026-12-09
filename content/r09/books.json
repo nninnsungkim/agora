@@ -1,1 +1,994 @@
-[]
+[
+  {
+    "id": "069",
+    "boundary": {
+      "en": "The first words appear in the web.",
+      "ko": "거미줄에 처음 글씨가 나타난 대목"
+    },
+    "book": "Charlotte's Web",
+    "sources": [
+      {
+        "publisher": "Scholastic • Charlotte's Web teaching guide",
+        "url": "https://clubs.scholastic.com/on/demandware.static/-/Sites-master-catalog-rco-us/default/dw81af2029/pdfs/CharlottesWeb_TGwithCCSS.PDF"
+      }
+    ],
+    "en": {
+      "title": "Charlotte's Web: Two reports from the barn",
+      "aim": "See how the same discovery can turn into two different pieces of news.",
+      "opening": "We've read as far as the first words in the web. You get one sentence to tell someone who missed it. What's your news?",
+      "explore": "Each choose a headline without hearing the other's first. Return to that page and find one detail a witness could point to. Compare what each headline asks the listener to believe.",
+      "branches": [
+        [
+          "The news is about Wilbur",
+          "What could someone actually see on the pig, and what could they read about him?"
+        ],
+        [
+          "The spider is the news",
+          "Could your witness tell who made the words just by looking? Where does the guessing begin?"
+        ]
+      ],
+      "finish": "Retell the discovery once as an eyewitness and once as someone who has a theory. Either version can put Wilbur first.",
+      "readings": [
+        [
+          "A sign and its subject",
+          "E. B. White gives the barn a message written in a web about a pig. The visible object, the claim it makes, and the question of its author give readers different leads. Keep later explanations outside this scene.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《샬롯의 거미줄》 헛간에서 전할 두 가지 소식",
+      "aim": "같은 발견이 어떻게 서로 다른 뉴스가 되는지 살펴봄.",
+      "opening": "우린 거미줄에 처음 글씨가 나타난 데까지 읽었지. 못 본 사람한테 딱 한 문장으로 전한다면 뭐라고 할래?",
+      "explore": "서로의 말을 듣기 전에 각자 제목을 정함. 그 페이지에서 목격자가 직접 가리킬 만한 것을 하나씩 찾고, 두 제목이 듣는 사람에게 무엇을 믿어 달라고 하는지 견줘 봄.",
+      "branches": [
+        [
+          "윌버가 주인공이라고 하면",
+          "돼지한테서 직접 보이는 건 뭐고, 돼지에 관해 읽을 수 있는 건 뭐지?"
+        ],
+        [
+          "거미가 뉴스라고 하면",
+          "보기만 해도 누가 글씨를 만들었는지 알 수 있을까? 어디부터가 네 짐작이야?"
+        ]
+      ],
+      "finish": "눈으로 본 소식과 그 까닭에 대한 짐작을 한 문장씩 전해 봄. 어느 쪽이든 윌버를 먼저 말해도 됨.",
+      "readings": [
+        [
+          "글씨가 쓰인 곳과 글씨가 가리키는 것",
+          "E. B. 화이트의 이야기에서 글씨는 거미줄에 있지만 그 내용은 돼지에 관한 것임. 눈앞의 물건, 글이 전하는 주장, 누가 썼느냐는 서로 다른 탐구의 실마리임. 뒤에서 밝혀질 일은 열어 둠.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "070",
+    "boundary": {
+      "en": "Nick starts using his new name for a pen.",
+      "ko": "닉이 펜을 새 이름으로 부르기 시작한 대목"
+    },
+    "book": "Frindle",
+    "sources": [
+      {
+        "publisher": "Simon & Schuster",
+        "url": "https://www.simonandschuster.com/books/Frindle/Andrew-Clements/9780689806698"
+      }
+    ],
+    "en": {
+      "title": "Frindle: When does a made-up word become ours?",
+      "aim": "Discover what a new name needs beyond the person who invents it.",
+      "opening": "We've reached the bit where Nick starts calling a pen something else. When does somebody else's joke become a word you can use?",
+      "explore": "Secretly choose a new name for one thing on the table and ask for it. Compare guessing from a gesture, learning the name, and using it the next day without a prompt. Bring the difference back to Nick.",
+      "branches": [
+        [
+          "It needs to be in a dictionary",
+          "If you and I both use it tomorrow and understand it, what's the dictionary still needed for?"
+        ],
+        [
+          "One person can make a word",
+          "What would convince you I knew your word and didn't just follow your pointing finger?"
+        ]
+      ],
+      "finish": "Choose the first moment you would count as success for Nick's new word, and explain your line.",
+      "readings": [
+        [
+          "Names and shared use",
+          "Andrew Clements starts Nick's experiment with an ordinary pen and a deliberately invented name. The object stays the same. The question on this page is how another person comes to understand or adopt the name. Later events are unnecessary.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《프린들 주세요》 언제부터 둘이 쓰는 말이 될까?",
+      "aim": "새 이름이 지어낸 사람을 넘어 다른 사람에게 통하려면 무엇이 필요한지 알아봄.",
+      "opening": "닉이 펜을 새 이름으로 부르기 시작했지. 남이 지어낸 장난 같은 말이 언제부터 내가 쓸 수 있는 단어가 될까?",
+      "explore": "식탁 위 물건 하나에 몰래 이름을 붙여 상대에게 달라고 함. 손짓을 보고 맞힌 것, 이름을 알아들은 것, 다음 날 스스로 그 말을 쓴 것을 나눠 본 뒤 닉에게 돌아감.",
+      "branches": [
+        [
+          "사전에 올라야 한다고 하면",
+          "우리 둘이 내일도 그 말을 쓰고 알아듣는다면 사전은 뭘 더해 주는 걸까?"
+        ],
+        [
+          "한 명만 있어도 된다고 하면",
+          "내가 손가락만 따라 본 건지 네 말을 알아들은 건지 어떻게 구별할래?"
+        ]
+      ],
+      "finish": "닉의 새 단어가 통했다고 볼 첫 순간을 각자 고르고 이유를 나눔.",
+      "readings": [
+        [
+          "물건에 이름 붙이기와 함께 쓰기",
+          "앤드루 클레먼츠의 이야기에서 닉은 늘 보던 펜에 새 이름을 붙임. 물건은 그대로임. 이 장면에서 생각해 볼 점은 다른 사람이 어떻게 그 이름을 알아듣거나 쓰게 되는가임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "071",
+    "boundary": {
+      "en": "Through the second voice's account of the park visit.",
+      "ko": "같은 공원 산책을 두 번째 목소리로 읽은 데까지"
+    },
+    "book": "Voices in the Park",
+    "sources": [
+      {
+        "publisher": "Penguin Random House",
+        "url": "https://www.penguinrandomhouse.com/books/365418/voices-in-the-park-by-anthony-browne/"
+      }
+    ],
+    "en": {
+      "title": "Voices in the Park: Did they have the same afternoon?",
+      "aim": "Use differences in the pictures and narration to distinguish the outing from the experience.",
+      "opening": "We've read the first two voices. If you heard only the second person, what would you never know about that walk?",
+      "explore": "Put the first two accounts beside each other. Find one landmark or event that ties them together and one detail that changes the feeling. Switch whose account you tell first.",
+      "branches": [
+        [
+          "One of them must be wrong",
+          "Can the details you chose both be true of one visit? Which bit would actually clash?"
+        ],
+        [
+          "They're just telling it differently",
+          "What did one person care enough about to notice when the other passed it by?"
+        ]
+      ],
+      "finish": "Give a missing-poster artist two lines: one to recognize the park and one to recognize the storyteller.",
+      "readings": [
+        [
+          "Four narrators, one outing",
+          "Anthony Browne tells a park encounter through different voices and illustrations. Repeated places and figures can establish a shared setting, while color, composition and attention can change the experience. Use only the first two voices here.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《공원에서 일어난 이야기》 두 사람에게 같은 오후였을까?",
+      "aim": "그림과 목소리를 대조해 같은 외출과 서로 다른 경험을 구별함.",
+      "opening": "두 번째 목소리까지 읽었지. 두 번째 사람 얘기만 들었다면 그 산책에서 뭘 영영 몰랐을까?",
+      "explore": "두 장면을 나란히 놓고 같은 공원임을 보여 주는 물건이나 사건 하나와 분위기를 바꾸는 차이 하나를 찾음. 누구 이야기부터 듣느냐도 바꿔 봄.",
+      "branches": [
+        [
+          "한 사람이 틀렸다고 하면",
+          "네가 고른 두 장면이 한 산책에서 다 일어날 수 있을까? 정말 부딪히는 부분은 어디지?"
+        ],
+        [
+          "그냥 말투가 다르다고 하면",
+          "한 사람은 눈여겨봤는데 다른 사람은 지나친 게 있을까?"
+        ]
+      ],
+      "finish": "공원을 알아볼 단서 한 줄과 말한 사람이 누구인지 알아볼 단서 한 줄을 남김.",
+      "readings": [
+        [
+          "한 번의 산책, 여러 목소리",
+          "앤서니 브라운은 공원에서의 만남을 서로 다른 인물의 말과 그림으로 들려줌. 되풀이되는 장소나 인물은 같은 공간을 알려 주고, 색과 구도, 시선이 머무는 곳은 서로 다른 느낌을 만듦. 오늘은 첫 두 목소리만 사용함.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "072",
+    "boundary": {
+      "en": "The dragon shows Elizabeth what it can do.",
+      "ko": "용이 엘리자베스 앞에서 힘을 뽐내는 대목"
+    },
+    "book": "The Paper Bag Princess",
+    "sources": [
+      {
+        "publisher": "Robert Munsch • author",
+        "url": "https://robertmunsch.com/book/the-paper-bag-princess"
+      }
+    ],
+    "en": {
+      "title": "The Paper Bag Princess: A compliment with a job to do",
+      "aim": "Read what a line accomplishes as well as what it appears to mean.",
+      "opening": "Stop while the dragon is showing off. If you were the dragon, would you hear a compliment, a challenge, or something else?",
+      "explore": "Read only the exchange on this spread again. Tell it once as the dragon and once as Elizabeth. Notice who chooses the next thing that happens and whether real admiration and a plan could coexist.",
+      "branches": [
+        [
+          "She's tricking him",
+          "Could she truly be impressed and still want him to show off? What on this page fits both?"
+        ],
+        [
+          "The dragon is in charge",
+          "Who decides what feat he tries next? Does choosing and doing mean the same thing here?"
+        ]
+      ],
+      "finish": "Pick the smallest gesture or word on this spread that would change how you'd play the scene.",
+      "readings": [
+        [
+          "Reading a speech as an action",
+          "In Robert Munsch's story, Elizabeth approaches the dragon with words while the dragon demonstrates its powers. A compliment can describe a real skill and influence what the listener does next. The child's interpretation can stay open at this stopping point.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《종이 봉지 공주》 칭찬은 무슨 일을 할까?",
+      "aim": "말이 겉으로 뜻하는 것과 그 말 때문에 벌어지는 일을 함께 읽어 봄.",
+      "opening": "용이 힘을 뽐내는 여기서 멈춰 보자. 네가 용이라면 공주 말이 칭찬처럼 들릴까, 도전처럼 들릴까?",
+      "explore": "그 대목만 다시 읽음. 용의 입장에서 한 번, 엘리자베스 입장에서 한 번 들려줌. 다음 일을 누가 정하는지, 진심으로 감탄하면서도 작전을 세울 수 있는지 살펴봄.",
+      "branches": [
+        [
+          "용을 속이는 거라고 하면",
+          "진짜 대단하다고 생각하면서도 더 뽐내게 할 수 있을까? 이 페이지에서 둘 다 어울리는 부분이 있어?"
+        ],
+        [
+          "용이 다 결정한다고 하면",
+          "다음에 뭘 해 보일지는 누가 정했지? 하는 쪽과 고르는 쪽은 같을까?"
+        ]
+      ],
+      "finish": "이 장면을 연기한다면 말투를 바꿀 만한 단어나 몸짓 하나를 골라 봄.",
+      "readings": [
+        [
+          "말로 상대의 다음 행동을 바꾸기",
+          "로버트 먼치의 작품에서 엘리자베스는 말로 용에게 다가가고 용은 힘을 보여 줌. 칭찬은 실제 솜씨를 묘사하면서 동시에 듣는 사람의 다음 행동에 영향을 줄 수 있음. 이 장면까지만 보고 여러 해석을 열어 둠.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "073",
+    "boundary": {
+      "en": "Frederick shares his poetry with the mice in winter.",
+      "ko": "겨울에 프레드릭이 쥐들에게 시를 들려주는 대목까지"
+    },
+    "book": "Frederick",
+    "sources": [
+      {
+        "publisher": "Penguin Random House",
+        "url": "https://www.penguinrandomhouse.com/books/247287/frederick-read-and-listen-edition-by-leo-lionni/"
+      }
+    ],
+    "en": {
+      "title": "Frederick: What can you put away for winter?",
+      "aim": "Weigh unlike contributions without pretending they meet identical needs.",
+      "opening": "We've got to Frederick's winter poem. If the mice kept an inventory before winter, what would it have missed?",
+      "explore": "Let each person speak for a different mouse. Pick one moment when stored food matters and another when Frederick's words matter. Imagine winter starting a week earlier and see if that changes either judgment.",
+      "branches": [
+        [
+          "Poems aren't work",
+          "What changed for the listeners, even if nothing on the shelf changed?"
+        ],
+        [
+          "The poem is just as good as food",
+          "If there were one last hour to prepare, what would help the mice choose how to spend it?"
+        ]
+      ],
+      "finish": "Write an imaginary inventory entry for something hard to count, with a reason a mouse might keep it.",
+      "readings": [
+        [
+          "Two kinds of provisions",
+          "In Leo Lionni's picture book, one mouse gathers colors, words and impressions while the others prepare supplies. In winter his contribution can be heard by the group. The story lets families compare what these contributions can and cannot do.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《프레드릭》 겨울을 위해 무엇을 모을 수 있을까?",
+      "aim": "서로 다른 도움이 어떤 필요를 채우는지 쥐들의 입장에서 따져 봄.",
+      "opening": "겨울에 프레드릭이 시를 들려주는 데까지 읽었지. 쥐들이 겨울 준비 목록을 만들었다면 무엇이 빠졌을까?",
+      "explore": "각자 다른 쥐가 되어 먹을 것이 중요한 순간과 말이 중요한 순간을 하나씩 고름. 겨울이 일주일 빨리 왔다면 판단이 달라질지도 봄.",
+      "branches": [
+        [
+          "시는 일이 아니라고 하면",
+          "선반 위에는 달라진 게 없어도 듣는 쥐들한테 달라진 게 있을까?"
+        ],
+        [
+          "시도 음식만큼 좋다고 하면",
+          "준비할 시간이 한 시간밖에 안 남았다면 쥐들은 뭘 보고 정하면 좋을까?"
+        ]
+      ],
+      "finish": "세기는 어렵지만 챙겨 두고 싶은 것 하나를 쥐의 겨울 목록에 넣고 이유를 붙임.",
+      "readings": [
+        [
+          "서로 다른 겨울 양식",
+          "레오 리오니의 그림책에서 동료들이 양식을 준비하는 동안 프레드릭은 색과 말, 느낀 것을 모음. 겨울이 오면 다른 쥐들도 그가 모은 것을 들을 수 있음. 각각 어떤 필요를 채우고 무엇까지는 해 주기 어려운지 견주기 좋은 장면임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "074",
+    "boundary": {
+      "en": "In Cookies, just after the friends give the cookies to the birds.",
+      "ko": "〈과자〉에서 친구들이 새들에게 과자를 준 직후"
+    },
+    "book": "Frog and Toad Together",
+    "sources": [
+      {
+        "publisher": "Prindle Institute for Ethics • DePauw University",
+        "url": "https://www.prindleinstitute.org/books/cookies-from-frog-and-toad-together/"
+      }
+    ],
+    "en": {
+      "title": "Frog and Toad: Does making a choice impossible count?",
+      "aim": "Distinguish deciding to stop, changing the surroundings, and having no choice left.",
+      "opening": "Now the birds have the cookies. Did Frog and Toad finally manage to stop, or did they arrange things so they couldn't go on?",
+      "explore": "Recall just the obstacles the friends put between themselves and the cookies. Order them by how easy they are to undo. Think about which choice took resolve, and at what moment.",
+      "branches": [
+        [
+          "It doesn't count if none are left",
+          "Who decided to give them away while they were still there?"
+        ],
+        [
+          "Giving them away solves everything",
+          "Suppose they wanted one cookie tomorrow. Which of their earlier ideas would still help?"
+        ]
+      ],
+      "finish": "Choose a strategy for one friend and explain what it leaves them free to do.",
+      "readings": [
+        [
+          "Changing the choice in front of you",
+          "Arnold Lobel's Cookies makes the distance between wanting to stop and stopping visible. Putting a barrier in the way changes how easy the next choice is; giving the cookies away changes which choices remain. The two judgments can be discussed separately.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《개구리와 두꺼비가 함께》 못 먹게 만든 것도 참은 걸까?",
+      "aim": "그만먹기로 정한 순간, 주변을 바꾼 순간, 선택지가 없어진 순간을 나눠 봄.",
+      "opening": "이제 새들이 과자를 가져갔어. 둘은 참아 낸 걸까, 더 먹을 수 없게 만든 걸까?",
+      "explore": "둘이 과자와 자기들 사이에 둔 장벽들을 떠올리고 되돌리기 쉬운 순서로 놓음. 결심이 필요했다면 정확히 어느 순간이었는지 이야기함.",
+      "branches": [
+        [
+          "아예 없으면 참은 게 아니라고 하면",
+          "아직 먹을 수 있었을 때 새에게 주기로 한 건 누구였지?"
+        ],
+        [
+          "나눠 주면 다 해결된다고 하면",
+          "내일 한 개쯤 남겨 두고 싶었다면 둘이 먼저 써 본 방법 중 뭐가 나을까?"
+        ]
+      ],
+      "finish": "한 친구에게 어울리는 방법을 골라 그 방법으로도 할 수 있는 일을 짚어 줌.",
+      "readings": [
+        [
+          "눈앞의 선택을 바꾸는 방법",
+          "아널드 로벨의 〈과자〉에서는 그만먹고 싶은 마음과 실제로 멈추는 일 사이의 거리가 드러남. 장벽을 두면 다음 선택의 난이도가 달라지고, 과자를 나눠 주면 남은 선택지 자체가 바뀜. 두 일에 따로 의미를 붙여 볼 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "075",
+    "boundary": {
+      "en": "The little fish narrates and the big fish's eye is visible.",
+      "ko": "작은 물고기의 말 옆에 큰 물고기의 눈이 보이는 쪽"
+    },
+    "book": "This Is Not My Hat",
+    "sources": [
+      {
+        "publisher": "Candlewick Press",
+        "url": "https://www.candlewick.com/9780763655990/this-is-not-my-hat/"
+      }
+    ],
+    "en": {
+      "title": "This Is Not My Hat: Who has seen the eye?",
+      "aim": "Work out how words and pictures can give a reader different evidence.",
+      "opening": "Stop on a page with the little fish talking and the big fish's eye in view. If I only heard the words, what would I miss?",
+      "explore": "One person tells what the little fish believes. The other describes just the lines and shapes around the big fish's eye. Try a confident prediction, then a cautious one. Keep the next page closed.",
+      "branches": [
+        [
+          "The eye tells us everything",
+          "What did you actually see happen, and what are you expecting the big fish to do?"
+        ],
+        [
+          "The little fish must know",
+          "From where it's swimming, could it see the same thing you can?"
+        ]
+      ],
+      "finish": "Give a prediction that answers to both the voice and the picture. Leave room for the next page to surprise you.",
+      "readings": [
+        [
+          "The reader has a different view",
+          "Jon Klassen lets the small fish narrate while illustrations reveal the larger fish's reactions. The reader can have evidence unavailable to the speaker. An eye movement is visible evidence; a future action is still an inference.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《이건 내 모자가 아니야》 큰 물고기의 눈을 본 건 누구일까?",
+      "aim": "글로 들은 이야기와 그림으로 본 단서가 어떻게 다른지 살핌.",
+      "opening": "작은 물고기가 말하고 큰 물고기 눈이 보이는 여기서 멈추자. 내가 글만 들었다면 뭐가 빠졌을까?",
+      "explore": "한 사람은 작은 물고기가 믿는 것을 말하고 다른 사람은 큰 물고기의 눈 주변에 그려진 모양만 말함. 다음 장을 덮어 두고 자신 있는 예상과 조심스러운 예상을 만들어 봄.",
+      "branches": [
+        [
+          "눈을 보면 다 안다고 하면",
+          "실제로 움직인 건 뭐고 큰 물고기가 이제 할 거라고 네가 짐작한 건 뭐야?"
+        ],
+        [
+          "작은 물고기도 안다고 하면",
+          "그 자리에서 헤엄치고 있는 작은 물고기도 너랑 같은 장면을 볼 수 있을까?"
+        ]
+      ],
+      "finish": "목소리와 그림을 함께 설명하는 예상을 하나 남김. 다음 장이 다르게 흘러가도 괜찮음.",
+      "readings": [
+        [
+          "그림을 보는 독자의 자리",
+          "존 클라센은 작은 물고기에게 이야기를 맡기면서 큰 물고기의 반응은 그림으로 전함. 독자는 말하는 인물이 모르는 단서를 볼 수 있음. 눈의 움직임은 보이는 단서이고 앞으로 할 행동은 여전히 짐작임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "076",
+    "boundary": {
+      "en": "The classmates have put possible names in the jar.",
+      "ko": "반 아이들이 이름 후보를 단지에 모은 대목"
+    },
+    "book": "The Name Jar",
+    "sources": [
+      {
+        "publisher": "Penguin Random House",
+        "url": "https://assets.penguinrandomhouse.com/book-resumes/ChoiYangsook_TheNameJar.pdf"
+      }
+    ],
+    "en": {
+      "title": "The Name Jar: Whose choice is a gift?",
+      "aim": "Examine how the same offer might feel to its giver and its recipient.",
+      "opening": "The classmates have filled the jar with possible names. If you handed it to Unhei, what would you hope she'd hear? What might she actually hear?",
+      "explore": "Pick one classmate and one moment from Unhei's day so far. Tell the jar scene from both sides. Consider a version where she can leave the jar untouched and another where everyone waits for her to pick.",
+      "branches": [
+        [
+          "They're only being kind",
+          "What could a friend say that would leave it easy for her to say no?"
+        ],
+        [
+          "No one should suggest names",
+          "What if she'd asked them for ideas? How would the very same jar feel then?"
+        ]
+      ],
+      "finish": "Choose what, if anything, you'd say while passing the jar, keeping the choice with Unhei.",
+      "readings": [
+        [
+          "An offer can bring pressure",
+          "Yangsook Choi's story follows Unhei, a newcomer from Korea, as classmates offer possible names. A name can matter to how others address someone and how they recognize themselves. The scene supports more than one reading of the classmates' help.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《The Name Jar》 이름 단지는 누구를 위한 선물일까?",
+      "aim": "도움을 주는 사람과 받는 사람이 같은 제안을 다르게 느낄 수 있음을 살펴봄.",
+      "opening": "반 친구들이 이름 후보를 단지에 모았지. 그걸 은혜에게 건넨다면 어떤 뜻으로 전하고 싶어? 은혜에게도 같은 뜻으로 들릴까?",
+      "explore": "반 친구 한 명과 앞서 읽은 은혜의 하루 중 한 장면을 고름. 각자 한 사람의 입장에서 단지를 받은 순간을 이야기함. 가만히 둬도 될 때와 모두가 선택을 기다릴 때도 견줘 봄.",
+      "branches": [
+        [
+          "친절한 마음뿐이라고 하면",
+          "친구가 무슨 말을 해 주면 은혜가 편하게 사양할 수도 있을까?"
+        ],
+        [
+          "이름을 권하면 안 된다고 하면",
+          "은혜가 먼저 의견을 부탁했다면 같은 단지가 다르게 느껴질까?"
+        ]
+      ],
+      "finish": "이름을 고를 권한을 은혜에게 남겨 두면서 단지를 건넬 때 하고 싶은 말이나 행동을 고름.",
+      "readings": [
+        [
+          "도움에 따라오는 기대",
+          "최양숙의 작품에서 한국에서 온 은혜에게 반 친구들이 이름 후보를 건넴. 이름에는 남들이 나를 부르는 방식과 내가 나를 알아보는 방식이 함께 담길 수 있음. 친구들의 도움을 한 가지 뜻으로만 읽을 필요는 없음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "077",
+    "boundary": {
+      "en": "CJ closes his eyes and listens to music on the bus.",
+      "ko": "CJ가 버스에서 눈을 감고 연주를 듣는 대목"
+    },
+    "book": "Last Stop on Market Street",
+    "sources": [
+      {
+        "publisher": "Institute of Education Sciences • Regional Educational Laboratory West",
+        "url": "https://ies.ed.gov/rel-west/2025/01/last-stop-market-street"
+      }
+    ],
+    "en": {
+      "title": "Last Stop on Market Street: Where did the music take CJ?",
+      "aim": "Separate what strangers share on a bus from what one listener experiences.",
+      "opening": "Pause while CJ listens to the music. If another passenger had a camera, which parts of this moment could they photograph?",
+      "explore": "Look at the page where CJ closes his eyes. Make two short accounts, one for the bus driver and one for CJ. See if any detail belongs in both. Use the illustration to defend a surprising choice.",
+      "branches": [
+        [
+          "All of it is real",
+          "Which part could a second passenger point to and which would they need CJ to tell them about?"
+        ],
+        [
+          "It's just in his head",
+          "What in the bus made that experience possible in the first place?"
+        ]
+      ],
+      "finish": "Describe the very same minute from the inside and the outside, letting both tell something true.",
+      "readings": [
+        [
+          "Illustrating a listener's experience",
+          "Matt de la Peña and illustrator Christian Robinson show CJ traveling with Nana and listening on the bus. Picture books can show a person's inward experience alongside a public event. The illustration can invite interpretation without claiming every pictured thing is on the bus.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《행복을 나르는 버스》 CJ는 음악을 들으며 어디에 갔을까?",
+      "aim": "버스 승객들이 함께 겪은 일과 한 사람이 마음속에서 겪은 일을 나눠 봄.",
+      "opening": "CJ가 음악을 듣는 여기서 잠깐 멈추자. 다른 승객이 사진기를 들고 있었다면 이 순간의 어디까지 찍을 수 있을까?",
+      "explore": "CJ가 눈을 감는 페이지를 펴고 운전기사에게 들려줄 이야기와 CJ가 들려줄 이야기를 짧게 만듦. 두 쪽에 다 들어갈 만한 것이 있는지 그림에서 찾아봄.",
+      "branches": [
+        [
+          "전부 실제라고 하면",
+          "다른 승객도 가리킬 수 있는 부분과 CJ가 직접 들려줘야 알 수 있는 부분은 어디일까?"
+        ],
+        [
+          "그냥 머릿속이라고 하면",
+          "그 마음속 장면을 가능하게 한 일은 버스 안에서 뭐였을까?"
+        ]
+      ],
+      "finish": "같은 1분을 밖에서 본 이야기와 안에서 느낀 이야기로 한 번씩 전함.",
+      "readings": [
+        [
+          "듣는 사람의 마음을 그리는 법",
+          "맷 데 라 페냐와 그림 작가 크리스천 로빈슨은 할머니와 버스를 탄 CJ가 음악을 듣는 경험을 보여 줌. 그림책은 여러 사람이 함께한 사건과 한 사람의 속마음을 함께 펼쳐 보일 수 있음. 그려진 모든 것이 버스 안의 실제 물건일 필요는 없음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "078",
+    "boundary": {
+      "en": "Omu reaches the bottom of her pot.",
+      "ko": "오무의 냄비 바닥이 드러난 대목"
+    },
+    "book": "Thank You, Omu!",
+    "sources": [
+      {
+        "publisher": "Little, Brown Books for Young Readers • Oge Mora",
+        "url": "https://www.hachettebookgroup.com/articles/oge-mora-on-writing-thank-you-omu/?lens=hachette-audio"
+      }
+    ],
+    "en": {
+      "title": "Thank You, Omu!: The empty pot",
+      "aim": "Recognize what a giver and a guest could know at different times.",
+      "opening": "Let's stop when Omu can see the bottom of her pot. If you were one of today's visitors, what would you know about her dinner?",
+      "explore": "Choose two visitors from the pages already read. For each one, decide what they saw and what they couldn't have known. Invent a thank-you that fits one visitor and Omu's situation. Resist turning to the next page.",
+      "branches": [
+        [
+          "Everyone should have known",
+          "Could the first visitor see how many people would arrive later?"
+        ],
+        [
+          "Give her back the same food",
+          "What would show that a visitor noticed what Omu might need, even if they couldn't cook?"
+        ]
+      ],
+      "finish": "Leave a note or a spoken message from one visitor. It can express thanks, ask a question, or offer something specific.",
+      "readings": [
+        [
+          "Generosity has a viewpoint",
+          "Oge Mora's story grows through visits to Omu and the sharing of her stew. The reader follows the level in the pot across visits. A guest who saw just one part of the day may have less information than the reader.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《고마워, 오무!》 냄비 바닥이 보인 순간",
+      "aim": "음식을 나누어 준 사람과 각 손님이 언제 무엇을 알 수 있었는지 살펴봄.",
+      "opening": "오무가 냄비 바닥을 보는 장면에서 멈추자. 네가 오늘 다녀간 손님이라면 오무의 저녁에 관해 뭘 알 수 있었을까?",
+      "explore": "읽은 페이지에서 손님 두 명을 고름. 각자 본 것과 알 수 없었던 것을 나눈 뒤, 손님 한 사람과 지금 오무의 형편에 어울리는 감사 인사를 만듦. 다음 장은 덮어 둠.",
+      "branches": [
+        [
+          "다들 알았어야 한다고 하면",
+          "첫 손님이 뒤에 몇 명이 더 올지 알 수 있었을까?"
+        ],
+        [
+          "같은 음식을 돌려주자고 하면",
+          "요리를 못 하는 손님도 오무에게 필요한 걸 눈여겨봤다는 걸 어떻게 보여 줄까?"
+        ]
+      ],
+      "finish": "손님 한 명의 쪽지나 음성 메시지를 구상함. 감사, 질문, 구체적인 도움 중 어느 쪽이어도 됨.",
+      "readings": [
+        [
+          "나눔을 보는 자리",
+          "오게 모라의 이야기에서는 손님들이 오무를 찾아와 스튜를 나눔. 독자는 여러 번의 방문에 걸쳐 냄비가 비어 가는 것을 보지만, 그중 한때만 다녀간 손님이 아는 사정은 독자보다 적을 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "079",
+    "boundary": {
+      "en": "Frog describes a cow and Fish imagines it.",
+      "ko": "개구리가 소를 설명하고 물고기가 머릿속에 그린 쪽"
+    },
+    "book": "Fish Is Fish",
+    "sources": [
+      {
+        "publisher": "Penguin Random House",
+        "url": "https://www.penguinrandomhouse.com/books/101915/fish-is-fish-by-leo-lionni/"
+      }
+    ],
+    "en": {
+      "title": "Fish Is Fish: What kind of cow did Fish hear?",
+      "aim": "See how two listeners can hear the same details and build different pictures.",
+      "opening": "Frog describes a cow and Fish pictures one. Which parts did Fish get from Frog, and which parts might Fish have supplied?",
+      "explore": "Choose a feature in the drawing and trace whether it appears in the spoken description. Now try describing a chair to someone who has only ever seen fish. Change one sentence to repair the picture they might form.",
+      "branches": [
+        [
+          "Fish listened badly",
+          "Can you find a detail Fish heard correctly even though its cow looks unusual?"
+        ],
+        [
+          "Frog explained it badly",
+          "What's one thing so obvious to Frog that it might never occur to mention it?"
+        ]
+      ],
+      "finish": "Give Frog one extra sentence or one question to ask Fish, and say which misunderstanding it might reveal.",
+      "readings": [
+        [
+          "The listener builds a picture",
+          "Leo Lionni pairs Frog's descriptions of life on land with Fish's images of it. Words can supply new features while a listener fills gaps with familiar forms. What a speaker leaves unsaid can be as important as a word the listener heard.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《물고기는 물고기야》 물고기가 들은 소는 어떤 모습일까?",
+      "aim": "같은 설명을 듣고도 서로 다른 그림을 떠올릴 수 있는 까닭을 살펴봄.",
+      "opening": "개구리가 소를 설명하자 물고기가 머릿속에 그렸지. 어디까지 개구리한테 들었고 어디부터 물고기가 보탠 걸까?",
+      "explore": "그림 속 특징 하나를 골라 개구리의 말에도 있는지 찾아봄. 이번엔 물고기밖에 본 적 없는 상대에게 의자를 설명해 봄. 상대가 그릴 모습을 바꾸려면 어느 문장을 고칠지 고름.",
+      "branches": [
+        [
+          "물고기가 잘못 들었다고 하면",
+          "모습은 낯설어도 개구리 말을 제대로 들은 부분이 있을까?"
+        ],
+        [
+          "개구리가 설명을 못 했다고 하면",
+          "개구리에겐 너무 당연해서 말할 생각도 못 했을 게 뭘까?"
+        ]
+      ],
+      "finish": "개구리가 한 문장 더 말하거나 되물어 본다면 무엇이 좋을지, 어떤 오해를 알아낼 수 있을지 정함.",
+      "readings": [
+        [
+          "그림을 완성하는 쪽은 듣는 사람",
+          "레오 리오니는 뭍의 삶을 설명하는 개구리의 말과 물고기가 떠올린 모습을 짝지음. 새 특징을 말로 들어도 빈 부분은 익숙한 모습으로 채울 수 있음. 말한 내용만큼 생략한 내용도 영향을 줌.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "080",
+    "boundary": {
+      "en": "The last Truffula seed changes hands.",
+      "ko": "마지막 트러풀라 씨앗을 건네는 장면까지"
+    },
+    "book": "The Lorax",
+    "sources": [
+      {
+        "publisher": "Random House Children's Books",
+        "url": "https://www.penguinrandomhouse.com/books/43157/the-lorax-by-dr-seuss/"
+      }
+    ],
+    "en": {
+      "title": "The Lorax: What comes with a seed?",
+      "aim": "Distinguish handing someone a precious resource from giving them a real chance to use it.",
+      "opening": "The last seed changes hands. If you were receiving it, what would you want to know before promising anything?",
+      "explore": "Treat the exchange as a handover. One person holds the seed and one remembers what happened to the trees. List two different things a seed needs and look back for a person, resource, or obstacle that matters to each.",
+      "branches": [
+        [
+          "Just plant it",
+          "If planting goes exactly as planned and a problem still remains, what might that problem be?"
+        ],
+        [
+          "It's too late",
+          "What would have to change for you to call this a small chance instead of no chance?"
+        ]
+      ],
+      "finish": "Decide what else you would ask to receive with the seed, and what you still couldn't guarantee.",
+      "readings": [
+        [
+          "A chance is not a prediction",
+          "Dr. Seuss places a remaining Truffula seed in a child's hands after a story of extraction and loss. The seed can stand for a possibility. Its survival and the response of other people remain open questions for the reader.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《로랙스》 씨앗 한 알과 함께 받아야 할 것은?",
+      "aim": "귀한 것을 넘겨받는 일과 실제로 해낼 기회를 얻는 일을 구분함.",
+      "opening": "마지막 씨앗이 손을 옮겨 갔어. 네가 받는 쪽이라면 뭘 알기 전에는 선뜻 약속하지 못할 것 같아?",
+      "explore": "한 사람은 씨앗을 든 사람, 한 사람은 나무에 일어난 일을 기억하는 사람이 됨. 씨앗에 필요한 서로 다른 두 가지를 꼽고, 앞에서 읽은 부분에서 각각 도움이 될 사람이나 물건, 걸림돌을 찾아봄.",
+      "branches": [
+        [
+          "그냥 심으면 된다고 하면",
+          "심는 건 잘됐는데도 문제가 하나 남는다면 뭘까?"
+        ],
+        [
+          "이미 늦었다고 하면",
+          "뭐가 달라지면 가능성이 아예 없는 건 아니라고 생각할래?"
+        ]
+      ],
+      "finish": "씨앗과 함께 꼭 받고 싶은 것 하나와 그래도 장담할 수 없는 것 하나를 고름.",
+      "readings": [
+        [
+          "가능성을 건네는 결말",
+          "닥터 수스는 자원을 쓰고 잃어버린 이야기를 거쳐 남은 트러풀라 씨앗을 아이 손에 맡김. 씨앗은 가능성을 뜻할 수 있음. 잘 자랄지, 주변 사람들이 무엇을 할지는 독자에게 열려 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "081",
+    "boundary": {
+      "en": "The machines can now both add and remove stars.",
+      "ko": "기계로 별을 붙이거나 뗄 수 있게 된 대목"
+    },
+    "book": "The Sneetches",
+    "sources": [
+      {
+        "publisher": "Dr. Seuss Enterprises",
+        "url": "https://www.drseuss.com/books/the-sneetches-and-other-stories-9780394800899"
+      }
+    ],
+    "en": {
+      "title": "The Sneetches: What survives a change of stars?",
+      "aim": "Separate a visible difference from the rule a group attaches to it.",
+      "opening": "We've reached the machines that can add or take away stars. If anyone can switch, what, if anything, is a star still proof of?",
+      "explore": "Compare a picture before a change and a picture after it. Trace one thing a machine changes on a body and one thing between neighbors that might stay the same. Ask what an outsider would misread.",
+      "branches": [
+        [
+          "Now they're all equal",
+          "Who decides who can join in once the marks can change?"
+        ],
+        [
+          "Nothing has changed",
+          "What information could someone once guess from a star that they could no longer trust?"
+        ]
+      ],
+      "finish": "Invent a test for whether the rule about belonging changed. It must work without inspecting anyone's belly.",
+      "readings": [
+        [
+          "Appearance and belonging",
+          "Dr. Seuss gives the Sneetches visible marks and machines that change them. A physical difference and the social rule a group enforces are separate things. A reader can look for which one has changed without reading past this scene.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《The Sneetches》 별을 떼고 붙여도 남는 것은?",
+      "aim": "눈에 보이는 차이와 집단이 그 차이에 붙인 규칙을 나눠 봄.",
+      "opening": "별을 붙이거나 뗄 수 있는 데까지 읽었지. 누구나 바꿀 수 있으면 별은 여전히 뭔가를 증명할까?",
+      "explore": "별을 바꾸기 전후 그림을 나란히 봄. 기계가 몸에서 바꾼 것과 이웃 사이에서 그대로 남았을지도 모르는 것을 하나씩 고름. 처음 온 사람이 무엇을 잘못 짐작할지도 살핌.",
+      "branches": [
+        [
+          "이제 다 평등하다고 하면",
+          "별을 바꿀 수 있게 된 뒤에는 누가 함께 놀 사람을 정할까?"
+        ],
+        [
+          "아무것도 안 바뀌었다고 하면",
+          "전에는 별만 보고 짐작했지만 이제는 알 수 없는 게 있을까?"
+        ]
+      ],
+      "finish": "누구의 배도 들여다보지 않고 함께 어울리는 규칙이 바뀌었는지 확인할 방법을 만듦.",
+      "readings": [
+        [
+          "겉모습과 소속",
+          "닥터 수스는 스니치들에게 눈에 띄는 표시와 그 표시를 바꾸는 기계를 줌. 몸에 있는 차이와 집단이 사람을 대하는 규칙은 서로 다른 일임. 뒷장을 읽기 전에도 어느 쪽이 바뀌었는지 살펴볼 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "082",
+    "boundary": {
+      "en": "Two creatures the family has already read about encounter the same stone.",
+      "ko": "이미 읽은 장면에서 두 생물이 같은 돌을 다르게 만난 쪽"
+    },
+    "book": "A Stone Sat Still",
+    "sources": [
+      {
+        "publisher": "Chronicle Books",
+        "url": "https://www.chroniclebooks.com/products/a-stone-sat-still"
+      }
+    ],
+    "en": {
+      "title": "A Stone Sat Still: Two labels for one stone",
+      "aim": "Distinguish a feature of an object from how an animal encounters it.",
+      "opening": "Pick two creatures that have already met this stone. If each one put up a sign, could their signs say different things and both be right?",
+      "explore": "Read just those two encounters. Each person writes or says a short label in one creature's voice. Test whether swapping the creatures, changing scale, or changing the light would change the labels.",
+      "branches": [
+        [
+          "One label must be wrong",
+          "Could both animals describe the very same side of the stone and still disagree about how big it feels?"
+        ],
+        [
+          "It depends who's there",
+          "Pick something on the page that would look the same even if both creatures left."
+        ]
+      ],
+      "finish": "Join the two labels into one description that tells a visitor when each label fits.",
+      "readings": [
+        [
+          "One object, several relationships",
+          "Brendan Wenzel follows a stone through encounters with different creatures and conditions. The stone can be a place, a landmark, or a useful surface relative to a creature's body and needs. The illustrations let a reader check each label against a particular encounter.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《A Stone Sat Still》 돌 하나에 붙인 이름표 두 장",
+      "aim": "물건 자체의 특징과 생물이 그 물건을 만나는 방식을 구별해 봄.",
+      "opening": "여기까지 나온 생물 중 돌을 만난 둘을 골라 봐. 둘이 다른 안내판을 붙여도 둘 다 맞을 수 있을까?",
+      "explore": "고른 장면 두 개만 읽음. 각자 생물 하나의 목소리로 짧은 안내판을 만듦. 서로 자리를 바꾸거나 몸집이나 빛이 달라지면 안내판도 바뀔지 생각해 봄.",
+      "branches": [
+        [
+          "하나는 틀려야 한다고 하면",
+          "둘이 돌의 같은 면을 봐도 얼마나 크게 느끼는지는 다를 수 있을까?"
+        ],
+        [
+          "누가 있느냐에 달렸다고 하면",
+          "둘 다 가 버려도 그림에서 그대로 남을 특징 하나를 골라 볼래?"
+        ]
+      ],
+      "finish": "두 안내판을 합쳐 처음 온 생물이 각각 어느 때 맞는 설명인지 알 수 있게 함.",
+      "readings": [
+        [
+          "돌과 생물 사이의 관계",
+          "브렌던 웬젤은 여러 생물과 주변 조건을 따라 같은 돌을 다시 보여 줌. 몸집과 필요에 따라 그 돌은 장소나 표지, 무언가를 할 수 있는 표면이 됨. 그림에 돌아가면 붙인 이름이 그 장면에 맞는지 확인할 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "083",
+    "boundary": {
+      "en": "Vashti sees her signed dot displayed in a frame.",
+      "ko": "바시티가 서명한 점이 액자에 걸린 쪽"
+    },
+    "book": "The Dot",
+    "sources": [
+      {
+        "publisher": "Peter H. Reynolds • author",
+        "url": "https://www.peterhreynolds.com/shop/p/the-dot"
+      }
+    ],
+    "en": {
+      "title": "The Dot: When did the mark become art?",
+      "aim": "Test different ideas of authorship against the same small mark.",
+      "opening": "We've reached Vashti's signed dot in a frame. When would you say her artwork began: with the mark, the signature, the frame, or somewhere else?",
+      "explore": "Choose moments independently. Imagine the very same dot unsigned on scrap paper, then signed but still in a drawer. Keep the mark identical while trying to find what each judgment depends on.",
+      "branches": [
+        [
+          "The frame made it art",
+          "If someone took it out of the frame tomorrow, would it stop being art?"
+        ],
+        [
+          "Only Vashti can decide",
+          "Could the teacher notice something worth keeping before Vashti herself did?"
+        ]
+      ],
+      "finish": "Pick a moment your partner didn't pick and give the strongest reason you can for their choice.",
+      "readings": [
+        [
+          "A mark, its maker and its audience",
+          "Peter H. Reynolds follows Vashti making a mark, signing it, and encountering it displayed. Those actions change the relation between maker, viewer and drawing even when the drawing itself stays the same. The book supplies the sequence; the family can supply competing judgments.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《점》 점은 언제 작품이 됐을까?",
+      "aim": "같은 점을 두고 작품을 만든 사람과 보는 사람이 무엇을 바꿨는지 따져 봄.",
+      "opening": "바시티가 서명한 점이 액자에 걸렸지. 언제 작품이 됐다고 생각해? 점을 찍을 때, 이름을 쓸 때, 액자에 걸 때, 아니면 다른 때?",
+      "explore": "각자 먼저 순간을 고름. 똑같은 점이 이름 없이 종잇조각에 있을 때와 서명한 채 서랍에 있을 때를 상상함. 점 자체는 그대로 두고 판단을 바꾸는 요인을 찾음.",
+      "branches": [
+        [
+          "액자가 작품을 만들었다고 하면",
+          "내일 액자에서 꺼내면 더는 작품이 아니게 될까?"
+        ],
+        [
+          "바시티만 정할 수 있다고 하면",
+          "바시티가 느끼기 전에 선생님이 먼저 간직할 만한 무언가를 알아볼 수도 있을까?"
+        ]
+      ],
+      "finish": "상대가 고른 순간에 나도 해 줄 수 있는 가장 설득력 있는 설명을 찾아봄.",
+      "readings": [
+        [
+          "표시와 만든 사람, 보는 사람",
+          "피터 H. 레이놀즈는 바시티가 점을 찍고 서명한 뒤 전시된 점을 만나는 과정을 보여 줌. 그림은 그대로여도 만든 사람, 보는 사람, 그림의 관계는 달라질 수 있음. 사건의 순서는 책에 있고 판단은 가족에게 열려 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "084",
+    "boundary": {
+      "en": "In the first chapter, Opal calls the dog in the supermarket hers.",
+      "ko": "첫 장에서 오팔이 슈퍼마켓의 개를 자기 개라고 한 대목"
+    },
+    "book": "Because of Winn-Dixie",
+    "sources": [
+      {
+        "publisher": "Scholastic • first chapter reading guide",
+        "url": "https://www.scholastic.com/winndixie/pdfs/story.pdf"
+      }
+    ],
+    "en": {
+      "title": "Because of Winn-Dixie: What did Opal's words change?",
+      "aim": "Separate reporting a fact from taking responsibility by saying something.",
+      "opening": "Stop in chapter one, right after Opal says the dog in the store is hers. What changed in the store the moment she said that?",
+      "explore": "Tell the moment from the store manager's position and from Opal's. List one fact that didn't change, then one responsibility or expectation that might have. Judge the words using only what each knew then.",
+      "branches": [
+        [
+          "She wasn't telling the truth",
+          "Could the sentence be wrong about the past and still commit her to doing something next?"
+        ],
+        [
+          "She saved him, so she's right",
+          "What could the manager reasonably ask her to do after hearing it?"
+        ]
+      ],
+      "finish": "Decide whether you would keep Opal's sentence or give her another one. Say what your version commits her to.",
+      "readings": [
+        [
+          "A claim made in public",
+          "Kate DiCamillo introduces the stray dog and Opal in a supermarket. Calling the dog hers affects how the adults can respond and what they may expect of her. The first chapter supports a discussion about the moment of speaking without relying on the dog's later life.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "《내 친구 윈딕시》 오팔의 한마디가 바꾼 것은?",
+      "aim": "이미 있는 사실을 말하는 일과 말하면서 책임을 맡는 일을 구별해 봄.",
+      "opening": "첫 장에서 오팔이 슈퍼마켓의 개를 자기 개라고 말한 바로 뒤에서 멈추자. 그 한마디에 가게 안에서 뭐가 바뀌었을까?",
+      "explore": "점장 눈에 보인 순간과 오팔 눈에 보인 순간을 따로 이야기함. 그대로인 사실 하나와 새로 생긴 책임이나 기대 하나를 고른 뒤 그때 각자가 알던 것만으로 판단해 봄.",
+      "branches": [
+        [
+          "사실대로 말하지 않았다고 하면",
+          "지나간 일로 보면 틀린 말이면서 앞으로 할 일을 자기가 맡는 말일 수도 있을까?"
+        ],
+        [
+          "개를 구했으니 옳다고 하면",
+          "그 말을 들은 점장은 오팔에게 뭘 부탁해도 될까?"
+        ]
+      ],
+      "finish": "오팔의 말을 그대로 둘지 다른 말을 건넬지 고르고, 그 말에 따르는 책임이 뭔지 짚음.",
+      "readings": [
+        [
+          "사람들 앞에서 한 선언",
+          "케이트 디카밀로는 슈퍼마켓에서 오팔과 떠돌이 개를 만나게 함. 자기 개라고 말하면 어른들이 할 수 있는 일과 오팔에게 기대하는 일이 달라짐. 개의 앞날을 끌어오지 않고도 말한 그 순간을 충분히 살필 수 있음.",
+          0
+        ]
+      ]
+    }
+  }
+]

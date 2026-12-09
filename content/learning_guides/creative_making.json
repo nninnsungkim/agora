@@ -1,1 +1,78 @@
-[]
+[
+  {
+    "id": "LG204",
+    "educational_opportunity": "Choose what you need to learn about a player, then use their answer to invent a pocket game.",
+    "title": "The Pocket Arcade",
+    "kind": "building",
+    "interest": "games",
+    "age_min": 7,
+    "age_max": 11,
+    "opening": "The Pocket Arcade is open. I'm your first customer: I want a game for a long train ride that fits in my pocket and works without a table. You get two questions before you build. What do you ask?",
+    "session_guide": {
+      "minutes": 15,
+      "materials": ["One sheet of paper", "Pencil", "Tape"],
+      "explore": "Answer as yourself. Let the child find out what you actually like about games, then make a version with just enough of it to play one turn. Sit away from the table and try the turn as a customer. Say what you thought you could do and show where you got stuck. Let the child change one thing and hand it back. If it plays smoothly, ask whether they'd like to see what happens when you have to pocket it mid-turn.",
+      "wrap_up": "Your child sets the length of the last round. If you both want a rematch, pocket the game for the next trip. If you get stuck, let the designer mark the exact spot they'd change before the arcade opens again."
+    },
+    "source": {
+      "title": "Toy Story",
+      "publisher": "High Tech Elementary Chula Vista and High Tech High",
+      "url": "https://www.hightechhigh.org/project/toy_story/",
+      "rights_label": "Reference only",
+      "rights_url": "https://www.hightechhigh.org/project/toy_story/",
+      "adaptation": "Little Agora wrote this home activity. The reference is a school project about making something for a real recipient."
+    },
+    "prepared_investigations": [
+      {
+        "id": "arcade-first-move",
+        "distinction": "The first move the designer expects can differ from the first move a new player sees.",
+        "move": "If the adult reports going wrong at the start, replay that exact moment. Let the child try a change to the game itself so the customer can work out what to do on their own.",
+        "skip_when": "The child has already revised how a new player discovers the first move."
+      },
+      {
+        "id": "arcade-pause",
+        "distinction": "A game that travels easily can still lose its place when play is interrupted.",
+        "move": "If the first test goes well, get up to pretend your stop is coming, pocket the game, then sit back down. Ask if the child can tell whose turn it is from what stayed in place.",
+        "skip_when": "They already tested an interruption or the child has chosen a different feature to test."
+      }
+    ]
+  },
+  {
+    "id": "LG205",
+    "educational_opportunity": "Invent a way to carry a push across the line, then revise what carries it while the puck stays on its side.",
+    "title": "One Push, No Crossing",
+    "kind": "building",
+    "interest": "inventions",
+    "age_min": 7,
+    "age_max": 11,
+    "opening": "I'll give this paper puck one push. Can you make it knock down a flag on the other side of this line without the puck itself crossing? You get to decide what carries the nudge.",
+    "session_guide": {
+      "minutes": 15,
+      "materials": ["Paper", "Tape", "Marker", "A lightweight ruler or a strip of folded paper"],
+      "explore": "Tape a line on a cleared table or floor. Fold a sheet into a small flat puck and another into a tent flag that can tip over. Let the child pick a way to carry the puck's motion across the line. If they need a start, offer a strip that can slide when bumped. Give the puck one gentle push and watch where motion stops. Let the child change one part and retry from the same spot. If it works, let them move the flag sideways and decide whether to steer the motion around a corner.",
+      "wrap_up": "Let the child name the machine and pick the setup for its final run. Before the push, you each predict where the motion will stop. If the flag stays up, mark the last piece that moved so the child can take another shot from there next time."
+    },
+    "source": {
+      "title": "Chain Reaction",
+      "publisher": "Tinkering Studio, Exploratorium",
+      "url": "https://www.exploratorium.edu/sites/default/files/tinkering/files/Instructions/chainreaction_guide_final_-_screen.pdf",
+      "rights_label": "Reference only",
+      "rights_url": "https://www.exploratorium.edu/sites/default/files/tinkering/files/Instructions/chainreaction_guide_final_-_screen.pdf",
+      "adaptation": "Little Agora wrote this one-push boundary challenge. The reference explores how motion passes between separate parts of an invention."
+    },
+    "prepared_investigations": [
+      {
+        "id": "one-push-trace-the-motion",
+        "distinction": "The last thing that moved and the first thing that stayed still locate the failed handoff.",
+        "move": "When the child says it didn't work, retrace the attempt together until they can point to where the nudge stopped. Let them choose a change at that spot and repeat the same push.",
+        "skip_when": "The child can already point to the failed connection or is trying a change they chose."
+      },
+      {
+        "id": "one-push-reach-versus-direction",
+        "distinction": "A link can move far enough to reach the flag and still pass to the wrong side of it.",
+        "move": "If the child says the flag is too far away but the link slid right past it, offer a quick check: leave the distance the same and aim the last piece at a different spot on the flag.",
+        "skip_when": "They have already separated direction from distance or never observed the link pass the flag."
+      }
+    ]
+  }
+]

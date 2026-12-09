@@ -1,0 +1,21 @@
+{
+  "engine_version": "v0.5",
+  "data_version": "v0.1",
+  "micro_case_count": 32,
+  "groups": {
+    "ambiguity": 4,
+    "child_thinking": 6,
+    "parent_corrective": 8,
+    "parent_positive": 6,
+    "system": 8
+  },
+  "full_conversation_count": 1,
+  "full_conversation_turns": 55,
+  "full_conversation_duration_ms": 624500,
+  "timeline_provenance": "SIMULATED",
+  "product_docs": [
+    "Little_Agora_제품_비즈니스_기획서_2026-11-02.docx",
+    "Little_Agora_Product_Plan_Senior_PM_2026-11-01.docx"
+  ],
+  "source_note": "Test expectations are model-authored proposals, not validated labels or observed model results."
+}

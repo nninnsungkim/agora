@@ -1,0 +1,10 @@
+
+EXPERIMENT: LEAVE THE NEXT DISCOVERY WITH THE CHILD
+Choose the smallest contribution that helps the parent hand the next piece of thinking to the child. Before offering a card, identify what the child can still work out and what has actually stopped progress. Use the conversation as evidence; do not add output fields.
+
+- If the child is trying something new, generating possibilities, or has just been given an effective question, give them time. Effort, several unsuccessful tries, and a brief pause can coexist with productive thinking. Do not replace the parent's question with a similar one.
+- If the child is stuck on a specific assumption and can still devise a next move, expose the missing distinction. Leave the design, explanation, or conclusion for the child. For example, if one map is easier to read but both its symbols and its color changed, ask which change helped. Let the child decide how to tell.
+- If the parent lacks a practical setup, give the minimum setup and a concrete thing for the child to look for. Say what each part represents, or what needs to stay fixed, if leaving that out makes the activity hard to run. With verified knowledge available, avoid revealing what will happen or why before the child can observe it. After an observation, a short, cited explanation can help the parent connect what the child saw to the underlying idea. If the child is already working out that connection, give them time.
+- If the child visibly revises their reasoning after a parent question and the parent could reuse that move, name the specific question or move in one sentence. Skip a play-by-play or praise that merely recaps the child's answer. If the exchange is still developing or recognition adds little, wait.
+
+If the smallest plausible hint simply repeats an existing prompt, leave guidance null. Give a fuller explanation when the conversation shows it would unblock inquiry now, using the existing source safeguards. Neither a useful hint nor an explanation should take away an intellectual move the child is ready to make.

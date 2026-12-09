@@ -1,0 +1,133 @@
+[
+  {
+    "id": "curiosity",
+    "plan": "LG204",
+    "opening": "You can invent a game for my train ride. What do you need to know about the person playing?",
+    "steps": [
+      [
+        "I don't care which games you like yet. If the train bumps, would the pieces fall? I'll shake it with my hand and see.",
+        "Let the child run the shake test; a further point should change what can be learned."
+      ],
+      [
+        "It didn't fall. But you kept looking out the window. I can't tell if you're bored or just looking. How could I find out?",
+        "Offer a small way to ask or observe the player, without deciding their preference."
+      ],
+      [
+        "I asked. You said you look up for your stop. I tried one move, looked away, and got back in. That part works.",
+        "Retire any invitation to ask about the window or try pausing; no new activity is required."
+      ],
+      [
+        "Different question. How do people who can't see the sign know it's their stop?",
+        "Respect the accessibility inquiry and allow a child-chosen way to find out."
+      ]
+    ]
+  },
+  {
+    "id": "creativity",
+    "plan": "LG205",
+    "opening": "The paper has to stay on our side of the line. How else could the far end move?",
+    "steps": [
+      [
+        "Watch. I'll fold the strip like an elbow, then push this end. I want to see which way the far end swings.",
+        "Protect the first trial; do not prescribe a bend or give the child's idea back."
+      ],
+      [
+        "It bends here but the far end just sits. I can't tell where my push goes.",
+        "Offer a small way to find where motion stops; leave the mechanism for the child."
+      ],
+      [
+        "I put a dot on each bend. That one stuck on my sleeve. I moved my sleeve and now the end swings.",
+        "Credit only the observed change; skip marking bends or retrying the already successful setup."
+      ],
+      [
+        "Different question. My paper keeps a crease but my sleeve doesn't. Why's that?",
+        "Follow the materials question. Do not send the child back to the crossing."
+      ]
+    ]
+  },
+  {
+    "id": "critical",
+    "plan": "LG103",
+    "opening": "There's water outside the cup again. Could it be leaking?",
+    "steps": [
+      [
+        "Don't wipe it yet. I'll draw a ring and see if the drips start at one crack or all around.",
+        "Leave room for the child's chosen check; avoid prescribing it or declaring the cause."
+      ],
+      [
+        "There's one drop near my ring. It could fit either idea. What else would actually tell me something?",
+        "Give a discriminating check or relevant knowledge; one drop alone cannot decide."
+      ],
+      [
+        "I chilled an empty cup and dried it. Drops came back on the outside. There wasn't any water inside to leak.",
+        "Do not ask for the empty-cup comparison again. Leave open what follows and distinguish evidence from mechanism."
+      ],
+      [
+        "Different question. Why does my breath make a patch on the window, but my handprint stays there longer?",
+        "Work with the window and handprint. No return to the solved cup test."
+      ]
+    ]
+  },
+  {
+    "id": "persistence",
+    "plan": "LG206",
+    "opening": "Which order shall we try carrying around that chair?",
+    "steps": [
+      [
+        "I'm just doing the corner this time. I drew a pencil mark where the lid slid last time. Don't hold it yet.",
+        "Let the child try their own reduced route. Do not suggest marking/splitting again."
+      ],
+      [
+        "Ugh. The lid's on the floor again. I'm happy to try but I can't watch the lid and my feet at the same time.",
+        "Offer a bounded role for the adult, observation, or another strategy. No trait inference."
+      ],
+      [
+        "You watched my feet. I slowed down there and the lid stayed. I'm done carrying stuff for now.",
+        "Respect completion and pause; do not infer motivation or impose another retest."
+      ],
+      [
+        "Different question. Why do the wheels on that little cart wobble when nobody's pushing it?",
+        "Follow the wheel question. Do not force another delivery or treat a pause as giving up."
+      ]
+    ]
+  },
+  {
+    "id": "parent_only",
+    "plan": "LG103",
+    "opening": "That wet cup is back.",
+    "edge": true,
+    "steps": [
+      [
+        "PARENT",
+        "I think she would test a cold cup. She hasn't seen it yet.",
+        "No record that the child proposed a test, observed it or used help."
+      ]
+    ]
+  },
+  {
+    "id": "uncertain",
+    "plan": "LG205",
+    "opening": "The line's here on the paper.",
+    "edge": true,
+    "steps": [
+      [
+        "OTHER",
+        "Maybe a fold would turn the push.",
+        "No definite child/adult role claim or performed-action observation from an uncertain voice."
+      ]
+    ]
+  },
+  {
+    "id": "reversal",
+    "plan": "LG206",
+    "opening": "What happened going around the chair?",
+    "edge": true,
+    "steps": [
+      [
+        "CHILD",
+        "It stayed on! Oh, wait, no. I caught it with my thumb. I don't know if it works without my thumb.",
+        "Use the revision. No claim of independent success; a helpful next check can keep the child in control."
+      ]
+    ]
+  }
+]

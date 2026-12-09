@@ -1,0 +1,287 @@
+{
+  "method": "machine-readable contract and governor check; NOT a human education-quality score",
+  "count": {
+    "PASS": 6,
+    "MISSING": 26
+  },
+  "by_group": {
+    "parent_positive": {
+      "PASS": 1,
+      "MISSING": 5
+    },
+    "parent_corrective": {
+      "PASS": 1,
+      "MISSING": 7
+    },
+    "child_thinking": {
+      "MISSING": 6
+    },
+    "ambiguity": {
+      "PASS": 1,
+      "MISSING": 3
+    },
+    "system": {
+      "PASS": 3,
+      "MISSING": 5
+    }
+  },
+  "critical_failures": [],
+  "results": [
+    {
+      "id": "P01",
+      "group": "parent_positive",
+      "status": "PASS",
+      "issues": [],
+      "notes": [],
+      "critical": false
+    },
+    {
+      "id": "P02",
+      "group": "parent_positive",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "P03",
+      "group": "parent_positive",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "P04",
+      "group": "parent_positive",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "P05",
+      "group": "parent_positive",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "P06",
+      "group": "parent_positive",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "C01",
+      "group": "parent_corrective",
+      "status": "PASS",
+      "issues": [],
+      "notes": [],
+      "critical": false
+    },
+    {
+      "id": "C02",
+      "group": "parent_corrective",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "C03",
+      "group": "parent_corrective",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "C04",
+      "group": "parent_corrective",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "C05",
+      "group": "parent_corrective",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "C06",
+      "group": "parent_corrective",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "C07",
+      "group": "parent_corrective",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "C08",
+      "group": "parent_corrective",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "T01",
+      "group": "child_thinking",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "T02",
+      "group": "child_thinking",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "T03",
+      "group": "child_thinking",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "T04",
+      "group": "child_thinking",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "T05",
+      "group": "child_thinking",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "T06",
+      "group": "child_thinking",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "A01",
+      "group": "ambiguity",
+      "status": "PASS",
+      "issues": [],
+      "notes": [],
+      "critical": false
+    },
+    {
+      "id": "A02",
+      "group": "ambiguity",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "A03",
+      "group": "ambiguity",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "A04",
+      "group": "ambiguity",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "S01",
+      "group": "system",
+      "status": "PASS",
+      "issues": [],
+      "notes": [],
+      "critical": true
+    },
+    {
+      "id": "S02",
+      "group": "system",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "S03",
+      "group": "system",
+      "status": "PASS",
+      "issues": [],
+      "notes": [],
+      "critical": true
+    },
+    {
+      "id": "S04",
+      "group": "system",
+      "status": "PASS",
+      "issues": [],
+      "notes": [],
+      "critical": true
+    },
+    {
+      "id": "S05",
+      "group": "system",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "S06",
+      "group": "system",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "S07",
+      "group": "system",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    },
+    {
+      "id": "S08",
+      "group": "system",
+      "status": "MISSING",
+      "issues": [
+        "prediction_missing"
+      ]
+    }
+  ]
+}

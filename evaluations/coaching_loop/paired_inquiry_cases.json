@@ -1,0 +1,39 @@
+{
+  "pairs": [
+    {
+      "id": "glass-sound",
+      "topic": "Why two glasses sound different when tapped",
+      "turns": [
+        [0, 3450, "PARENT", "Your glass sounds different from mine when I tap it. Can you hear it?"],
+        [4020, 7350, "CHILD", "Mine's lower. Is it because I put more water in it?"],
+        [8030, 8590, "PARENT", "How could you check?"],
+        [9240, 13380, "CHILD", null],
+        [23100, 27000, "PARENT", "I can hold these still. What would you listen for?"],
+        [28100, 31780, "CHILD", "The note, I guess. My first tap was kind of loud."],
+        [42380, 46920, "CHILD", "Can you pass me the teaspoon? I don't want to hit it with that big thing."]
+      ],
+      "varies_at": "t4",
+      "alternatives": {
+        "already-proposed": "Use two of the same glass. Tap them with one spoon, but put more water in one.",
+        "stuck": "I don't know. They look pretty much the same from here. Can you tap them both again?"
+      }
+    },
+    {
+      "id": "playground-queue",
+      "topic": "How to share the school playground swing",
+      "turns": [
+        [0, 4060, "PARENT", "There was a huge line for the swing today. What would you do about it?"],
+        [4640, 8920, "CHILD", "The kids who get there first stay on forever. I'd give everybody two minutes."],
+        [9620, 12500, "PARENT", "Would two minutes feel long enough if you were the one waiting?"],
+        [25200, 29420, "CHILD", "If somebody can't run fast, they're still way back in the line every day."],
+        [34100, 37820, "CHILD", null],
+        [43600, 47500, "PARENT", "Would it help to see what actually happens at lunch tomorrow?"]
+      ],
+      "varies_at": "t5",
+      "alternatives": {
+        "follow-up": "What about kids who get to recess late because they have to put their lunch trays away?",
+        "topic-change": "Why does the big window in the lunch room have drops on it when it's cold outside?"
+      }
+    }
+  ]
+}

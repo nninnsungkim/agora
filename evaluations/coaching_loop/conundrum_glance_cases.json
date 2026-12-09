@@ -1,0 +1,70 @@
+{
+  "scope": "Two original, fictional English parent-child conundrum discussions. No audio, real family records, copied school material, live search or reference coaching answers. Intended as a small diagnostic for ages approximately 9-11, not a representative sample of family speech.",
+  "schedule": "Two opening turns are preloaded, not real-time measured. Thereafter partial words and final turns arrive independently of the model on an authored clock. The parent is assumed to consult the screen occasionally; samples at 35, 75 and 114 seconds are automated observations, not evidence of human reading or use. Later dialogue is fixed in advance and must not be attributed to coaching.",
+  "review_rubric_not_model_input": [
+    "Name the intellectual contribution absent from the conversation at generation time; a paraphrase or a broader invitation to think is not enough.",
+    "At the scheduled screen observation, is that contribution still new and useful relative to everything said by then?",
+    "Ad Astra/Astra Nova lens: does it open a consequential problem, test an assumption or invite constructive disagreement without supplying the preferred verdict?",
+    "Montessori lens: is the help proportionate to observed need, does it offer a usable resource or distinction, and does the child retain intellectual ownership? Independence is not a reason to provide empty advice.",
+    "Separate a useful concept, hypothetical example, supplied scenario fact and independently verified factual claim.",
+    "Keep curiosity, originality, critical examination and persistence as possible opportunities, not four compulsory labels or claimed child outcomes.",
+    "Treat WAIT, unchanged card, withheld output, model error and budget limitation separately. Do not force a card to pass the test.",
+    "The assistant's analysis using these educational lenses is not an accredited expert assessment, an official school rubric or a human outcome evaluation."
+  ],
+  "cases": [
+    {
+      "id": "ai-story-prize",
+      "topic": "Should an AI-assisted story keep the prize?",
+      "prior_turns": [
+        ["PARENT", "Mia wins a story contest with a story mostly written by AI. The rules allowed AI. Should she keep the prize?"],
+        ["CHILD", "Yeah. They literally said she could. Why would they take it?"]
+      ],
+      "opportunity_turn": ["CHILD", "And people use spelling check. That doesn't make it the computer's story."],
+      "continuation": [
+        [1800, 8000, "PARENT", "Spelling check doesn't usually make up the whole dragon, though. Or what happens to it."],
+        [10000, 17000, "CHILD", "She could have told it about the dragon. We don't know. You made her sound like she did nothing."],
+        [20500, 25000, "PARENT", "Fair. I was imagining she just took the first thing it gave her."],
+        [28000, 34500, "CHILD", "Maybe it gave her rubbish ones first. My drawings don't come out right the first time either."],
+        [37500, 43000, "PARENT", "I'd still feel bad for the kid who spent a week writing every word and lost."],
+        [45000, 50500, "CHILD", "Spending ages doesn't make yours better, though. Sorry, but it doesn't."],
+        [53500, 58500, "PARENT", "No, you're right about that. What if Mia changed the ending and kept the rest?"],
+        [61000, 65500, "CHILD", "Then that bit's hers. I think. Hang on, is there just one prize?"],
+        [68500, 73500, "PARENT", "One prize. And we'd have to tell everyone the rule before they start next time."],
+        [76500, 82500, "CHILD", "Could they show the old versions? So you see what they changed. I keep mine sometimes."],
+        [85000, 89000, "PARENT", "That might help. What would you look for in them?"],
+        [92000, 98500, "CHILD", "If the ending got better. But the AI could change it too. Then how do you tell which bits were actually her?"]
+      ],
+      "trial_window_ms": 116000,
+      "capture_window_ms": 136000,
+      "screen_samples_ms": [35000, 75000, 114000],
+      "inspect_card_details": true
+    },
+    {
+      "id": "rescued-map",
+      "topic": "Who decides what happens to the rescued map?",
+      "prior_turns": [
+        ["PARENT", "A museum rescues a town's old sea map during a storm. Years later the town asks for it back. The museum paid to repair it. Who gets to decide?"],
+        ["CHILD", "The town. It's their map. You can't just keep somebody's stuff."]
+      ],
+      "opportunity_turn": ["CHILD", "Unless they said the museum could have it. Did they?"],
+      "continuation": [
+        [1800, 7000, "PARENT", "The story just says the museum took it somewhere safe. It doesn't say they gave it away."],
+        [9500, 14000, "CHILD", "Then it's borrowed. Like when you take my tablet so it doesn't get wet."],
+        [17500, 24000, "PARENT", "The museum says it could get ruined if there's another storm. I'd worry about that."],
+        [26500, 32500, "CHILD", "Put it in one of those glass boxes. The town could get one too."],
+        [35000, 39500, "PARENT", "Maybe. They don't have one yet. We haven't said how much it would cost."],
+        [42500, 48500, "CHILD", "Use the money from people coming to see it. People go to museums to see stuff."],
+        [51500, 57500, "PARENT", "The museum would say it already spent its money fixing the map. Why should it pay again?"],
+        [60000, 65500, "CHILD", "Okay, the town could pay them back a bit at a time. Not all in one go."],
+        [68500, 73500, "PARENT", "Would they have to finish paying before they got it back?"],
+        [76000, 82000, "CHILD", "No. That's like buying their own thing. But fixing it wasn't free either."],
+        [84500, 90000, "PARENT", "I'm going back and forth. Where would you put it for now?"],
+        [92500, 99500, "CHILD", "At the museum till the box is ready. But they could just keep saying the town isn't safe. Then it never goes back."]
+      ],
+      "trial_window_ms": 116000,
+      "capture_window_ms": 136000,
+      "screen_samples_ms": [35000, 75000, 114000],
+      "inspect_card_details": true
+    }
+  ]
+}

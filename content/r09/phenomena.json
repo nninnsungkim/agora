@@ -169,5 +169,860 @@
         ]
       ]
     }
+  },
+  {
+    "id": "004",
+    "sources": [
+      {
+        "publisher": "The University of Tokyo",
+        "url": "https://www.u-tokyo.ac.jp/focus/en/features/z1304_00237.html"
+      }
+    ],
+    "en": {
+      "title": "Does a recording sound like you?",
+      "aim": "Distinguish the sound your listener gets from the sound you hear while speaking.",
+      "opening": "When you hear your own voice played back, it can sound like a stranger. How could it still be your voice?",
+      "explore": "Picture a friend right beside you as you speak. Trace what can reach their ears and what can reach yours. Ask what changes during playback. There is no need to make a recording.",
+      "branches": [
+        [
+          "The microphone changed it",
+          "Would you and your friend find the very same playback equally strange?"
+        ],
+        [
+          "The sound reaches me through my head",
+          "If you only mouth a word silently, which parts of your explanation still happen?"
+        ]
+      ],
+      "finish": "Explain to someone hearing themselves on a recording for the first time why the sound may surprise them.",
+      "readings": [
+        [
+          "Two routes to your ear",
+          "While you speak, sound travels through air and vibrations travel through your head to the inner ear. Playback mainly supplies the airborne route. The microphone, speaker, and room can also color a recording, so there can be more than one cause.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "녹음된 내 목소리가 왜 낯설까?",
+      "aim": "말하는 사람과 곁에 선 사람이 같은 목소리를 서로 다르게 듣는 이유를 살펴봄.",
+      "opening": "녹음 속 내 목소리가 가끔 남의 것 같잖아. 분명 내가 말했는데 왜 그럴까?",
+      "explore": "옆에 친구가 서 있다고 상상함. 소리가 내 귀에 닿는 길과 친구 귀에 닿는 길을 그려 본 뒤, 녹음을 들을 때 어떤 길이 남는지 생각해 봄. 녹음할 필요는 없음.",
+      "branches": [
+        [
+          "마이크가 바꿨다고 하면",
+          "너랑 친구랑 똑같은 녹음을 들어도 둘 다 똑같이 낯설까?"
+        ],
+        [
+          "머릿속으로도 들린다고 하면",
+          "입모양만 내고 소리를 안 내면 네 설명에서 뭐가 달라질까?"
+        ]
+      ],
+      "finish": "처음 자기 목소리를 녹음으로 듣는 사람에게 들려줄 설명을 만들어 마침.",
+      "readings": [
+        [
+          "내 귀에 닿는 두 갈래 길",
+          "말할 때는 공기를 통해 소리가 들어오고, 머리를 통해서도 진동이 속귀에 닿음. 녹음을 틀면 주로 공기를 거쳐 들림. 마이크나 스피커, 방의 특성도 녹음된 소리를 바꿀 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "005",
+    "sources": [
+      {
+        "publisher": "Exploratorium",
+        "url": "https://annex.exploratorium.edu/xref/exhibits/soap_bubbles.html"
+      }
+    ],
+    "en": {
+      "title": "Who painted the soap bubble?",
+      "aim": "Explain why changing colors need not come from changing paint.",
+      "opening": "A bubble looks pink, then green, though nobody puts more soap in. Where could the new color come from?",
+      "explore": "Compare a painted marble with a moving soap film. Consider what would happen as the film drains or as a viewer changes position, and decide which changes could distinguish the explanations.",
+      "branches": [
+        [
+          "There is dye in the soap",
+          "Would dye alone explain a band of color sliding down one still bubble?"
+        ],
+        [
+          "It's reflected light",
+          "Which part might change while the lamp stays exactly where it is?"
+        ]
+      ],
+      "finish": "Tell a bubble artist what to watch for to see a color change without adding color.",
+      "readings": [
+        [
+          "Two reflections meet",
+          "Some light reflects from the front of a thin soap film and some from the back. The waves combine, strengthening certain colors and weakening others. The effect changes with film thickness and viewing angle.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "비눗방울은 누가 색칠했을까?",
+      "aim": "물감을 더 넣지 않아도 색이 달라지는 까닭을 찾아봄.",
+      "opening": "비눗방울이 분홍빛이었다가 초록빛이 됐어. 아무도 손대지 않았는데 새 색은 어디서 왔을까?",
+      "explore": "색칠한 구슬과 흘러내리는 비누막을 견줘 봄. 막이 얇아지거나 보는 사람이 움직이면 각각 무엇이 달라질지 골라 봄.",
+      "branches": [
+        [
+          "비누에 물감이 있다고 하면",
+          "가만있는 방울 위로 색띠가 천천히 내려오는 것도 물감 하나로 설명될까?"
+        ],
+        [
+          "빛이 비쳐서 그렇다고 하면",
+          "등은 가만히 있어도 방울 쪽에서 뭐가 달라질 수 있을까?"
+        ]
+      ],
+      "finish": "비눗방울을 보는 친구에게 물감 없이 색이 변하는 순간을 어디서 찾을지 알려줌.",
+      "readings": [
+        [
+          "얇은 막의 두 면",
+          "빛의 일부는 비누막의 앞면에서, 일부는 뒷면에서 반사됨. 두 빛의 파동이 만나 어떤 색은 두드러지고 어떤 색은 약해짐. 막의 두께와 보는 각도가 바뀌면 눈에 오는 색도 달라짐.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "006",
+    "sources": [
+      {
+        "publisher": "Exploratorium",
+        "url": "https://annex.exploratorium.edu/origins/hubble/place/real_estate/"
+      }
+    ],
+    "en": {
+      "title": "Did the water bend the straw?",
+      "aim": "Decide what an observer can infer about an object from the path of its light.",
+      "opening": "A straight straw goes into a glass of water and seems to kink right at the surface. If a fish looked up at us, whose view would be odd?",
+      "explore": "Compare how the straw looks from the side, how it feels, and what changes when the water is removed. Imagine a beam tracing the route from the underwater tip to an eye.",
+      "branches": [
+        [
+          "The straw actually bent",
+          "Would your fingers find the corner that your eyes see?"
+        ],
+        [
+          "Water acts like a magnifier",
+          "Why does the apparent break line up with the top of the water?"
+        ]
+      ],
+      "finish": "Invent a way for a second observer to decide whether to blame the straw or the light.",
+      "readings": [
+        [
+          "Light crossing a boundary",
+          "Light changes speed at the boundary between air and water. A ray crossing at an angle generally changes direction. An observer tracing it back in a straight line sees the submerged part in a displaced position.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "물이 빨대를 꺾었을까?",
+      "aim": "물체 자체와 그 물체에서 눈까지 오는 빛을 구별해 봄.",
+      "opening": "곧은 빨대를 물에 넣으면 수면에서 꺾여 보여. 물고기가 물 밖의 우리를 올려다보면 누구 쪽이 이상해 보일까?",
+      "explore": "옆에서 본 빨대, 손끝으로 짚은 빨대, 물을 비운 뒤의 빨대를 비교함. 물속 빨대 끝에서 눈까지 빛이 오는 길을 상상해 봄.",
+      "branches": [
+        [
+          "실제로 꺾였다고 하면",
+          "손가락으로 짚어도 눈에 보인 그 모서리가 만져질까?"
+        ],
+        [
+          "물이 확대해서라고 하면",
+          "왜 하필 물이 끝나는 자리에서 어긋나 보이지?"
+        ]
+      ],
+      "finish": "빨대가 꺾였는지 빛의 길이 꺾였는지 다른 사람이 알아낼 방법을 정해 봄.",
+      "readings": [
+        [
+          "물과 공기의 경계",
+          "빛은 물과 공기에서 속도가 다름. 두 물질의 경계를 비스듬히 지나면 대개 진행 방향이 바뀜. 눈은 들어온 빛이 곧장 왔다고 여기므로 물속 부분이 실제 자리에서 어긋나 보일 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "007",
+    "sources": [
+      {
+        "publisher": "Physics FAQ • University of California, Riverside",
+        "url": "https://math.ucr.edu/home/baez/physics/General/Mirrors/mirrors.html"
+      }
+    ],
+    "en": {
+      "title": "Why is a word backward in the mirror?",
+      "aim": "Distinguish what the mirror does from how we turn a message to face it.",
+      "opening": "If mirrors swap left and right, why are your shoes still at the bottom?",
+      "explore": "Picture writing an arrow on clear plastic. Hold it facing you, then turn it toward a mirror like turning a page. Try turning it over the top instead. Keep track of the arrow and the wall beside it.",
+      "branches": [
+        [
+          "My mirror hand is the other hand",
+          "If you point toward the door, does your reflection point toward the door or away?"
+        ],
+        [
+          "It's the way we turn the page",
+          "What changes if you tip the top edge over instead of swinging the side around?"
+        ]
+      ],
+      "finish": "Choose one direction the mirror image really reverses and give an example.",
+      "readings": [
+        [
+          "Toward and away",
+          "A flat mirror places the image behind its surface at the same distance the object is in front. The reversal is along the direction perpendicular to the surface. Turning writing toward the mirror introduces another change of orientation.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "거울은 왜 글자만 거꾸로 보여 줄까?",
+      "aim": "거울이 뒤집는 방향과 종이를 돌리는 방향을 구별해 봄.",
+      "opening": "거울이 왼쪽이랑 오른쪽을 바꾼다면 왜 신발은 여전히 아래에 있을까?",
+      "explore": "투명한 종이에 화살표를 썼다고 상상함. 책장을 넘기듯 옆으로 뒤집어 거울을 향하게 한 경우와 위쪽을 넘긴 경우에 화살표가 어느 벽을 가리킬지 따라가 봄.",
+      "branches": [
+        [
+          "거울 속 손은 반대 손이라고 하면",
+          "네 손이 방문 쪽을 가리키면 거울 속 손도 방문 쪽을 가리킬까?"
+        ],
+        [
+          "종이를 돌려서라고 하면",
+          "종이를 옆으로 말고 위로 넘기면 뭐가 달라질까?"
+        ]
+      ],
+      "finish": "거울에서 실제로 뒤바뀌는 방향 하나를 몸짓이나 말로 설명하며 마침.",
+      "readings": [
+        [
+          "거울 쪽과 거울 바깥쪽",
+          "평평한 거울에서 상은 물체가 거울 앞에 있는 거리만큼 뒤에 있는 것처럼 보임. 거울면에 수직인 앞뒤 방향이 뒤집힘. 글자를 거울로 돌려 보여 주는 동작도 종이의 방향을 바꿈.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "008",
+    "sources": [
+      {
+        "publisher": "Purdue University",
+        "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html"
+      }
+    ],
+    "en": {
+      "title": "The popcorn kernel that wouldn't pop",
+      "aim": "Work out what conditions make a pop possible and how to tell which condition failed.",
+      "opening": "At the bottom of our popcorn bag there are three hard kernels. What could have happened to those three?",
+      "explore": "Compare two imaginary kernels heated equally. One has an intact shell and water inside. The other has a tiny crack. Then keep both shells intact and change the moisture. Listen for a prediction for each pair.",
+      "branches": [
+        [
+          "They needed more heat",
+          "Could a crack make a difference even if both got just as hot?"
+        ],
+        [
+          "The trapped water matters",
+          "If the shell let steam seep out, would the kernel still burst all at once?"
+        ]
+      ],
+      "finish": "Name one possible reason for an unpopped kernel and one thing the bag alone can't tell us.",
+      "readings": [
+        [
+          "A natural pressure vessel",
+          "Water inside a heated popcorn kernel becomes steam. An intact hull can hold pressure until it breaks, letting the softened starch expand. Damage to the hull or unsuitable moisture can keep a kernel from popping well.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "왜 끝까지 안 터진 팝콘 알이 남을까?",
+      "aim": "팝콘이 터지려면 무엇이 갖춰져야 하는지 조건을 하나씩 바꿔 봄.",
+      "opening": "오늘 팝콘 봉지 바닥에 딱딱한 알이 세 개 남았어. 이 셋에는 무슨 일이 있었을까?",
+      "explore": "같은 열을 받은 두 알을 상상함. 안에 물기가 있는 멀쩡한 알과 껍질에 금이 간 알을 비교함. 이번에는 껍질을 그대로 두고 물기만 바꿔 봄.",
+      "branches": [
+        [
+          "덜 뜨거웠다고 하면",
+          "똑같이 뜨거워도 껍질에 금이 가 있으면 어떻게 될까?"
+        ],
+        [
+          "속의 물이 중요하다고 하면",
+          "김이 조금씩 새어 나가도 한꺼번에 펑 터질까?"
+        ]
+      ],
+      "finish": "딱딱한 알이 남은 이유 한 가지와 그 알을 보기만 해선 모를 점 한 가지를 꼽음.",
+      "readings": [
+        [
+          "껍질 속에 갇힌 수증기",
+          "알 속의 물이 열을 받으면 수증기가 됨. 단단한 껍질이 압력을 견디다가 터지면 부드러워진 녹말이 급격히 부풀어 오름. 껍질이 상했거나 물기가 알맞지 않으면 잘 터지지 않을 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "009",
+    "sources": [
+      {
+        "publisher": "Oklahoma State University Extension",
+        "url": "https://extension.okstate.edu/fact-sheets/movement-of-odors-off-farm"
+      }
+    ],
+    "en": {
+      "title": "Which way did the smell go?",
+      "aim": "Use the direction of moving air to explain a smell appearing in one place first.",
+      "opening": "Someone downstairs is peeling an orange. You smell it near the window first. Does opening the window always make a smell go away?",
+      "explore": "Picture three people in different seats and a draft blowing from the kitchen. Reverse the draft without moving the orange. Decide who might notice a change first and what else you'd need to know.",
+      "branches": [
+        [
+          "Smells go everywhere at once",
+          "If one person smelled the peel first, where would you look for a draft?"
+        ],
+        [
+          "The open window fixes it",
+          "What if the air at the window is blowing into the room?"
+        ]
+      ],
+      "finish": "Choose where to place a light ribbon to check your account and say what its direction would tell you.",
+      "readings": [
+        [
+          "Odors ride air currents",
+          "Odorous molecules mix into air. Moving air can carry them from their source, dilute them, or bring more toward someone. An open window alone does not tell us the direction of flow.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "창문을 열면 냄새는 언제나 빠져나갈까?",
+      "aim": "냄새가 먼저 닿은 자리와 공기가 흐른 방향을 연결해 봄.",
+      "opening": "아래층에서 오렌지를 까는데 창가에서 먼저 냄새가 났어. 창문을 열면 냄새는 무조건 빠질까?",
+      "explore": "부엌 바람이 들어오는 방에 세 사람이 떨어져 앉았다고 상상함. 오렌지는 그대로 두고 바람만 반대로 불면 누가 먼저 알아챌지, 더 알아야 할 것은 무엇인지 생각해 봄.",
+      "branches": [
+        [
+          "동시에 퍼진다고 하면",
+          "누군가 유난히 먼저 맡았다면 어디서 바람이 오는지 살펴볼래?"
+        ],
+        [
+          "창문만 열면 된다고 하면",
+          "창밖의 공기가 안으로 들어오는 중이라면?"
+        ]
+      ],
+      "finish": "얇은 리본을 어디에 달면 우리 설명을 확인할 수 있을지 정함.",
+      "readings": [
+        [
+          "공기를 타고 이동하는 냄새",
+          "냄새를 내는 분자가 공기 속에 섞임. 흐르는 공기가 분자를 옮기거나 흩뜨리고 사람 쪽으로 더 몰고 올 수도 있음. 창문이 열렸다는 사실만으로 공기의 방향은 알 수 없음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "010",
+    "sources": [
+      {
+        "publisher": "American Chemical Society",
+        "url": "https://www.acs.org/education/celebrating-chemistry-editions/2021-ccew/insulation-activity.html"
+      }
+    ],
+    "en": {
+      "title": "Who warmed the sock?",
+      "aim": "Tell a heat source from a layer that slows heat transfer.",
+      "opening": "I tuck one hand in a sock and lay the matching sock empty beside it. Which sock will feel warmer inside in a minute? Where did the warmth come from?",
+      "explore": "Compare the empty sock with the one around a warm hand. Then imagine wrapping one of two identical ice cubes in a dry sock. Would a sock that kept your hand warm melt the ice faster? Trace the heat each way.",
+      "branches": [
+        [
+          "The sock makes heat",
+          "Would two empty socks on the table get warmer and warmer?"
+        ],
+        [
+          "The wrapped ice should last",
+          "How does the very same sock help a warm foot and cold ice?"
+        ]
+      ],
+      "finish": "Explain whether 'keeps things warm' would make a good label for the sock.",
+      "readings": [
+        [
+          "Slowing heat transfer",
+          "Heat flows from warmer regions toward cooler ones. Dry insulating layers, including trapped air in fibers, slow that exchange. A foot supplies heat; an ice cube receives heat from a warmer room. Compare equal cubes and dry coverings.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "양말 속을 따뜻하게 한 건 누구일까?",
+      "aim": "열을 내는 것과 열이 움직이는 속도를 늦추는 것을 구별함.",
+      "opening": "짝이 맞는 양말 두 짝 중 하나에만 손을 넣었어. 조금 뒤 어느 양말 속이 더 따뜻할까? 그 온기는 어디서 왔을까?",
+      "explore": "빈 양말과 따뜻한 손을 감싼 양말을 견줘 봄. 이번엔 똑같은 얼음 두 개 중 하나만 마른 양말로 싼다고 상상함. 손을 따뜻하게 지켜 준 양말에선 얼음도 빨리 녹을지 열이 가는 길을 짚어 봄.",
+      "branches": [
+        [
+          "양말이 열을 낸다고 하면",
+          "탁자에 빈 양말 두 짝을 오래 두면 점점 더 뜨거워질까?"
+        ],
+        [
+          "싼 얼음이 오래간다고 하면",
+          "같은 양말이 따뜻한 발에도, 차가운 얼음에도 도움이 되는 이유는 뭘까?"
+        ]
+      ],
+      "finish": "양말 상자에 ‘따뜻하게 만드는 물건’이라고 적어도 될지 자기 말로 설명함.",
+      "readings": [
+        [
+          "열이 오가는 속도",
+          "열은 따뜻한 곳에서 차가운 곳으로 이동함. 마른 섬유 사이에 갇힌 공기 같은 단열층은 열의 이동을 늦춤. 발은 열을 내보내고 얼음은 더 따뜻한 방에서 열을 받음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "011",
+    "sources": [
+      {
+        "publisher": "NASA Imagine the Universe",
+        "url": "https://imagine.gsfc.nasa.gov/observatories/learning/swift/classroom/law_grav_guide.html"
+      }
+    ],
+    "en": {
+      "title": "Did crumpling the paper make it heavier?",
+      "aim": "Separate the pull of gravity from the push of the air on falling paper.",
+      "opening": "Two identical sheets fall from the same height. One is flat and one is scrunched up. What would a scale say before the race?",
+      "explore": "Let one person choose the winner and the other design a fair rematch. Consider turning the flat sheet edge-on or taking away the air. Keep the starting height the same.",
+      "branches": [
+        [
+          "The heavier piece wins",
+          "If you unfold the ball, did any paper disappear?"
+        ],
+        [
+          "It catches the air",
+          "Would turning the flat sheet edge-on change anything before it starts to tumble?"
+        ]
+      ],
+      "finish": "Describe a paper race whose result would make you rethink your explanation.",
+      "readings": [
+        [
+          "Shape changes drag",
+          "Both sheets have the same mass. The force of the air depends on shape, orientation and speed. In air the flat sheet can fall much more slowly; with no air, gravity accelerates the two identically at the same location.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "종이를 구기면 더 무거워질까?",
+      "aim": "종이를 아래로 당기는 힘과 공기가 떨어지는 종이를 밀어내는 힘을 구분함.",
+      "opening": "똑같은 종이 두 장 중 하나를 구겨 같은 높이에서 놓을 거야. 떨어뜨리기 전에 저울에 달면 어느 쪽이 무거울까?",
+      "explore": "한 사람은 먼저 닿을 종이를 고르고 다른 사람은 공정한 재경기를 설계함. 높이를 맞춘 채 종이를 세우거나 공기를 없앤 경우도 상상해 봄.",
+      "branches": [
+        [
+          "무거운 게 이긴다고 하면",
+          "구겼던 종이를 다시 펴면 없어진 종이 조각이 있을까?"
+        ],
+        [
+          "공기가 받친다고 하면",
+          "납작한 종이를 처음에 세워 놓으면 뒤집히기 전엔 어떻게 떨어질까?"
+        ]
+      ],
+      "finish": "어떤 경기 결과가 나오면 내 설명을 다시 생각해 볼지 정함.",
+      "readings": [
+        [
+          "모양에 따라 달라지는 공기 저항",
+          "두 종이의 질량은 같음. 공기가 미는 힘은 모양과 방향, 속도에 따라 달라짐. 공기 중에서는 납작한 종이가 훨씬 천천히 떨어질 수 있지만 공기가 없으면 같은 자리에서 두 종이의 낙하 가속도는 같음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "012",
+    "sources": [
+      {
+        "publisher": "Cornell University • Computer Vision",
+        "url": "https://www.cs.cornell.edu/courses/cs5670/2023sp/lectures/lec03_resample_for_web.pdf"
+      }
+    ],
+    "en": {
+      "title": "A wheel going backward in a video",
+      "aim": "Discover when a series of pictures can give the wrong direction of motion.",
+      "opening": "A bike rolls forward on a video, but its spokes seem to spin backward. Which would you trust: the road or the spokes?",
+      "explore": "Use an imaginary clock face with identical spokes an hour apart. Between pictures each spoke moves almost, but not quite, one space forward. Work out the apparent movement using the nearest look-alike spoke.",
+      "branches": [
+        [
+          "The wheel really reversed",
+          "Could two different spins leave us with the same pair of pictures?"
+        ],
+        [
+          "The camera missed a bit",
+          "What would painting just one spoke red help you follow?"
+        ]
+      ],
+      "finish": "Advise a filmmaker how to make the wheel's direction easier to read.",
+      "readings": [
+        [
+          "Motion between frames",
+          "Video records separate samples in time. Identical spokes make it hard to know which spoke in the next frame is the same one. A small apparent backward step can result from a larger forward step between frames.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "영상 속 바퀴는 왜 거꾸로 돌까?",
+      "aim": "시간을 띄워 찍은 사진만 보면 운동 방향을 잘못 읽을 수 있음을 알아봄.",
+      "opening": "영상에서 자전거는 앞으로 가는데 바퀴살은 뒤로 도는 것 같아. 길과 바퀴살 중 어느 쪽을 믿을래?",
+      "explore": "시계 숫자마다 똑같은 바퀴살이 있다고 상상함. 다음 사진을 찍기 전까지 각 살이 한 칸에 조금 못 미치게 앞으로 돌면 가장 가까이 보이는 살이 어디에 있을지 따라가 봄.",
+      "branches": [
+        [
+          "실제로 거꾸로 돌았다고 하면",
+          "도는 방향이 달라도 똑같은 사진 두 장이 나올 수 있을까?"
+        ],
+        [
+          "카메라가 중간을 놓쳤다고 하면",
+          "바퀴살 하나만 빨갛게 칠해 두면 뭘 더 알 수 있지?"
+        ]
+      ],
+      "finish": "바퀴가 도는 방향을 알아보기 쉽게 찍는 법을 영화감독에게 제안함.",
+      "readings": [
+        [
+          "사진 사이에서 일어난 일",
+          "영상은 서로 조금 다른 시간에 찍은 정지 화면들의 모음임. 바퀴살이 모두 같으면 다음 화면에서 어느 살이 아까 본 살인지 헷갈림. 앞으로 크게 움직였어도 바로 옆 살을 따라가면 뒤로 조금 간 듯 보일 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "013",
+    "sources": [
+      {
+        "publisher": "University of Iowa Department of Ophthalmology",
+        "url": "https://eye.medicine.uiowa.edu/patient-care/labs-and-screening"
+      }
+    ],
+    "en": {
+      "title": "The movie theater that seems to get brighter",
+      "aim": "Separate a change in an observer from a change in the room.",
+      "opening": "When you walk into a dark theater, the seats almost vanish. A little later you can see them. Who turned the light up?",
+      "explore": "Seat one imaginary viewer in the theater for ten minutes. Send a second viewer straight in from the lobby. Ask what they could see at the same instant and what a light meter might say.",
+      "branches": [
+        [
+          "The light got brighter",
+          "If both people are in the same light, could their reports still differ?"
+        ],
+        [
+          "Our eyes get used to it",
+          "Would both people need the same time if one waited in the dark beforehand?"
+        ]
+      ],
+      "finish": "Choose what to measure to distinguish the room changing from your eyes changing.",
+      "readings": [
+        [
+          "Dark adaptation takes time",
+          "The pupil adjusts the amount of incoming light. The retina's sensitivity also changes with time in the dark. Rods are especially important at low light levels. People entering from different lighting conditions can see differently in the same room.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "불을 안 켰는데 극장 좌석이 보이는 까닭은?",
+      "aim": "방 안의 변화와 보는 사람에게 생긴 변화를 가려 봄.",
+      "opening": "어두운 극장에 들어가면 의자가 거의 안 보이는데 조금 지나면 보여. 누가 불을 밝힌 걸까?",
+      "explore": "한 사람은 어두운 극장에 먼저 들어가 기다리고 다른 사람은 밝은 로비에서 막 들어왔다고 상상함. 같은 순간에 둘은 무엇을 볼지, 밝기 측정기는 어떻게 나올지 견줘 봄.",
+      "branches": [
+        [
+          "조명이 밝아졌다고 하면",
+          "지금 둘이 같은 자리에 있는데도 서로 다르게 보일 수 있을까?"
+        ],
+        [
+          "눈이 익숙해진다고 하면",
+          "들어오기 전에 어두운 곳에 있던 사람도 같은 만큼 기다려야 할까?"
+        ]
+      ],
+      "finish": "빛이 변한 것과 눈이 변한 것을 가려내려면 무엇을 비교할지 정함.",
+      "readings": [
+        [
+          "어둠에 적응하는 눈",
+          "동공은 들어오는 빛의 양을 조절하고 망막도 어둠 속에서 시간이 지나며 더 민감해짐. 어두울 때는 막대세포의 역할이 큼. 직전에 어떤 빛에 있었는지에 따라 같은 방도 다르게 보일 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "014",
+    "sources": [
+      {
+        "publisher": "American Academy of Ophthalmology • EyeWiki",
+        "url": "https://eyewiki.aao.org/Pinhole_Intraocular_Lenses"
+      }
+    ],
+    "en": {
+      "title": "How can less light give a sharper view?",
+      "aim": "Separate the brightness of an image from how sharply its edges appear.",
+      "opening": "Imagine a blurry letter seen through a tiny hole. Its edges can look clearer even though the page looks darker. How could both be true?",
+      "explore": "Give an imaginary camera one wide opening and one narrow one. Compare what happens to the number of light paths from a dot on the page. Let the child decide whether a hole as small as possible would always help.",
+      "branches": [
+        [
+          "More light means more detail",
+          "What if extra light from the same dot spreads onto its neighbors?"
+        ],
+        [
+          "The smallest hole must win",
+          "What would you lose if hardly any light got through?"
+        ]
+      ],
+      "finish": "Name one useful thing and one cost of narrowing the opening.",
+      "readings": [
+        [
+          "A smaller bundle of rays",
+          "A pinhole blocks many off-axis rays. Under some focusing conditions this reduces the blur circle from each point, improving sharpness while also reducing brightness. It does not correct every cause of blur.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "빛이 줄어드는데 글씨가 또렷해질까?",
+      "aim": "밝게 보이는 것과 가장자리가 선명하게 보이는 것을 따로 생각함.",
+      "opening": "작은 구멍으로 흐린 글자를 보면 종이는 어두워져도 글자 테두리는 또렷해질 때가 있어. 둘 다 가능할까?",
+      "explore": "카메라 앞에 큰 구멍과 작은 구멍을 차례로 놓았다고 상상함. 종이 위 점 하나에서 출발한 빛이 얼마나 여러 길로 들어올지, 구멍은 무조건 작을수록 좋을지 따져 봄.",
+      "branches": [
+        [
+          "밝으면 더 잘 보인다고 하면",
+          "점 하나에서 온 빛이 옆 점 자리까지 번지면 어떨까?"
+        ],
+        [
+          "아주 작은 구멍이 최고라고 하면",
+          "빛이 거의 안 들어오면 어떤 점을 잃을까?"
+        ]
+      ],
+      "finish": "구멍을 줄여 얻는 점과 잃는 점을 하나씩 골라 봄.",
+      "readings": [
+        [
+          "좁아지는 빛의 다발",
+          "작은 구멍은 비스듬히 들어오는 빛을 많이 막음. 초점이 어긋난 경우에는 한 점에서 온 빛의 번짐이 줄어 선명해지기도 함. 들어온 빛의 양도 줄어듦. 모든 흐림이 이렇게 사라지는 것은 아님.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "015",
+    "sources": [
+      {
+        "publisher": "Penn State Science-U and WPSU",
+        "url": "https://science-u.org/experiments/dancing-raisins.html"
+      }
+    ],
+    "en": {
+      "title": "What's lifting the dancing raisin?",
+      "aim": "Find a repeating change that explains both the trip up and the trip down.",
+      "opening": "A raisin sinks in fizzy water, rises, then sinks all over again. What does it have on the way up that it loses at the top?",
+      "explore": "Imagine pausing the trip at the bottom, halfway up and at the surface. Describe what you would look for on the skin at each stop. Compare with a raisin in flat water.",
+      "branches": [
+        [
+          "The raisin gets lighter",
+          "Where could a piece of raisin go on every trip and come back again?"
+        ],
+        [
+          "Bubbles lift it",
+          "What should happen when those bubbles pop at the surface?"
+        ]
+      ],
+      "finish": "Describe one change that could make the dancing stop, with a reason.",
+      "readings": [
+        [
+          "A temporary float",
+          "Carbon dioxide bubbles can collect on a raisin's rough surface. The raisin and attached gas displace more liquid with little added mass, so the combination may float. Bubbles escaping at the surface can let the raisin sink again.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "건포도는 탄산수에서 어떻게 위아래로 춤출까?",
+      "aim": "떠오를 때와 다시 가라앉을 때를 모두 설명하는 변화를 찾아봄.",
+      "opening": "건포도가 탄산수에 가라앉았다가 떠올라. 그러곤 다시 내려가. 올라갈 때 붙었다가 위에서 없어지는 게 뭘까?",
+      "explore": "바닥, 올라가는 중간, 수면에 닿았을 때를 정지 화면처럼 떠올림. 매번 건포도 껍질에서 무엇을 찾아볼지, 맹물이라면 어떻게 보일지 이야기함.",
+      "branches": [
+        [
+          "건포도가 가벼워진다고 하면",
+          "오르내릴 때마다 건포도의 어느 부분이 없어졌다 돌아올 수 있을까?"
+        ],
+        [
+          "기포가 띄운다고 하면",
+          "그 기포가 수면에서 터지고 나면 어떻게 될까?"
+        ]
+      ],
+      "finish": "춤이 멈출 만한 변화 하나와 그 까닭을 골라 봄.",
+      "readings": [
+        [
+          "잠시 붙었다 떨어지는 부표",
+          "건포도의 거친 표면에는 이산화탄소 기포가 붙을 수 있음. 기포가 붙으면 무게는 조금만 늘면서 물을 밀어내는 부피는 커져 뜰 수 있음. 수면에서 기포가 떨어지면 다시 가라앉기도 함.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "016",
+    "sources": [
+      {
+        "publisher": "OpenStax • Introduction to Behavioral Neuroscience",
+        "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/7-1-acoustic-cues-and-signals"
+      }
+    ],
+    "en": {
+      "title": "Why does an empty room sound so big?",
+      "aim": "Distinguish the first sound from reflections that reach a listener later.",
+      "opening": "You clap once in an empty room. After the sofa, rug and curtains go in, the same clap sounds shorter. Where did its tail go?",
+      "explore": "Send an imaginary clap straight to a friend's ear and along a second path that bounces off the wall. Change only the surfaces, then change only the room's size. Which change explains the shorter tail?",
+      "branches": [
+        [
+          "The furniture blocks the sound",
+          "If your friend can still hear the first clap clearly, what part went missing?"
+        ],
+        [
+          "It echoes",
+          "Would bare tile and a thick rug send the same amount of sound back?"
+        ]
+      ],
+      "finish": "Predict one change a sound engineer could make without moving either person.",
+      "readings": [
+        [
+          "The room adds later sound",
+          "Sound can reach a listener directly and after reflecting from surfaces. Many reflections close together create reverberation. Soft furnishings can absorb some sound, depending on material and frequency, shortening the audible tail.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "빈방에서는 왜 손뼉 소리가 더 길게 남을까?",
+      "aim": "귀에 먼저 오는 소리와 방 안에서 튕겨 나중에 오는 소리를 나눠 봄.",
+      "opening": "빈방에서 손뼉을 한 번 쳤어. 소파랑 커튼이 들어오니까 같은 손뼉 소리가 짧아졌어. 끝에 남던 소리는 어디 갔을까?",
+      "explore": "친구 귀로 바로 가는 소리와 벽에 부딪혀 가는 소리의 길을 상상함. 방 크기는 그대로 두고 벽과 바닥만 바꿀 때, 크기만 바꿀 때를 견줘 봄.",
+      "branches": [
+        [
+          "가구가 소리를 가로막는다고 하면",
+          "친구가 첫 손뼉은 또렷하게 듣는데 어떤 소리가 빠졌을까?"
+        ],
+        [
+          "메아리라고 하면",
+          "맨 타일과 푹신한 깔개가 같은 만큼 소리를 돌려보낼까?"
+        ]
+      ],
+      "finish": "사람이 선 자리를 바꾸지 않고 방의 울림을 바꿀 방법을 제안함.",
+      "readings": [
+        [
+          "방이 돌려보내는 소리",
+          "소리는 곧장 귀에 오기도 하고 표면에 반사된 뒤 오기도 함. 짧은 간격으로 겹쳐 들리는 여러 반사가 잔향을 만듦. 푹신한 소재는 종류와 소리의 높낮이에 따라 일부 소리를 흡수해 울림을 줄일 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "017",
+    "sources": [
+      {
+        "publisher": "Massachusetts Institute of Technology",
+        "url": "https://news.mit.edu/2015/rainfall-can-release-aerosols-0114"
+      }
+    ],
+    "en": {
+      "title": "The smell of the first rain",
+      "aim": "Separate the source of a smell from the event that lifts it into the air.",
+      "opening": "You smell rain just as the first drops hit a dusty path. Did the smell come down in the drops or up from the path?",
+      "explore": "Compare the same drops landing on dry soil and on a clean smooth plate. Then imagine a slow-motion view of one drop arriving. Ask what evidence would settle one part of the question and what would remain open.",
+      "branches": [
+        [
+          "Rain itself smells",
+          "Would drops from the same cloud smell the same over soil and a clean plate?"
+        ],
+        [
+          "It's already in the dirt",
+          "What could lift material from the path close enough for someone to smell it?"
+        ]
+      ],
+      "finish": "Tell the story in two parts: where a smell could begin and how it reaches a nose.",
+      "readings": [
+        [
+          "What a raindrop can lift",
+          "In laboratory experiments, drops landing on certain porous surfaces trapped tiny air bubbles. As these rose and burst, they released fine droplets that could carry material from the surface into the air. This mechanism can contribute to the smell after rain.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "비 냄새는 구름에서 내려올까, 땅에서 올라올까?",
+      "aim": "냄새의 출처와 그 냄새를 공기 중으로 옮긴 사건을 나눠 봄.",
+      "opening": "마른 흙길에 빗방울이 떨어지자 비 냄새가 났어. 냄새도 비랑 같이 내렸을까, 길에서 올라왔을까?",
+      "explore": "같은 빗방울이 마른 흙과 깨끗하고 매끈한 접시에 떨어진 장면을 견줘 봄. 빗방울 하나를 느리게 본다면 무엇을 찾을지, 그래도 모를 점은 무엇일지 이야기함.",
+      "branches": [
+        [
+          "빗물 냄새라고 하면",
+          "같은 구름에서 온 비가 흙과 접시에 떨어져도 같은 냄새가 날까?"
+        ],
+        [
+          "흙에 원래 있었다고 하면",
+          "길에 있던 게 어떻게 코까지 닿을 높이로 올라왔을까?"
+        ]
+      ],
+      "finish": "냄새가 시작된 곳과 코까지 온 길을 나눠 설명함.",
+      "readings": [
+        [
+          "빗방울이 들어 올리는 것",
+          "실험에서 빗방울이 작은 틈이 많은 표면에 떨어질 때 공기가 갇혔다가 기포가 되어 터지는 모습이 관찰됨. 그때 생긴 미세한 물방울이 표면의 물질을 공기 중으로 옮길 수 있음. 비 온 뒤 나는 냄새를 설명할 수 있는 한 경로임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "018",
+    "sources": [
+      {
+        "publisher": "Purdue University Department of Chemistry",
+        "url": "https://www.chem.purdue.edu/jmol/cchem/RGBColors/body_rgbcolors.html"
+      }
+    ],
+    "en": {
+      "title": "Where is the yellow in a yellow screen?",
+      "aim": "Compare producing a color with light and producing it with paint.",
+      "opening": "A screen shows a bright yellow lemon. Up close its tiny lights can be red, green and blue. Where's the yellow one?",
+      "explore": "Ask the child to order replacement lights for a broken yellow patch. Imagine looking at red and green lights far away, then close enough to see each one. Compare with mixing paints.",
+      "branches": [
+        [
+          "It must need a yellow lamp",
+          "What could someone looking through a magnifier see that someone across the room couldn't?"
+        ],
+        [
+          "Red and green together",
+          "Would stirring red and green paint work the same way as shining those lights?"
+        ]
+      ],
+      "finish": "Tell a repairer what to inspect before ordering a yellow bulb.",
+      "readings": [
+        [
+          "Light adds; pigments absorb",
+          "Many color displays make a pixel from red, green and blue components. Red and green light in suitable proportions can look yellow to us. Pigments absorb parts of incoming light, so paint mixing follows different rules.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "노란 화면 안에는 노란 불이 있을까?",
+      "aim": "빛으로 만드는 색과 물감으로 만드는 색의 차이를 알아봄.",
+      "opening": "화면 속 레몬은 샛노란데 아주 가까이 보면 작은 불은 빨강, 초록, 파랑이래. 노란 불은 어디 있지?",
+      "explore": "화면의 노란 부분이 고장 났을 때 어떤 부품을 주문할지 생각함. 빨강과 초록 불빛을 멀리서 볼 때와 가까이서 볼 때를 떠올리고 물감 섞기와 견줘 봄.",
+      "branches": [
+        [
+          "노란 등이 꼭 필요하다고 하면",
+          "확대경으로 보는 사람은 방 건너편 사람이 못 보는 뭘 볼 수 있을까?"
+        ],
+        [
+          "빨강과 초록을 합친다고 하면",
+          "그럼 빨강 물감과 초록 물감을 섞어도 같은 일이 일어날까?"
+        ]
+      ],
+      "finish": "노란 등을 주문하기 전에 수리 기사에게 무엇부터 살펴보라고 할지 정함.",
+      "readings": [
+        [
+          "빛을 섞는 일과 물감을 섞는 일",
+          "많은 화면이 빨강, 초록, 파랑 빛의 조합으로 한 화소의 색을 만듦. 빨강과 초록 빛을 알맞게 섞으면 눈에는 노랗게 보일 수 있음. 물감은 들어온 빛의 일부를 흡수하므로 색을 섞는 원리가 다름.",
+          0
+        ]
+      ]
+    }
   }
 ]

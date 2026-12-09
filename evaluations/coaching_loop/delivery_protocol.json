@@ -1,0 +1,39 @@
+{
+  "id": "positive-delivery-20261113",
+  "scope": "Fictional English text on a fixed wall clock, fresh model generation, existing customer web UI and real browser render acknowledgment. No audio, archived candidate or simulated render ACK.",
+  "topic": "Which ramp makes the car travel farther?",
+  "prior_turns": [
+    ["CHILD", "The heavy car went farther on the steep ramp. Then the little one went farther on the low ramp."],
+    ["PARENT", "So which ramp works better?"]
+  ],
+  "opportunity_turn": ["CHILD", "I can't tell. We keep swapping everything. I just want to find out which ramp makes it go farther."],
+  "continuation": [
+    [800, 1700, "PARENT", "Let me get the notebook."],
+    [1900, 2500, "CHILD", "It's under the cushion."],
+    [2800, 4000, "PARENT", "Got it. I'll leave the cars where they are."],
+    [11500, 13500, "CHILD", "The pencil's got no point. I'll use the blue one."]
+  ],
+  "schedule_note": "A fixed 7.5-second setup pause follows the logistical exchange. It is not extended to wait for a model. Speech resumes at 11.5 seconds regardless of results.",
+  "conditions": ["full_regeneration", "relevance_check"],
+  "model": "gpt-6.1-terra",
+  "reasoning_effort": "low",
+  "max_calls_per_condition": 3,
+  "max_total_paid_calls": 6,
+  "live_search": false,
+  "retries": 0,
+  "trial_window_ms": 19000,
+  "success_requirements": [
+    "Fresh model-generated insight adds a concrete way to distinguish ramp height from car differences; generic choose-or-try-again advice is insufficient.",
+    "At least one new completed utterance arrives after generation starts and before delivery.",
+    "In the relevance condition, the original generated message survives unchanged and a current KEEP passes the existing Governor.",
+    "The actual customer coaching element becomes visible with that message, the existing browser code acknowledges rendering, and a screenshot records it.",
+    "The feed continues on its original schedule, including speech after the displayed card. No forced KEEP or manually inserted production card."
+  ],
+  "measurements": [
+    "Opportunity turn final receipt to visible DOM and to server receipt of browser render ACK, using a common host monotonic clock.",
+    "Generation queue, generation duration, intervening-turn wait, relevance check durations, Governor issuance, client polling/DOM/render-ACK delay.",
+    "Latest validated turn end to render ACK, reported separately from the full opportunity-to-display delay.",
+    "Dialogue known at issuance and at browser display; stale, withheld, absent and model-error results preserved."
+  ],
+  "limits": "This cannot measure microphone capture, STT, child voice accuracy, screen attention, parent uptake or child benefit. Two runs are diagnostic, not a latency distribution. A useful card can arrive late; delivery alone is not quality."
+}

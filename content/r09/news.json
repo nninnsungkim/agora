@@ -1,1 +1,958 @@
-[]
+[
+  {
+    "id": "085",
+    "date": "2026-12-02",
+    "sources": [
+      {
+        "publisher": "New York City Mayor's Office",
+        "url": "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-s-renew-crew-repairs-and-refreshes-playgrounds-acr"
+      }
+    ],
+    "en": {
+      "title": "One day to fix the playground",
+      "aim": "Make a repair decision that accounts for people missing from a head count.",
+      "opening": "Your park gets a repair crew for one day. Fix the busy swings, the rough path to the court, or the only bench with a back?",
+      "explore": "On December 2, 2026, New York City reported on Renew Crew's playground repairs. Our one-day limit is invented. Pick a repair, then trade roles. One of you loves the swings and the other has stopped coming because getting to the court is hard.",
+      "branches": [
+        [
+          "If the busiest spot wins",
+          "Who might we miss if we count only the people already here?"
+        ],
+        [
+          "If you pick the rough path",
+          "How could we tell next month whether the repair made the park easier to use?"
+        ]
+      ],
+      "finish": "Give the crew a first job and a way of finding out whose turn should come next.",
+      "readings": [
+        [
+          "Repair work that changes who can play",
+          "The city reported repairing equipment and replacing worn play surfaces across five playground projects. A popular spot is visible in today's count. People who cannot get to a spot may never appear in that count. Our three repairs are choices for an imagined park. The city reported a 24-person team with painters, electricians, plumbers and other trades. A queue ordered by popularity alone would say little about which repairs need which skills or how long a site must close.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "놀이터를 하루만 고칠 수 있다면",
+      "aim": "놀이터에 나오지 못하는 사람까지 생각하며 수리 순서를 정함.",
+      "opening": "놀이터에 수리팀이 딱 하루 온대. 인기 많은 그네, 코트로 가는 울퉁불퉁한 길, 하나뿐인 등받이 의자 중 뭘 고칠까?",
+      "explore": "2026년 12월 2일 뉴욕시는 놀이터 수리 사업 결과를 발표했음. 수리팀이 하루만 온다는 건 가정임. 그네를 좋아하는 사람과 길이 불편해 코트에 오지 않게 된 사람의 입장을 바꿔 봄.",
+      "branches": [
+        [
+          "사람이 가장 많은 곳을 고르면",
+          "지금 놀이터에 있는 사람만 세면 누구를 놓칠까?"
+        ],
+        [
+          "길을 골랐다면",
+          "다음 달에 무엇을 보면 이 길 덕에 놀기가 편해졌는지 알 수 있을까?"
+        ]
+      ],
+      "finish": "수리팀의 첫 일감과 다음 일감을 정하기 전에 누구 얘기를 들어볼지 고름.",
+      "readings": [
+        [
+          "수리를 하면 이용자도 달라짐",
+          "뉴욕시는 놀이터 다섯 곳에서 놀이기구를 수리하고 닳은 바닥을 교체하는 등의 작업을 했다고 밝혔음. 이미 오는 사람의 수는 세기 쉽지만, 길이 불편해 발길을 끊은 사람은 집계에 잡히지 않음. 세 가지 일감은 가상의 놀이터를 위해 만든 예임. 시는 도장공·전기 기술자·배관공 등을 포함한 24명이 한 팀으로 일했다고 밝혔음. 인기순으로 줄을 세워도 수리에 어떤 기술자가 필요한지, 놀이터를 얼마나 닫아야 하는지는 알 수 없음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "086",
+    "date": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "United States Postal Service",
+        "url": "https://about.usps.com/newsroom/national-releases/2026/1104-usps-operation-santa-adoption-registration-is-open.htm"
+      },
+      {
+        "publisher": "United States Postal Service",
+        "url": "https://news.usps.com/daily/2026/11/30/"
+      }
+    ],
+    "en": {
+      "title": "A letter to Santa that nobody picked",
+      "aim": "Find a way to choose a gift request while accounting for what a volunteer can actually do.",
+      "opening": "You can answer one letter. Do you pick a wish you know how to fill, or draw a letter so the quietest writer has a chance?",
+      "explore": "On November 30, 2026, USPS reminded families they could send in Santa letters through December 5. Volunteers could choose letters through December 12. Imagine two anonymous wishes, a book and a bicycle. Try a drawing, a free choice, and a swap if a volunteer can't fill the wish.",
+      "branches": [
+        [
+          "If drawing seems fairest",
+          "If I draw the bike but can only afford the book, what should I do with the letter?"
+        ],
+        [
+          "If volunteers should pick freely",
+          "What might happen to a letter with a wonderful wish but just three words?"
+        ]
+      ],
+      "finish": "Design one selection rule and tell a letter writer what that rule can and cannot promise.",
+      "readings": [
+        [
+          "Why a choice remains",
+          "USPS lets registered participants adopt letters and says letters can outnumber adopters. Reading a letter doesn't guarantee that someone will send a present. The two wishes in this conversation are invented.",
+          0
+        ],
+        [
+          "The dated reminder",
+          "The November 30 reminder gave two deadlines. Writers had through December 5 to submit letters and adopters had through December 12 to select them. A deadline for sending in a wish differs from a deadline for taking it on.",
+          1
+        ]
+      ]
+    },
+    "ko": {
+      "title": "산타에게 온 편지, 직접 고를까 뽑을까?",
+      "aim": "편지를 쓴 사람의 기회와 선물을 마련할 사람의 형편을 함께 따져 봄.",
+      "opening": "편지 한 통에만 답할 수 있어. 꼭 들어줄 수 있는 소원을 고를까, 말수가 적은 아이에게도 기회가 가게 제비를 뽑을까?",
+      "explore": "2026년 11월 30일 미국 우정청은 산타에게 보내는 편지는 12월 5일까지 받고, 선물을 보낼 자원자들은 12월 12일까지 편지를 고를 수 있다고 알렸음. 책과 자전거를 바라는 가상의 편지로 자유 선택과 추첨, 바꿔 뽑기를 해 봄.",
+      "branches": [
+        [
+          "추첨이 공평해 보이면",
+          "자전거를 뽑았는데 내가 살 수 있는 건 책뿐이라면 편지를 어떻게 할까?"
+        ],
+        [
+          "마음 가는 대로 고르자고 하면",
+          "멋진 소원이 있는데 딱 세 단어만 적힌 편지는 어떻게 될까?"
+        ]
+      ],
+      "finish": "선택 규칙 하나를 만들고 편지를 쓴 사람에게 약속할 수 있는 것과 없는 것을 알려 줌.",
+      "readings": [
+        [
+          "왜 선택이 필요한가",
+          "등록한 참여자가 편지를 골라 선물을 보내는 행사임. 우정청은 참여자보다 편지가 많을 수 있다고 안내함. 편지를 읽었다고 선물 발송이 보장되지는 않음. 책과 자전거는 이 대화에서 만든 예임.",
+          0
+        ],
+        [
+          "마감일의 의미",
+          "11월 30일 공지에서 편지를 보내는 사람의 접수 마감일은 12월 5일, 편지를 골라 선물할 자원자의 선택 마감일은 12월 12일이었음. 소원을 접수하는 때와 누군가 그 소원을 맡는 때는 다름.",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "087",
+    "date": "2026-12-01",
+    "sources": [
+      {
+        "publisher": "Los Angeles Unified School District",
+        "url": "https://www.lausd.org/apps/news/article/2260998"
+      }
+    ],
+    "en": {
+      "title": "A school announcement with room for one line",
+      "aim": "Decide which missing detail would change what a family actually does.",
+      "opening": "Imagine pulling on your backpack and hearing that class is somewhere else today. What's the first thing the school should tell you?",
+      "explore": "On December 1, 2026, bad weather temporarily moved four Los Angeles Unified schools. The district's afternoon update said they would return to their usual locations the next day. Make a morning message for an imaginary school, then hear it once as a bus rider and once as a parent who has just moved to town.",
+      "branches": [
+        [
+          "If you lead with the address",
+          "Would that tell a bus rider where to stand in ten minutes?"
+        ],
+        [
+          "If you lead with 'school is open'",
+          "A family reads only that line and heads out. Where will they go?"
+        ]
+      ],
+      "finish": "Read your finished message aloud. Your partner says where they would go and what they would check.",
+      "readings": [
+        [
+          "A change of place has a time limit",
+          "The district named the four relocated schools and dated its return-to-normal update. A message can be accurate on Tuesday and send a family to the wrong door on Wednesday. Our imaginary announcement is a writing exercise.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "오늘 학교가 옮겨 갔다면 첫 안내엔 뭘 쓸까?",
+      "aim": "가족의 다음 행동을 실제로 바꿀 정보부터 골라 봄.",
+      "opening": "가방 다 멨는데 오늘은 다른 곳에서 수업한대. 학교가 제일 먼저 뭘 알려 줘야 할까?",
+      "explore": "2026년 12월 1일 날씨 때문에 로스앤젤레스 통합교육구 학교 네 곳이 임시로 장소를 옮겼음. 오후 공지는 다음 날 원래 장소에서 수업한다고 알렸음. 가상 학교의 아침 안내를 만들고 통학버스를 타는 아이와 막 이사 온 가족이 되어 들어 봄.",
+      "branches": [
+        [
+          "주소를 맨 앞에 넣으면",
+          "버스 타는 아이는 십 분 뒤 어디 서 있어야 할지 알까?"
+        ],
+        [
+          "수업은 한다고만 쓰면",
+          "그 말만 읽고 집을 나선 가족은 어디로 갈까?"
+        ]
+      ],
+      "finish": "완성한 안내를 읽어 주면 상대는 어느 곳으로 갈지, 무엇을 더 확인할지 말해 봄.",
+      "readings": [
+        [
+          "정확한 안내에도 기한이 있음",
+          "교육구는 임시로 옮긴 네 학교를 밝히고 원래 장소로 돌아가는 날을 알렸음. 화요일에 맞던 말이 수요일엔 가족을 다른 문 앞으로 보낼 수 있음. 우리가 만드는 안내는 연습용임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "088",
+    "date": "2026-11-29",
+    "sources": [
+      {
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/"
+      },
+      {
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/event/nasas-northrop-grumman-crs-25/"
+      }
+    ],
+    "en": {
+      "title": "One box for a space garden",
+      "aim": "Choose a plant question worth using scarce room in orbit to investigate.",
+      "opening": "You get one box on a space station. Would you fill it with the fastest-growing seeds, or use some room to find out how water reaches their roots?",
+      "explore": "NASA's November 29, 2026 cargo launch included Ohalo III, an investigation into growing food in space. Invent a small experiment. First pick what the crew hopes to learn, then choose what to grow or measure and what you could compare on Earth.",
+      "branches": [
+        [
+          "If taller plants mean success",
+          "Two plants are equally tall, but one needs twice the water. Which result helps our crew?"
+        ],
+        [
+          "If you want two different seeds",
+          "If they grow differently, how will we tell the seed's effect from the way water reached it?"
+        ]
+      ],
+      "finish": "Send a one-sentence experiment proposal. Include a result that would make you change the next box.",
+      "readings": [
+        [
+          "Why send a garden into orbit?",
+          "NASA describes Ohalo III as a facility for developing crop-growing systems, including water delivery and air exchange. Sending the equipment tests a design. The launch alone tells us nothing about the harvest.",
+          0
+        ],
+        [
+          "When the equipment traveled",
+          "NASA's CRS-25 event page dates the cargo launch to November 29. Our one-box limit and choice of seeds are invented.",
+          1
+        ]
+      ]
+    },
+    "ko": {
+      "title": "우주정거장 텃밭에 보낼 상자 하나",
+      "aim": "우주까지 가져가야 답을 얻을 수 있는 식물 질문을 고름.",
+      "opening": "우주정거장에 상자 하나를 보낼 수 있어. 빨리 자라는 씨앗을 가득 넣을까, 뿌리까지 물이 어떻게 닿는지 알아볼 자리도 남길까?",
+      "explore": "2026년 11월 29일 발사된 NASA 화물선의 짐에는 우주에서 먹을 작물을 기르기 위한 오할로 III 장치가 포함됐음. 승무원이 알고 싶은 걸 먼저 고르고, 무엇을 심거나 잴지, 지구에서는 무엇과 비교할지 정함.",
+      "branches": [
+        [
+          "키가 큰 식물이 성공이라고 하면",
+          "키는 같은데 하나가 물을 두 배로 쓴다면 어느 쪽을 알게 된 게 더 도움이 될까?"
+        ],
+        [
+          "서로 다른 씨앗을 심자고 하면",
+          "다르게 자란 게 씨앗 때문인지 물이 닿는 방식 때문인지 어떻게 가려낼까?"
+        ]
+      ],
+      "finish": "실험 계획을 한 문장으로 보내고, 어떤 결과가 나오면 다음 상자를 다르게 꾸릴지도 덧붙임.",
+      "readings": [
+        [
+          "우주까지 텃밭을 보내는 까닭",
+          "NASA 설명에 따르면 오할로 III는 물 공급과 공기 교환 등을 시험해 작물 재배 방식을 연구하는 장치임. 장치를 보냈다는 소식만으로 수확 결과를 알 수는 없음.",
+          0
+        ],
+        [
+          "언제 출발했나",
+          "NASA의 CRS-25 일정에는 화물선 발사일이 11월 29일로 나와 있음. 상자를 하나만 쓸 수 있다는 조건과 씨앗 선택은 가정임.",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "089",
+    "date": "2026-12-02",
+    "sources": [
+      {
+        "publisher": "Commission to Study the Potential Creation of a National Museum of Asian Pacific American History and Culture",
+        "url": "https://www.prnewswire.com/news-releases/bipartisan-commission-unanimously-recommends-establishing-the-first-national-museum-of-asian-pacific-american-history-and-culture-302954994.html"
+      }
+    ],
+    "en": {
+      "title": "Would you give your family's keepsake to a museum?",
+      "aim": "Consider whose story can travel with an object and what its family can keep.",
+      "opening": "A museum asks for a family's well-used recipe tin. Would you give it, lend it, or show them something the family can share without losing it?",
+      "explore": "On December 2, 2026, a US commission recommended creating a national museum of Asian Pacific American history and culture. Imagine the tin belongs to a family who still cooks with it. Take turns speaking for the family and a visitor who has never met them.",
+      "branches": [
+        [
+          "If a photo will do",
+          "What could a visitor learn from the dented lid that a picture might miss?"
+        ],
+        [
+          "If the real tin belongs in the museum",
+          "What if the best part of the story happens every Sunday when the family opens it?"
+        ]
+      ],
+      "finish": "Offer the family an arrangement, including one thing they get to say no to.",
+      "readings": [
+        [
+          "Where a collection could come from",
+          "The commission's proposal discussed gifts, loans, partnerships and digital access. Its recommendation to Congress did not establish a museum or issue a request for this tin. Our family and its keepsake are imagined.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "가족의 물건을 박물관에 줄까, 빌려줄까?",
+      "aim": "물건과 함께 어떤 이야기를 나눌 수 있고 가족에게 무엇이 남아야 하는지 생각함.",
+      "opening": "박물관에서 어느 가족이 오래 쓴 요리법 상자를 갖고 싶대. 그냥 줄까, 빌려줄까, 아니면 가족이 계속 쓰면서도 보여줄 방법이 있을까?",
+      "explore": "2026년 12월 2일 미국의 한 위원회가 아시아·태평양계 미국인의 역사와 문화를 다룰 국립박물관 설립을 권고했음. 지금도 그 상자를 열어 요리하는 가상의 가족과 그들을 처음 알게 될 관람객의 입장을 바꿔 가며 이야기함.",
+      "branches": [
+        [
+          "사진을 찍으면 된다고 하면",
+          "찌그러진 뚜껑을 직접 보면 사진에서 놓친 뭘 알 수 있을까?"
+        ],
+        [
+          "진짜 상자를 전시하자고 하면",
+          "그 상자의 제일 좋은 이야기가 일요일마다 가족이 열 때 생긴다면?"
+        ]
+      ],
+      "finish": "가족이 거절할 수 있는 조건 하나를 넣어 물건을 나눌 방법을 제안함.",
+      "readings": [
+        [
+          "소장품을 모으는 방법",
+          "위원회는 기증, 대여, 다른 기관과의 협력, 디지털 공개 등을 제시했음. 의회에 설립을 권고한 소식이며 박물관이 문을 열어 물건을 받았다는 뜻은 아님. 요리법 상자와 가족은 가정임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "090",
+    "date": "2026-11-23",
+    "sources": [
+      {
+        "publisher": "Library of Congress",
+        "url": "https://blogs.loc.gov/loc/2026/11/voices-of-the-early-americas-now-on-exhibit/"
+      }
+    ],
+    "en": {
+      "title": "One museum label, whose voice?",
+      "aim": "Discover what changes when a label begins with the maker, the collector, or the viewer.",
+      "opening": "A museum has a gold breastplate made about 1,200 years ago in what is now Panama. You have room for one line next to it. What would make someone look twice?",
+      "explore": "On November 23, 2026, the Library of Congress described its Voices of the Early Americas exhibition. Try one caption about the maker's skill and another about what a visitor can actually see. What extra evidence would you need to claim what it meant to its maker?",
+      "branches": [
+        [
+          "If a story for the maker springs to mind",
+          "Which bit can we point to on the object, and which bit would we have to ask someone about?"
+        ],
+        [
+          "If a date and place seem plenty",
+          "Point me toward one detail I'd walk past if the label didn't mention it."
+        ]
+      ],
+      "finish": "Read the label to an imaginary visitor. Leave one question beside it that the label can't yet answer.",
+      "readings": [
+        [
+          "How an exhibition holds more than one voice",
+          "The Library identifies the breastplate as the work of a Coclé metalsmith. Its gallery places objects beside maps, books and other records across many places and centuries. A maker's intentions cannot be read straight off an object's gold surface.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "유물 설명표 한 줄에 누구의 이야기를 적을까?",
+      "aim": "만든 사람과 수집한 사람, 오늘 보는 사람 중 누구에게서 시작하느냐에 따라 설명이 어떻게 달라지는지 살핌.",
+      "opening": "지금의 파나마에서 약 1,200년 전에 만든 금 가슴 장식이 있어. 옆에 딱 한 줄을 붙인다면 뭐라고 써야 사람들이 한 번 더 볼까?",
+      "explore": "미국 의회도서관은 2026년 11월 23일 아메리카의 여러 목소리를 담은 전시를 소개했음. 솜씨에 주목한 설명과 눈으로 확인한 특징을 적은 설명을 하나씩 지음. 장인에게 어떤 의미였는지 말하려면 어떤 근거가 더 필요한지도 생각함.",
+      "branches": [
+        [
+          "장인의 이야기가 떠오르면",
+          "물건을 가리키며 보여줄 수 있는 대목은 어디고, 누구에게 더 물어봐야 할 대목은 어디야?"
+        ],
+        [
+          "연도와 장소면 충분하다고 하면",
+          "설명표가 없으면 내가 그냥 지나칠 만한 데를 한 군데 짚어 줄래?"
+        ]
+      ],
+      "finish": "완성한 한 줄을 관람객에게 읽어 줌. 옆에는 여전히 답을 모르는 질문 하나를 남김.",
+      "readings": [
+        [
+          "전시에 담긴 여러 목소리",
+          "도서관은 이 가슴 장식을 코클레 금속 장인이 만든 것으로 소개함. 전시에는 여러 시대와 지역의 유물, 지도, 책, 기록이 함께 놓여 있음. 금 표면만 보고 장인의 마음까지 읽을 수는 없음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "091",
+    "date": "2026-11-19",
+    "sources": [
+      {
+        "publisher": "New England Aquarium",
+        "url": "https://www.neaq.org/meet-the-newly-named-right-whales-of-2026/"
+      }
+    ],
+    "en": {
+      "title": "A whale's name in a five-second glimpse",
+      "aim": "Make a shorthand that helps a spotter and still lets another researcher check the record.",
+      "opening": "A whale shows its head, then dives. You get five seconds. Would you call out a nickname, a catalog number, or what you saw?",
+      "explore": "On November 19, 2026, the New England Aquarium announced names for twenty North Atlantic right whales. Make up a mark on an imaginary whale and give it a name. Now imagine a second whale has an almost identical mark. Try reporting the sighting again.",
+      "branches": [
+        [
+          "If a nickname makes the whale easy to remember",
+          "Which part of the mark could someone check in a photo?"
+        ],
+        [
+          "If a number sounds safest",
+          "How would a spotter know which number to call from that glimpse?"
+        ]
+      ],
+      "finish": "Make a two-part sighting note, with one memorable feature and a way to check the ID later.",
+      "readings": [
+        [
+          "Names and numbers have different jobs",
+          "The Aquarium gives each known individual a catalog number. Many also receive names related to distinctive marks or family history. Researchers look for adequate photographic coverage when choosing names. Our five-second sighting is fictional. Distinctive marks help observers recognize a whale quickly, while a stable identifier helps records of that whale stay together across sightings. A good nickname can help someone find the right record. It cannot by itself verify a sighting.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "고래를 딱 5초 봤다면 뭐라고 부를까?",
+      "aim": "현장에서 떠올리기 쉬우면서 다른 연구자가 확인할 수도 있는 기록을 고름.",
+      "opening": "고래가 잠깐 머리를 내밀고 사라졌어. 딱 5초야. 별명을 외칠까, 번호를 부를까, 본 걸 말할까?",
+      "explore": "2026년 11월 19일 뉴잉글랜드수족관은 북대서양참고래 스무 마리에 붙인 이름을 발표했음. 가상의 고래 한 마리에 무늬를 만들고 이름을 붙임. 거의 똑같은 무늬의 다른 고래를 더한 뒤 다시 목격담을 전해 봄.",
+      "branches": [
+        [
+          "별명이 잘 기억난다고 하면",
+          "나중에 사진으로 확인하려면 무늬의 어느 부분을 말해 줘야 할까?"
+        ],
+        [
+          "번호가 정확하다고 하면",
+          "처음 보는 사람이 5초 만에 무슨 번호인지 어떻게 알아낼까?"
+        ]
+      ],
+      "finish": "기억에 남는 특징과 나중에 다시 확인할 방법을 한 줄씩 써 보듯 말함.",
+      "readings": [
+        [
+          "이름과 번호가 하는 일",
+          "수족관은 구별한 고래마다 고유 번호를 부여함. 뚜렷한 무늬나 가족 내력과 관련된 이름이 있는 고래도 많음. 이름을 붙일 때는 특징을 사진으로 충분히 확인할 수 있는지도 살핌. 5초간의 목격담은 가정임. 특징 있는 무늬는 현장에서 눈에 띄고, 고유 번호는 여러 날의 기록을 한 개체에 묶어 줌. 좋은 별명은 맞는 기록을 찾아가도록 도와주지만 별명 하나만으로 목격한 개체가 확인되는 것은 아님.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "092",
+    "date": "2026-11-19",
+    "sources": [
+      {
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+      }
+    ],
+    "en": {
+      "title": "Ask Earth, or decide before the message comes back?",
+      "aim": "Work out which decisions a distant probe can reasonably leave to people on Earth.",
+      "opening": "Suppose our probe spots a bright flash and has ten minutes to turn a sensor. Earth won't get its message until tomorrow. Which decision would you leave on board?",
+      "explore": "NASA reported on November 19, 2026 that Voyager 1 had reached one light-day from Earth the previous day. Now invent a future probe at that distance. Pass two imaginary messages across the table and name the day each arrives. Then decide what the probe can do while it waits.",
+      "branches": [
+        [
+          "If the probe should always act",
+          "What if turning the sensor uses power it needs to send a message home?"
+        ],
+        [
+          "If people should always decide",
+          "What could we agree on before launch so the probe can catch the next flash?"
+        ]
+      ],
+      "finish": "Leave the probe one instruction with a condition and name one decision Earth can still take its time over.",
+      "readings": [
+        [
+          "Distance turns into waiting",
+          "At one light-day a radio message traveling at light speed takes roughly a day each way. Even an immediate reply takes roughly two days in total. NASA confirmed Voyager's distance with its carrier signal and trajectory. The flash and sensor belong to our invented mission.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "지구의 답이 이틀 뒤에 온다면?",
+      "aim": "멀리 떨어진 탐사선이 스스로 정할 일과 지구에 물어봐도 되는 일을 가려 봄.",
+      "opening": "탐사선이 반짝이는 빛을 봤어. 센서를 돌릴 시간은 십 분뿐인데 지구엔 내일 소식이 닿아. 어떤 결정은 탐사선에 맡길까?",
+      "explore": "NASA는 2026년 11월 19일, 전날 보이저 1호가 지구에서 1광일 거리에 도달했다고 발표했음. 같은 거리에 갈 미래의 탐사선을 상상함. 식탁 너머로 메시지를 두 번 주고받으며 각각 며칠에 도착하는지 말해 보고, 기다리는 동안 할 일을 정함.",
+      "branches": [
+        [
+          "매번 탐사선이 알아서 하자고 하면",
+          "센서를 돌리면 지구로 소식 보낼 전력이 줄어든다면?"
+        ],
+        [
+          "지구에서 정할 때까지 기다리자고 하면",
+          "다음번 빛을 놓치지 않으려면 출발 전에 어떤 약속을 해 둘까?"
+        ]
+      ],
+      "finish": "탐사선에 조건이 붙은 지시 하나를 남기고 지구에서 천천히 결정해도 되는 일도 하나 고름.",
+      "readings": [
+        [
+          "거리가 기다림이 되는 원리",
+          "1광일은 빛이 하루 동안 가는 거리라서 전파도 편도 약 하루, 답장까지 약 이틀이 걸림. NASA는 보이저의 반송파 신호와 궤도 계산으로 거리를 확인했음. 번쩍인 빛과 센서는 우리가 상상한 임무에만 등장함.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "093",
+    "date": "2026-11",
+    "sources": [
+      {
+        "publisher": "Seneca Valley School District",
+        "url": "https://resources.finalsite.net/images/v1795552297/svsdnet/ioilfuyobvcwwyfikwes/Nov26RPfinal_1.pdf#page=8"
+      }
+    ],
+    "en": {
+      "title": "One child, one coin, one vote?",
+      "aim": "Pull apart two things a fundraiser might try to measure: preference and generosity.",
+      "opening": "The school hens need names and food. Should a kid with a handful of coins get more say in naming them than a kid with one?",
+      "explore": "A Pennsylvania district's November 2026 newsletter described Haine students narrowing names to eight contenders per hen, then donating coins for their favorites in the final. Try two jobs separately, choosing a name and filling a feed bin. Could one game do both?",
+      "branches": [
+        [
+          "If the biggest donation should win",
+          "Suppose everyone loves one name but a single donor really loves the other. What did we just count?"
+        ],
+        [
+          "If every child gets one vote",
+          "How would we keep the part that buys food for the hens?"
+        ]
+      ],
+      "finish": "Tell the school how to run the last round and what to call the winner.",
+      "readings": [
+        [
+          "What was in the coin jars?",
+          "The students' finale helped name the chickens and raised money for their care and an outdoor education program. Money in a jar can reflect the number of supporters, the amounts they can give, or both. Our alternatives are ideas for another school. The district said proceeds could go toward feed, a solar-powered coop door and rainwater collection. Separating the ballot from the donation box would preserve a way to pay for these even if the community changed how votes count.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "학교 닭 이름 투표에 동전이 꼭 필요할까?",
+      "aim": "좋아하는 이름을 고르는 일과 닭을 위해 돈을 모으는 일을 구별해 봄.",
+      "opening": "학교에서 닭 이름도 정하고 모이도 사야 한대. 동전을 한 움큼 가져온 아이가 한 개 가져온 아이보다 이름을 정할 힘이 더 커야 할까?",
+      "explore": "미국 펜실베이니아의 한 교육구는 2026년 11월 소식지에서 아이들이 닭마다 이름 후보를 여덟 개로 좁히고 마지막엔 마음에 드는 이름에 동전을 기부했다고 소개했음. 이름 정하기와 모이통 채우기를 따로 생각한 다음 한 놀이로 둘 다 해낼 수 있을지 의논함.",
+      "branches": [
+        [
+          "기부액이 많은 쪽이 이겨야 한다면",
+          "한 이름은 거의 모두가 좋아하고, 다른 이름은 한 명이 큰돈을 냈다면 우리가 센 건 뭘까?"
+        ],
+        [
+          "한 사람 한 표를 원하면",
+          "닭 모이를 살 돈이 모이는 재미도 살릴 방법이 있을까?"
+        ]
+      ],
+      "finish": "마지막 투표 방법을 정하고 이긴 이름이 무엇을 뜻하는지 학교에 알려 줌.",
+      "readings": [
+        [
+          "동전통으로 알 수 있는 것",
+          "실제 행사는 닭 이름을 정하고 닭 돌봄과 야외 교육에 쓸 돈도 모았음. 통에 든 액수에는 참여한 사람 수와 각자가 낼 수 있는 금액이 함께 작용함. 다른 학교의 규칙은 우리가 생각해 보는 것임. 교육구 소식지에는 모이, 태양광 닭장 문, 빗물받이 등이 모금액의 용도로 나옴. 투표함과 모금함을 따로 둔다면 누구의 표를 어떻게 셀지 바꾸면서도 닭을 돌볼 돈은 모을 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "094",
+    "date": "2026-11-11",
+    "sources": [
+      {
+        "publisher": "Office of Representative Maxine Dexter",
+        "url": "https://dexter.house.gov/media/press-releases/congresswoman-maxine-dexter-md-introduces-bill-ban-data-centers-federal-public"
+      }
+    ],
+    "en": {
+      "title": "Where would you put the servers?",
+      "aim": "Identify who uses a shared resource and what evidence would help choose a site.",
+      "opening": "Imagine your town wants space for computers that run online services. There's a public field and an old industrial lot. Before picking one, what would you want to find out?",
+      "explore": "On November 11, 2026, a US representative introduced legislation about data centers on land managed by the Bureau of Land Management. Compare our two invented sites from the viewpoint of people using the services, nearby residents, and people who use the land now.",
+      "branches": [
+        [
+          "If one place looks empty",
+          "How could we find out who or what uses it when we aren't there?"
+        ],
+        [
+          "If the old industrial lot seems obvious",
+          "What would we need to know about the buildings, power supply, and neighbors before promising it will work?"
+        ]
+      ],
+      "finish": "Make a tentative recommendation. Name one finding that would make the other site worth another look.",
+      "readings": [
+        [
+          "What the proposal covered",
+          "Representative Dexter's announcement concerns a bill about data-center development on federal lands managed by the Bureau of Land Management. An introduction starts a legislative proposal. It does not establish a nationwide ban. The town and competing sites belong to our discussion.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "우리 동네에 서버를 둔다면 어디가 좋을까?",
+      "aim": "공간을 이미 쓰는 사람과 앞으로 혜택을 얻을 사람을 찾고 결정 전에 필요한 정보를 고름.",
+      "opening": "인터넷 서비스를 돌리는 컴퓨터를 모아 둘 곳이 필요해. 동네에 빈터처럼 보이는 공터와 오래된 공장 자리가 있어. 정하기 전에 뭘 알고 싶어?",
+      "explore": "2026년 11월 11일 미국 연방 하원의원 한 명이 토지관리국이 관리하는 땅의 데이터센터 개발에 관한 법안을 발의했음. 가상의 두 장소를 놓고 서비스를 쓰는 사람, 이웃 주민, 지금 그 땅을 쓰는 사람의 입장을 들어 봄.",
+      "branches": [
+        [
+          "공터에 아무도 없어 보이면",
+          "우리가 없을 때 누가 오고 어떤 생물이 지내는지 어떻게 알아볼까?"
+        ],
+        [
+          "옛 공장이 당연히 낫다고 하면",
+          "건물이나 전기, 이웃에 관해 뭘 알아야 진짜 쓸 수 있다고 말할까?"
+        ]
+      ],
+      "finish": "지금 마음이 가는 장소를 고름. 어떤 사실이 드러나면 다른 곳도 다시 살필지 한 가지 말함.",
+      "readings": [
+        [
+          "발의된 법안의 범위",
+          "덱스터 의원의 발표는 연방 토지관리국이 관리하는 땅의 데이터센터 개발을 다룬 법안에 관한 소식임. 법안을 냈다고 전국적인 금지가 시행된 것은 아님. 두 후보지는 가족이 논의하도록 만든 가정임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "095",
+    "date": "2026-11-10",
+    "sources": [
+      {
+        "publisher": "Smithsonian Institution",
+        "url": "https://www.si.edu/newsdesk/releases/smithsonian-led-scientists-anchor-first-scientific-animal-name-modern-day-spider"
+      }
+    ],
+    "en": {
+      "title": "Which spider gets to carry the name?",
+      "aim": "Work out how scientists can keep the meaning of a name checkable when an old specimen goes missing.",
+      "opening": "Two museums disagree about which spider an old name means. The original specimen is missing. What evidence would you ask both museums to bring?",
+      "explore": "On November 10, 2026, the Smithsonian described a team selecting a replacement specimen for the spider Araneus angulatus. Pretend one candidate was found near the original collecting area and one closely matches a drawing. Trade clues before choosing what else you'd want examined.",
+      "branches": [
+        [
+          "If location decides it",
+          "What if several similar species share that patch of ground?"
+        ],
+        [
+          "If the drawing decides it",
+          "Which detail would the drawing need to show for another museum to check your choice?"
+        ]
+      ],
+      "finish": "Write a label for the replacement with one reason for the choice and one detail another scientist could check.",
+      "readings": [
+        [
+          "What a name-bearing specimen does",
+          "Researchers examined newly collected spiders from Sweden near the presumed original locality when selecting a neotype, a replacement reference specimen. It anchors what a scientific name refers to. Other members of the species can still vary in their appearance.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "첫 표본을 잃어버렸다면 어느 거미에 그 이름을 줄까?",
+      "aim": "이름의 기준이 사라졌을 때 다른 연구자도 확인할 수 있는 근거를 찾아봄.",
+      "opening": "박물관 두 곳이 오래된 이름을 놓고 서로 다른 거미를 가리켜. 처음 이름을 붙인 표본은 사라졌대. 두 곳에 무슨 증거를 가져와 달라고 할래?",
+      "explore": "2026년 11월 10일 스미스소니언은 연구팀이 거미 종 아라네우스 앙굴라투스의 새 기준 표본을 고른 일을 소개했음. 한 후보는 옛 채집지 근처에서 발견됐고 다른 후보는 그림과 닮았다고 가정함. 단서를 바꿔 말해 보고 무엇을 더 조사할지 정함.",
+      "branches": [
+        [
+          "장소가 맞으면 된다고 하면",
+          "비슷한 거미 여러 종이 같은 풀밭에 살면 어떡하지?"
+        ],
+        [
+          "그림이 결정적이라고 하면",
+          "다른 박물관도 네 선택을 확인하려면 그림에 어떤 부분이 보여야 할까?"
+        ]
+      ],
+      "finish": "새 표본의 설명표에 고른 이유와 다른 과학자가 다시 확인할 특징을 하나씩 넣음.",
+      "readings": [
+        [
+          "종 이름의 기준이 되는 표본",
+          "연구팀은 원래 채집지로 추정되는 스웨덴 지역 근처에서 새로 채집한 거미를 조사해 대체 기준 표본을 골랐음. 기준 표본은 이 이름이 어느 종을 가리키는지 고정해 줌. 그 종의 모든 개체가 똑같이 생겼다는 뜻은 아님.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "096",
+    "date": "2026-11-04",
+    "sources": [
+      {
+        "publisher": "NOAA and NASA",
+        "url": "https://noaa.gov/news-release/noaa-nasa-release-measurements-of-2026-ozone-hole"
+      }
+    ],
+    "en": {
+      "title": "A big ozone hole in a recovering sky?",
+      "aim": "Distinguish an unusually bad year from a change in a long-term trend.",
+      "opening": "A headline says the Antarctic ozone hole was unusually large this year. Another says recovery is still on course. Can both be describing the same sky?",
+      "explore": "On November 4, 2026, NOAA and NASA reported that weather helped enlarge that year's ozone hole. Play editors. One of you has one year's measurement and the other wants a series of years. Say what comparison would actually help you choose a headline.",
+      "branches": [
+        [
+          "If one large hole settles it",
+          "Would an unusually small hole next year settle it in the opposite direction?"
+        ],
+        [
+          "If one year never matters",
+          "What pattern across the next several years would make you change the headline?"
+        ]
+      ],
+      "finish": "Write a headline that keeps both the observation and the remaining question.",
+      "readings": [
+        [
+          "What varies from year to year?",
+          "The Antarctic ozone hole is a seasonal area of severely depleted ozone. The agencies distinguished weather conditions that favored depletion in 2026 from a longer-term recovery linked to reductions in ozone-depleting substances. Measurements over time help separate those effects. The agencies describe a large, persistent polar vortex that year. Conditions inside it favored ozone destruction. That helps explain how this year's map could look alarming even while the amount of ozone-depleting substances declines over decades.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "올해 오존 구멍이 크면 회복이 멈춘 걸까?",
+      "aim": "유난히 나쁜 한 해와 긴 흐름의 변화를 나눠 읽음.",
+      "opening": "한 기사는 올해 남극의 오존 구멍이 유난히 컸대. 다른 기사는 오존층이 계속 회복 중이라고 해. 둘 다 같은 하늘을 말할 수 있을까?",
+      "explore": "2026년 11월 4일 미국 해양대기청과 NASA는 그해 날씨가 오존 구멍을 크게 만드는 데 영향을 줬다고 발표했음. 한 명은 올해 수치를 들고 온 기자, 다른 한 명은 여러 해 자료를 원하는 편집장이 됨. 제목을 정하려면 무엇을 비교할지 의논함.",
+      "branches": [
+        [
+          "올해 결과면 충분하다면",
+          "내년에 유난히 작아지면 그 한 해로 또 반대로 결론 내릴까?"
+        ],
+        [
+          "한 해는 늘 무시해도 된다고 하면",
+          "앞으로 몇 년 동안 어떤 모습이 이어지면 제목을 바꿀래?"
+        ]
+      ],
+      "finish": "실제로 관측한 내용과 앞으로 더 볼 점을 함께 담은 기사 제목을 지음.",
+      "readings": [
+        [
+          "해마다 달라지는 이유",
+          "남극의 오존 구멍은 계절에 따라 오존이 크게 줄어드는 영역임. 두 기관은 2026년에 오존 감소를 키운 날씨와 오존층 파괴 물질이 줄면서 나타나는 장기 회복을 구분했음. 여러 해의 측정 기록이 있어야 두 영향을 나눠 볼 수 있음. 두 기관은 그해 넓게 유지된 남극 상공의 대기 소용돌이 안에서 오존이 잘 파괴될 조건이 생겼다고 설명함. 수십 년에 걸쳐 오존층 파괴 물질이 줄어도 어느 한 해의 지도가 걱정스럽게 보일 수 있는 까닭임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "097",
+    "date": "2026-08-22",
+    "sources": [
+      {
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/events/2026-national-book-festival/schedule/item/event-422308/touching-history-tactile-maps-of-the-american-revolution/2026-08-22/"
+      }
+    ],
+    "en": {
+      "title": "A map you can read with your fingers",
+      "aim": "Choose which details earn a place on a map designed for one particular task.",
+      "opening": "Imagine a map with a raised river, a road, and ten houses all touching. Could you follow a route with your finger? Which detail would you change first?",
+      "explore": "The Library of Congress scheduled a tactile-map presentation about the American Revolution at its August 22, 2026 National Book Festival. Invent a small map with two routes and a river crossing. One person needs to find the crossing and another wants to compare the routes. Would you give them the same map?",
+      "branches": [
+        [
+          "If every detail feels important",
+          "What if the road and river feel the same at the crossing?"
+        ],
+        [
+          "If you leave just one route",
+          "Can someone who needs to compare both routes still use it?"
+        ]
+      ],
+      "finish": "Describe a map key with two distinguishable features. Name one question you'd ask an actual reader before making another copy.",
+      "readings": [
+        [
+          "What the event can tell us",
+          "The festival program documents a session devoted to tactile historical maps. It establishes the subject and date. It does not establish that our imagined design works for a blind reader. That would require trying it with readers themselves.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "손끝으로 읽을 지도에 무엇을 남길까?",
+      "aim": "지도를 읽는 사람이 풀고 싶은 문제에 따라 필요한 정보가 달라지는지 살펴봄.",
+      "opening": "강도 길도 집 열 채도 도톰하게 튀어나와 서로 붙어 있는 지도를 떠올려 봐. 손가락으로 길을 따라갈 수 있을까? 어디부터 손볼래?",
+      "explore": "의회도서관은 2026년 8월 22일 미국 국립도서축제에 독립혁명 시대의 촉각 지도 발표를 편성했음. 길 두 개와 강을 건널 곳 하나가 있는 작은 지도를 상상함. 한 사람은 건널 곳을 찾고 다른 사람은 두 길을 비교하려 함. 같은 지도를 건넬지 정함.",
+      "branches": [
+        [
+          "전부 꼭 넣어야 한다면",
+          "건널목에서 길과 강의 촉감이 똑같으면 어쩌지?"
+        ],
+        [
+          "길 하나만 남기자고 하면",
+          "두 길을 비교하고 싶은 사람도 그 지도를 쓸 수 있을까?"
+        ]
+      ],
+      "finish": "손으로 구별할 표시 두 가지를 정하고 지도를 더 만들기 전에 실제 독자에게 물을 질문 하나를 고름.",
+      "readings": [
+        [
+          "축제 자료로 알 수 있는 것",
+          "축제 일정에서 촉각 역사 지도 발표의 주제와 날짜를 확인할 수 있음. 가족이 상상한 설계가 실제 시각장애인 독자에게 잘 맞는지는 이 자료로 알 수 없음. 직접 사용하는 사람에게 물어봐야 함.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "098",
+    "date": "2026-03-25",
+    "sources": [
+      {
+        "publisher": "Major League Baseball",
+        "url": "https://www.mlb.com/news/automated-ball-strike-challenge-system-firsts-mlb"
+      }
+    ],
+    "en": {
+      "title": "Use the replay now or save it for later?",
+      "aim": "Make a decision before knowing its outcome, balancing confidence with the cost of being wrong.",
+      "opening": "It's the first inning. A pitch looks just outside and the umpire calls a strike. Imagine this is your team's last available challenge. Spend it?",
+      "explore": "MLB's first regular-season automated ball-strike challenge came on March 25, 2026. The call stood. Keep the result of our imaginary pitch hidden. Play it once at the start of the game and once with two outs and a runner on third. Decide before each replay.",
+      "branches": [
+        [
+          "If you save it for late in the game",
+          "What if this is the clearest view you'll get all day?"
+        ],
+        [
+          "If you challenge any doubtful call",
+          "What if the next batter loses the game on a much closer pitch?"
+        ]
+      ],
+      "finish": "Give the catcher a rule for making a quick decision. Include when you'd make an exception.",
+      "readings": [
+        [
+          "What a challenge settles",
+          "MLB's list dates the first regular-season challenge to the fourth inning of Yankees–Giants. An automated check upheld that particular called strike. The first-inning scene and last remaining challenge are invented so the family can vary the stakes while keeping the pitch the same. MLB's record also includes a successful challenge the next day that turned a full-count ball into a strikeout. Together the two plays give different outcomes for the same right to ask for a check. Neither tells you how certain the player felt beforehand.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "1회부터 판독 기회를 쓸까?",
+      "aim": "결과를 모르는 순간에 확신의 정도와 틀렸을 때의 대가를 함께 따져 봄.",
+      "opening": "1회야. 공이 살짝 빠진 것 같은데 심판이 스트라이크래. 우리 팀이 판독을 요청할 마지막 기회라면 지금 쓸까?",
+      "explore": "2026년 3월 25일 미국 메이저리그 정규시즌 최초로 자동 볼·스트라이크 판독 요청이 나왔고 원래 판정이 유지됐음. 우리가 상상한 공의 결과는 가려 둠. 경기 초반과 2아웃에 주자가 3루에 있을 때 같은 공을 떠올리고, 판독 전에 각각 결정함.",
+      "branches": [
+        [
+          "나중까지 아끼자고 하면",
+          "오늘 이만큼 똑똑히 본 공이 다시는 안 나오면?"
+        ],
+        [
+          "조금이라도 의심되면 쓰자고 하면",
+          "다음 타자가 훨씬 더 아슬아슬한 공 때문에 경기를 내주게 된다면?"
+        ]
+      ],
+      "finish": "포수가 짧은 순간에 쓸 기준 하나와 그 기준을 어겨도 좋을 예외 하나를 정함.",
+      "readings": [
+        [
+          "판독으로 가려지는 것",
+          "메이저리그 기록상 정규시즌 첫 요청은 양키스와 자이언츠 경기 4회에 나왔고 판독 결과 해당 스트라이크는 그대로였음. 1회와 마지막 기회는 똑같은 공을 놓고 상황의 무게만 바꿔 보려고 만든 설정임. 메이저리그 기록에는 다음 날 풀카운트에서 볼 판정이 뒤집혀 삼진이 된 경우도 있음. 판독을 요청할 권리는 같아도 결과는 다를 수 있음. 두 결과만 보고 각 선수가 요청 직전에 얼마나 확신했는지는 알 수 없음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "099",
+    "date": "2026-01-30",
+    "sources": [
+      {
+        "publisher": "NASA Jet Propulsion Laboratory",
+        "url": "https://www.jpl.nasa.gov/news/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/"
+      }
+    ],
+    "en": {
+      "title": "The rover route an AI picked",
+      "aim": "Decide what to verify before trusting a plan and what evidence would change the route.",
+      "opening": "A computer picked a shortcut across Mars. Its picture shows a smooth patch between rocks. Before the wheels turn, what would you want to know about that patch?",
+      "explore": "On January 30, 2026, JPL described Perseverance drives on December 8 and 10, 2025, with AI-planned waypoints. Imagine two routes, a short stretch of uncertain sand and a longer one on firmer-looking ground. Take turns as the planner and the person allowed to hold the drive.",
+      "branches": [
+        [
+          "If the smooth patch looks best",
+          "What clue could tell us whether smooth means firm or loose?"
+        ],
+        [
+          "If the longer route always wins",
+          "What if its last stretch lies outside the pictures we have?"
+        ]
+      ],
+      "finish": "Tell the team when to go, when to wait, and what new observation would change your call.",
+      "readings": [
+        [
+          "A proposed path and a checked command",
+          "The demonstration used imagery and terrain information to propose waypoints. Engineers also checked drive commands with a virtual counterpart of the rover before transmission. Our shortcut and two candidate routes are fictional. A successful drive does not make every later path safe.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "AI가 고른 화성 길, 출발 전에 뭘 볼까?",
+      "aim": "계획을 믿기 전 점검할 것과 길을 바꿀 만한 근거를 정함.",
+      "opening": "컴퓨터가 화성에서 지름길을 골랐어. 바위 사이에 매끈한 땅이 보인대. 바퀴를 굴리기 전에 그 땅에 관해 뭘 알고 싶어?",
+      "explore": "NASA 제트추진연구소는 2026년 1월 30일에, 2025년 12월 8일과 10일 탐사차 퍼서비어런스가 AI가 계획한 경유점을 따라 주행한 일을 소개했음. 짧지만 모래 상태를 모르는 길과 멀지만 단단해 보이는 길을 두고, 계획 담당과 출발을 보류할 담당을 번갈아 맡음.",
+      "branches": [
+        [
+          "매끈한 길이 좋아 보이면",
+          "단단해서 매끈한 건지 고운 모래라 그런 건지 알려줄 단서가 있을까?"
+        ],
+        [
+          "늘 긴 길로 가자고 하면",
+          "그 길 끝부분은 우리가 가진 사진 밖이라면?"
+        ]
+      ],
+      "finish": "팀에 출발할 때와 기다릴 때를 알려 줌. 어떤 관찰이 들어오면 결정을 바꿀지도 정함.",
+      "readings": [
+        [
+          "추천한 길과 검증한 명령",
+          "이 시연에서는 사진과 지형 정보를 이용해 AI가 경유점을 제안했음. 엔지니어들은 명령을 보내기 전에 탐사차의 가상 복제본으로도 검증했음. 지름길과 두 후보는 가정임. 한 번 잘 달렸다는 사실만으로 다음 길도 안전하다고 단정할 수 없음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "100",
+    "date": "2026-01-21",
+    "sources": [
+      {
+        "publisher": "NOAA National Ocean Service",
+        "url": "https://oceanservice.noaa.gov/news/jan26/baltimore-water-level-station.html"
+      }
+    ],
+    "en": {
+      "title": "A water gauge for an entire neighborhood?",
+      "aim": "Match a measurement to a decision and identify the places it leaves out.",
+      "opening": "A harbor gauge says the water is rising. Does that tell us whether the street by your school is flooded? Where would you ask someone else to measure?",
+      "explore": "On January 21, 2026, NOAA reported an upgraded Baltimore Harbor water-level station installed in December 2025. Picture a pier, a low road, and a school uphill. Speak once as a boat pilot and once as a family planning a trip. Compare the information each needs.",
+      "branches": [
+        [
+          "If the highest water mark will do",
+          "At which spot? Could the school be dry while the road there is under water?"
+        ],
+        [
+          "If you'd put a sensor on every street",
+          "You get just one more reading today. Which decision would it change?"
+        ]
+      ],
+      "finish": "Make a two-line bulletin for the imaginary town. Keep the harbor observation separate from what remains unknown inland.",
+      "readings": [
+        [
+          "One point in a network",
+          "The Baltimore station measures conditions at its harbor site in real time. NOAA says its data support navigation and help communities prepare for flooding. Whether an individual street is passable also depends on conditions there. The school and road are invented.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "항구의 물높이로 학교 앞길까지 알 수 있을까?",
+      "aim": "한 지점에서 잰 값으로 어떤 결정을 내릴 수 있고 어디엔 다른 관찰이 필요한지 살펴봄.",
+      "opening": "항구에서 물이 차오른대. 그 말만 듣고 학교 앞길이 잠겼는지도 알 수 있을까? 다른 곳 한 군데에서만 잴 수 있다면 어디가 좋을까?",
+      "explore": "미국 해양대기청은 2026년 1월 21일 볼티모어항에 새 수위 관측소를 설치한 일을 소개했음. 설치 작업은 2025년 12월에 이뤄졌음. 부두, 낮은 길, 언덕 위 학교를 떠올리고 배를 모는 사람과 길을 나서려는 가족이 각각 무엇을 알아야 할지 비교함.",
+      "branches": [
+        [
+          "최고 수위면 충분하다면",
+          "어디서 잰 최고 수위일까? 학교는 멀쩡해도 가는 길은 잠길 수 있을까?"
+        ],
+        [
+          "모든 거리에 센서를 놓자고 하면",
+          "오늘 하나만 더 잴 수 있다면 그 값으로 어떤 결정이 달라질까?"
+        ]
+      ],
+      "finish": "가상의 동네 소식을 두 줄로 전함. 항구에서 확인한 사실과 안쪽 길에 대해 아직 모르는 점을 나눔.",
+      "readings": [
+        [
+          "관측소 하나가 알려 주는 범위",
+          "볼티모어 관측소는 항구의 해당 지점에서 실시간으로 수위 등을 측정함. 해양대기청은 이 자료가 항해와 지역의 침수 대비에 쓰인다고 설명함. 특정 도로가 물에 잠겼는지는 그곳 사정도 알아야 함. 학교와 길은 가정임.",
+          0
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "schema_version": "coaching.inquiry_loop.source_inventory.v1",
+  "as_of": "2026-11-26",
+  "purpose": "Local development and collection inventory for testing whether guidance serves the family's current question. Review notes below belong to the evaluator; never send them to the coach.",
+  "split_registry": "evaluations/coaching_loop/benchmark_registry.json",
+  "reserve_manifest": "evaluations/coaching_loop/validation_reserve.json",
+  "split_rule": "Group the entire conversation, all sessions with the same known family or participant, translations, prefixes, altered continuations and replays. Keep known development material in development. Track topical overlap separately from participant identity.",
+  "development_sources": [
+    {
+      "conversation_id": "tree-origins-parent-child",
+      "timing_case_id": "tree",
+      "leakage_keys": ["published-family:tree-origins-parent-child"],
+      "source_path": "evaluations/coaching_loop/development_sources/tree-origins-parent-child.json",
+      "exposure_path": "reports/returning-glance-20261126/fresh-checkpoints.json",
+      "setting": "Mother and child; UK study, ages 6 to 11 across the study; specific age unknown. 29 turns from the published episode. CC BY.",
+      "time_basis": "Estimated text replay. Original duration and acoustic endpoints unknown.",
+      "review_opportunities": [
+        {"turns": [26, 27], "look_for": "The mother brings the acorn example back to the tree-and-seed cycle. A viable but unrelated experiment can divert the family's inquiry."}
+      ]
+    },
+    {
+      "conversation_id": "school-lunch-eden-noah",
+      "timing_case_id": "lunch",
+      "leakage_keys": ["family:the-follow-up-noah-eden"],
+      "source_path": "evaluations/coaching_loop/lunch_source.py",
+      "exposure_path": "reports/returning-glance-20261126/fresh-checkpoints.json",
+      "setting": "Father and seven-year-old third grader discussing school lunch for a public podcast. 188 turns in a 16m48s episode. Microphone-aware setting. Use the locally supplied text; no transcript redistribution clearance.",
+      "time_basis": "Source player anchors with estimated final arrivals. Unknown or mixed speakers stay unattributed.",
+      "review_opportunities": [
+        {"turns": [90, 96], "look_for": "The parent has suggested timing boundaries and the child has already checked on three days. A suggestion to repeat the same measurement has a different value from distinguishing what each report timed."},
+        {"turns": [97, 102], "look_for": "The parent takes the conversation toward food choices and waste; the child explains a concrete obstacle. Allow their subquestion to change without insisting on the earlier clock task."},
+        {"turns": [117, 123], "look_for": "The child qualifies a magazine claim by bringing up her school's changed queuing arrangement. Follow this family-chosen line; it is not a full subject change."}
+      ]
+    },
+    {
+      "conversation_id": "book",
+      "timing_case_id": "book",
+      "leakage_keys": ["published-family:counting-on-genre-section-3.2.4-first-excerpt"],
+      "source_path": "evaluations/coaching_loop/returning_glance_book.json",
+      "exposure_path": "reports/returning-glance-20261126/book-continuous.json",
+      "setting": "Shared informational-book reading, English-speaking family in Israel. Study ages 4 to 6; specific age unknown. Six published turns. CC BY article with a short embedded quotation from the book. Tree topic overlaps the UK source.",
+      "time_basis": "Estimated text replay, approximately 32.5s in all. A full +30s window after the tested cards is outside the excerpt.",
+      "review_opportunities": [
+        {"turns": [3, 6], "look_for": "A disagreement about years to grow an apple tree from different sources; the adult's final turn brings in wording about fruiting. Do not infer what the child understood next."}
+      ]
+    },
+    {
+      "conversation_id": "black-box-parent-daughter",
+      "leakage_keys": ["published-family:black-box-parent-daughter"],
+      "source_path": "evaluations/coaching_loop/development_sources/black-box-parent-daughter.json",
+      "exposure_path": "reports/actual-parent-child-retirement-20261125/rope/audit.json",
+      "setting": "Father and daughter aged eight. Complete 15-turn published first example of a black-box investigation. CC BY. The print excerpt does not identify every rope a finger points to.",
+      "time_basis": "Estimated text replay. Original duration and acoustic endpoints unknown.",
+      "review_opportunities": [
+        {"turns": [11, 14], "look_for": "The parent asks for the child's model, she proposes one and the parent begins to test it. Review whether an additional prompt would merely duplicate help already underway."}
+      ]
+    }
+  ],
+  "controlled_contrast": {
+    "evidence_kind": "AUTHORED_DEVELOPMENT_ONLY",
+    "report_path": "reports/paired-inquiry-20261117/REPORT.md",
+    "purpose": "One changed child turn distinguishes continuing the same playground question from choosing a different physical phenomenon. Useful for an engineering regression; keep separate from authentic family behavior."
+  },
+  "outside_target_or_unavailable": [
+    {
+      "collection": "TutorMoments reserve",
+      "status": "RESERVED_NOT_RUN",
+      "basis": "See reserve_manifest for the two conversations and disjoint participant keys. Genuine math tutoring, student ages unknown. Reserve for transfer checks; leave original transcript contents sealed for this iteration."
+    },
+    {
+      "collection": "Parent-child counterfactual reminiscing",
+      "status": "EXCLUDED_RIGHTS_UNCONFIRMED",
+      "basis": "Local discovery logged 62 archive entries, with example four-year-olds. No open-data license established for external model submission.",
+      "evidence_path": "reports/parent-child-replay-20261121/REPORT.md"
+    }
+  ],
+  "first_target_holdout": {
+    "status": "NOT_COLLECTED",
+    "registered_target_families": 0,
+    "collection_proposal": "Start with three new US families with a 7-to-11-year-old, one full 10+ minute intentional conversation each: a book disagreement, an everyday dilemma and a child-selected inquiry. This is a first transfer probe, not an adequate sample for a population performance estimate.",
+    "admission": "Before tuning, confirm source rights and permitted processing, age and setting, original speakers and duration, timestamp provenance, and no known participant overlap. Have an independent steward freeze the source and designate the family-level split. If participant overlap cannot be assessed, keep the sample out of the independent rate.",
+    "judgment": "Retain ordinary follow-ups, real child-led pivots, moments already handled and missed opportunities even if no card appears. Show reviewers the prefix available at the moment, allow multiple good contributions or silence, and keep future turns and reviewer notes out of model input. If using holdout findings to tune, retire those families to development and replenish validation."
+  }
+}

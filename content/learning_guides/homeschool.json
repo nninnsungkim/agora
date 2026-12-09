@@ -1,1 +1,154 @@
-[]
+[
+  {
+    "id": "LG101",
+    "educational_opportunity": "Try a clue on someone who cannot see your drawing, then change the clue if their drawing surprises you.",
+    "title": "Can You Fool My Pencil?",
+    "kind": "math",
+    "interest": "games",
+    "age_min": 8,
+    "age_max": 10,
+    "opening": "Draw a secret rectangle and hide it. I'll try to copy it from your clues, and I'll take every word literally. Let's see what my pencil gets wrong.",
+    "session_guide": {
+      "minutes": 12,
+      "materials": ["Two pieces of square-grid paper", "Pencils", "A book to hide the drawings"],
+      "explore": "Let the child describe their hidden shape. Draw something that really fits their words, then turn both pages over together. If the drawings differ, let them change just one clue and retry. If they match on the first try, swap roles and give a clue that fits two shapes: mine covers twelve squares.",
+      "wrap_up": "Play a final round with one clue each. Reveal the drawings together. If they differ, let the child point out exactly where the clue left the pencil free to go wrong."
+    },
+    "source": {
+      "title": "IM® K–12 Math, Grade 3, Unit 2, Lesson 4: Area of Rectangles",
+      "publisher": "Illustrative Mathematics® (first edition, © 2021), hosted by Kendall Hunt",
+      "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-2/lesson-4/lesson.html",
+      "rights_label": "CC BY 4.0",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "adaptation": "Based on IM® K–12 Math by Illustrative Mathematics®, CC BY 4.0. Little Agora adapted the paired classroom task for one child and one adult and added a same-area challenge."
+    },
+    "prepared_investigations": [
+      {
+        "id": "two-dimensions",
+        "distinction": "A number of squares per row does not determine how many rows there are.",
+        "move": "When the drawings have matching widths and different heights, ask which extra clue would make only one drawing fit.",
+        "skip_when": "They have already identified both independent dimensions."
+      },
+      {
+        "id": "shape-versus-area",
+        "distinction": "Two rectangles can cover the same area and have different side lengths.",
+        "move": "Compare two rows of six with three rows of four and ask which clue can tell the shapes apart despite the same square count.",
+        "skip_when": "The child has already shown two different rectangles of equal area and explained how to distinguish them."
+      }
+    ]
+  },
+  {
+    "id": "LG102",
+    "educational_opportunity": "Decide what a fair swap means and pick a way to show whether the pieces meet your rule.",
+    "title": "The Brownie Swap",
+    "kind": "math",
+    "interest": "everyday",
+    "age_min": 8,
+    "age_max": 11,
+    "opening": "I promised you a quarter of my giant brownie. Then I gave you a quarter of a tiny brownie instead. Did I keep my promise?",
+    "session_guide": {
+      "minutes": 12,
+      "materials": ["Paper to stand in for the brownies if you want", "Pencil"],
+      "explore": "Play the brownie dealer and give the child room to object. Imagine two brownies of the same width, one twice as long. Sketch their quarters together if needed. If the child sees the trick, offer half of the small brownie for a quarter of the big one and let them decide the deal.",
+      "wrap_up": "Swap roles. The child makes a brownie offer and you decide if it is fair. Let them correct your decision by showing which brownie each fraction comes from."
+    },
+    "source": {
+      "title": "IM® K–12 Math, Grade 3, Unit 5, Lesson 6: Locate Unit Fractions on the Number Line",
+      "publisher": "Illustrative Mathematics® (first edition, © 2021), hosted by Kendall Hunt",
+      "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-5/lesson-6/lesson.html",
+      "rights_label": "CC BY 4.0",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "adaptation": "Based on IM® K–12 Math by Illustrative Mathematics®, CC BY 4.0. Little Agora adapted the lesson's focus on the unit into a fictional brownie deal."
+    },
+    "prepared_investigations": [
+      {
+        "id": "brownie-name-versus-size",
+        "distinction": "Two pieces can both be a quarter and have different sizes because they came from different wholes.",
+        "move": "If the word quarter is doing all the work, put the two imagined pieces next to each other on paper. What does the quarter label leave out?",
+        "skip_when": "The child has already accounted for the difference in the size of the whole."
+      },
+      {
+        "id": "brownie-equivalent-deal",
+        "distinction": "Different fractions of different wholes can give you the same amount.",
+        "move": "If they are ready to bargain, offer half of the small brownie and ask them to line it up with the quarter they were promised.",
+        "skip_when": "The child has already proposed and checked an equal-size trade."
+      }
+    ]
+  },
+  {
+    "id": "LG103",
+    "educational_opportunity": "Choose a check that would tell you where the water came from, and reconsider the explanation after the check.",
+    "title": "The Cup Is Under Arrest",
+    "kind": "experiment",
+    "interest": "nature",
+    "age_min": 7,
+    "age_max": 11,
+    "opening": "I dried the outside of this cup, and now it's sitting in a puddle. I'm charging it with leaking. What would you check before we lock it up?",
+    "session_guide": {
+      "minutes": 12,
+      "materials": ["Two identical clear plastic cups", "Ice water and room-temperature water", "Paper towel"],
+      "explore": "Let the child pick the first test. If they need a second suspect, offer a matching cup with room-temperature water at the same level. Wipe both cups dry and see where new drops appear. If they want to rule out water coming through the cup, try a dry, empty cup chilled in the freezer. If no drops appear, leave the case open and let the child decide what to try next.",
+      "wrap_up": "Hand the case to the child for a verdict: guilty, cleared, or more evidence needed. Ask them to show you the clue that decided it."
+    },
+    "source": {
+      "title": "Condensation and the Water Cycle",
+      "publisher": "Water Science School, U.S. Geological Survey",
+      "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle?page=1",
+      "rights_label": "U.S. public domain",
+      "rights_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted",
+      "adaptation": "Little Agora wrote the comparison and wrap-up using the USGS explanation of condensation and its cold-glass example. No image or video is reproduced."
+    },
+    "prepared_investigations": [
+      {
+        "id": "same-leak-different-temperature",
+        "distinction": "Matching containers and water levels lets temperature vary while keeping the proposed route through the cup similar.",
+        "move": "If they suspect water comes through the wall, ask what the room-temperature cup should look like too if both cups leak alike.",
+        "skip_when": "They have already compared the two exteriors and explained which competing idea that comparison weakens."
+      },
+      {
+        "id": "test-without-cup-water",
+        "distinction": "Droplets on a dry but pre-chilled empty cup give a different test of where the water came from.",
+        "move": "If the two-cup result leaves disagreement, chill an empty dry cup and observe it next to a dry cup at room temperature.",
+        "skip_when": "They have already tried a cold object with no water inside or are ready to explain their evidence."
+      }
+    ]
+  },
+  {
+    "id": "LG104",
+    "educational_opportunity": "Pick one change for the next launch and decide whether to retry, change strategy or leave a question for later.",
+    "title": "One Change Before Launch",
+    "kind": "building",
+    "interest": "space",
+    "age_min": 10,
+    "age_max": 11,
+    "opening": "Our paper rocket keeps missing its landing strip. You're in charge of the next one, and you get to change one thing. What are you changing?",
+    "session_guide": {
+      "minutes": 20,
+      "materials": ["Paper", "Tape", "Pencil and a slightly narrower straw", "Scissors"],
+      "explore": "Mark a landing strip on empty ground. Roll and tape a paper tube around a pencil, remove the pencil, then fold and tape one end closed. The adult launches it on a straw toward the strip, away from people and animals. Let the child choose one change for a second rocket. If they're stuck, offer paper fins as a possibility. Alternate launches from the same place and let the child call where each lands.",
+      "wrap_up": "The child picks the rocket for the final launch. Ask where they bet it will land, then launch it and see."
+    },
+    "source": {
+      "title": "Paper Rockets, NASA Rockets Teacher’s Guide with Activities",
+      "publisher": "NASA Glenn Research Center. Activity contributed by Gregory L. Vogt and edited by Roger Storm.",
+      "url": "https://www.grc.nasa.gov/www/K-12/rocket/TRCRocket/paper_rocket.html",
+      "rights_label": "U.S. public domain",
+      "rights_url": "https://www.grc.nasa.gov/www/K-12/rocket/TRCRocket/Intro.html",
+      "adaptation": "Little Agora adapted NASA’s step-by-step design for short family use with adult-only launches, a repeated comparison, and an evidence-based wrap-up."
+    },
+    "prepared_investigations": [
+      {
+        "id": "distance-versus-stability",
+        "distinction": "A rocket can go farther and veer more. Flight distance alone does not measure straightness.",
+        "move": "If they compare distance first, set a direction cue on the ground and have the child mark how far left or right each rocket lands.",
+        "skip_when": "They have already chosen a useful way to record how far the flight drifts."
+      },
+      {
+        "id": "repeatable-launch",
+        "distinction": "Variation between launches can be large enough to hide the effect of the fins.",
+        "move": "If only one run of each version has happened, alternate the two versions from the same marked spot and compare consistency.",
+        "skip_when": "Both versions already have comparable repeated launches and the child is interpreting them."
+      }
+    ]
+  }
+]

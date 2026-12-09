@@ -1,0 +1,33 @@
+{
+  "schema_version": "coaching.experiment.v1",
+  "dataset_sha256": "5f468e106e3257c4ea7594172b5e8f55dbc78cfe0f6689ab21658cfab8a5f278",
+  "hypothesis": "",
+  "primary_metric": "",
+  "success_criteria": "",
+  "split": "development",
+  "conversation_ids": [],
+  "design": "single_factor",
+  "changed_factors": [],
+  "baseline": {
+    "model": null,
+    "prompt": null,
+    "context": null,
+    "output_contract": null,
+    "scheduler": null,
+    "retrieval": null
+  },
+  "candidate": {
+    "model": null,
+    "prompt": null,
+    "context": null,
+    "output_contract": null,
+    "scheduler": null,
+    "retrieval": null
+  },
+  "protected_runtime": {
+    "src/soniox_live.py": "45caac7bf27226cba75dbdf634b3c93d63d852a064d7b1cae3185337d4cba20a",
+    "src/ede/governor.py": "1bc7f6f17f8d167baa8235f3f99096da7a4bacf5ede537a81d24ab1d233d3993"
+  },
+  "status": "TEMPLATE_NOT_VALID_UNTIL_FILLED",
+  "paid_execution_authorized": false
+}

@@ -2,3 +2,149 @@ catalog_id	topic_tags	activity_tags	action_en	action_ko
 AG001	everyday light	observe experiment	Hold your thumb still and see which part of the room it hides from each eye.	엄지를 세우고 한쪽 눈씩 감아 뒤에 뭐가 가려지는지 봐요.
 AG002	everyday food	predict experiment	Pick a spoon for an ice chip, then work out what would settle the bet.	얼음을 먼저 녹일 숟가락을 고르고 어떻게 확인할지 정해요.
 AG003	water everyday	infer experiment	Figure out where drops could come from on a can with no drink inside.	빈 캔에도 물방울이 맺힐 수 있는지 따져 봐요.
+AG004	sound technology	compare explain	Compare the voice you hear with the voice a microphone picks up.	내 귀에 들리는 목소리와 녹음한 목소리를 비교해요.
+AG005	light art	observe explain	Tell a bubble artist how to change the colors without adding paint.	물감을 쓰지 않고 비눗방울 색을 바꾸는 방법을 생각해요.
+AG006	light water	infer experiment	Find a way to check whether the straw bent or only looks bent.	물에 넣은 빨대가 정말 휘었는지 알아낼 방법을 찾아요.
+AG007	light language	observe compare	Turn a message toward a mirror and decide which direction changes.	글씨를 거울에 비춰 보고 어느 방향이 바뀌는지 짚어 봐요.
+AG008	food everyday	infer experiment	Investigate what an unpopped kernel can tell you about the rest of the bag.	안 터진 팝콘 한 알을 보고 알 수 있는 것과 없는 것을 나눠요.
+AG009	nature everyday	predict experiment	Place an imaginary ribbon where it could test which way a smell travels.	냄새가 어디로 가는지 알아볼 리본 자리를 골라요.
+AG010	everyday weather	predict explain	Decide whether a sock makes heat or keeps heat from escaping.	양말이 열을 만드는지, 따뜻함을 지키는지 생각해요.
+AG011	everyday nature	experiment revise	Plan a paper race that could change your mind about why paper falls.	어떤 종이가 먼저 떨어질지 시험할 경주를 정해요.
+AG012	technology transport	observe predict	Help a filmmaker show which way a wheel is really turning.	바퀴가 어느 쪽으로 도는지 잘 보이게 촬영 방법을 바꿔요.
+AG013	light everyday	infer experiment	Find out whether the theater got brighter or your eyes changed.	극장이 밝아졌는지 눈이 달라졌는지 가려낼 방법을 찾아요.
+AG014	light everyday	compare observe	Try looking through a smaller opening and compare what you can see.	눈앞의 구멍을 좁히면 무엇이 달라지는지 살펴봐요.
+AG015	food water	predict explain	Predict what would stop a raisin from bobbing up and down.	건포도가 오르내리는 걸 멈출 방법을 생각해요.
+AG016	sound inventions	design predict	Change one thing in a room to see what happens to its echo.	방 한 곳을 바꾸면 울림이 어떻게 달라질지 생각해요.
+AG017	weather nature	infer explain	Trace the smell of rain from its source to your nose.	비 냄새가 어디에서 생겨 어떻게 코까지 오는지 따라가요.
+AG018	light art technology	compare observe	Help a repairer decide what to check when yellow disappears from a screen.	화면에서 노란색이 사라지면 무엇을 살펴볼지 정해요.
+AG019	games community	compare revise	Call today's race, then decide which rule everyone gets for the rematch.	오늘 승부를 인정할지, 다음 판에 규칙을 바꿀지 정해요.
+AG020	art sound community	perspective prioritize	Choose where to point the last spotlight before the song begins.	공연을 시작하기 전 마지막 조명을 어디로 비출지 골라요.
+AG021	sports games	perspective design	Write a soccer rule you'd take even if the other team had the advantage.	상대 팀이 유리해도 받아들일 축구 규칙을 만들어요.
+AG022	space inventions	prioritize compare	Pack the rover's last cargo spot and tell the crew what has to stay.	탐사차의 빈칸 하나에 무엇을 싣고 무엇을 두고 갈지 골라요.
+AG023	art community	perspective design	Offer two children a way to share one original painting.	그림 한 점을 물려받은 두 아이에게 나눌 방법을 제안해요.
+AG024	animals everyday	design perspective	Write a ticket notice that works for a family online and one already in line.	온라인으로 예매하는 가족과 줄 선 가족이 모두 읽을 안내를 써요.
+AG025	animals nature school	prioritize revise	Give the school a plan for sharing the yard until the tadpoles grow up.	올챙이가 자라는 동안 학교 마당을 어떻게 쓸지 정해요.
+AG026	animals history	prioritize design	Set up an exhibit with one fragile fossil and a copy visitors can touch.	진짜 화석과 만져 볼 수 있는 복제품으로 전시를 꾸며요.
+AG027	language community	design revise	Help a newspaper reach the people who only read the first, mistaken report.	첫 보도만 읽은 사람에게도 틀린 내용을 바로잡아 줘요.
+AG028	inventions community	prioritize perspective	Decide whether the museum should fix its ramp or its robot first.	박물관의 경사로와 로봇 중 무엇부터 수리할지 정해요.
+AG029	animals technology	design perspective	Make a missing-dog poster and decide what to leave off it.	강아지를 찾을 포스터에 넣을 정보와 뺄 정보를 골라요.
+AG030	water community	compare design	Divide a well's water, then account for the work of carrying it home.	우물물을 나누고 물을 집까지 옮기는 수고도 따져요.
+AG031	technology community	design compare	Invent a ticket rule for families who can't all click at the same time.	동시에 예매하기 어려운 가족도 쓸 수 있는 표 배분 규칙을 만들어요.
+AG032	language art	interpret compare	Give the same joke a line for the stage and one for a printed page.	같은 농담을 무대에서 할 때와 책에 쓸 때 어떻게 옮길지 골라요.
+AG033	stories sound community	perspective design	Work out when a library can be loud and where a quiet reader can go.	도서관의 시끄러운 시간과 조용히 읽을 자리를 함께 정해요.
+AG034	games inventions	interpret compare	Write the game credits for two designers who helped in different ways.	서로 다르게 기여한 두 게임 제작자의 이름을 어떻게 올릴지 정해요.
+AG035	transport community	design perspective	Give a ferry captain a waiting rule before you know which passenger you'll be.	누가 늦을지 모르는 상태에서 배가 기다려 줄 기준을 만들어요.
+AG036	art community	prioritize revise	Choose how to repair a mural and tell visitors what survived the change.	벽화를 어떻게 고칠지 정하고, 무엇이 그대로 남는지 설명해요.
+AG037	history transport math	compare perspective	Take turns reading a train ticket as a traveler and a conductor with different clocks.	여행객과 차장이 되어 서로 다른 시계로 기차표를 읽어요.
+AG038	history nature	infer prioritize	Choose evidence that would help someone judge Yellowstone from far away.	옐로스톤에 가 본 적 없는 사람에게 보낼 단서를 골라요.
+AG039	history community	perspective predict	Send an invitation and decide what happens if the guest must pay the postage.	초대받은 쪽이 우표값을 내면 어떤 일이 생길지 생각해요.
+AG040	history transport inventions	compare predict	Choose a flight and tell the next crew what they could learn from it.	비행 경로를 고르고 다음 승무원에게 무엇을 알려줄지 정해요.
+AG041	history transport	interpret perspective	Caption a bridge photo after changing which crossing happened first.	누가 먼저 다리를 건넜는지 바꿔 보고 사진 설명을 붙여요.
+AG042	history transport inventions	perspective interpret	Write a sign for the Wright brothers after swapping who took the first turn.	형제의 비행 순서를 바꾼 뒤 전시 안내문을 써요.
+AG043	history transport technology	prioritize compare	Decide what a rider should still carry after messages can travel by wire.	전신이 생긴 뒤에도 기수가 직접 가져갈 것을 골라요.
+AG044	history art	design compare	Choose a flag that works both across a field and right up close.	멀리서 볼 때와 가까이서 볼 때 모두 어울리는 깃발을 골라요.
+AG045	history stories	prioritize predict	Pick a library book for a future reader whose question you don't know yet.	무엇을 궁금해할지 모르는 미래의 독자에게 남길 책을 골라요.
+AG046	history art community	interpret perspective	Write a statue inscription that makes its many small donors visible.	작은 기부를 보탠 사람들도 드러나도록 동상에 새길 말을 정해요.
+AG047	history community	predict infer	Change the date of a vote and separate what follows from what you can only guess.	투표일을 바꾸고 달라질 일과 아직 알 수 없는 일을 나눠요.
+AG048	history transport community	infer perspective	Trace what happens to a bus boycott when one shared ride disappears.	함께 타던 차 한 대가 빠지면 버스 보이콧에 누가 참여하기 어려워질지 살펴봐요.
+AG049	history transport	compare design	Choose a place for two railroads to meet, then a place for passengers to change trains.	철도가 만날 곳과 사람들이 갈아타기 좋은 곳을 각각 골라요.
+AG050	history community	compare perspective	Choose a capital site and hear what its future neighbors would need.	수도의 위치를 고르고 그곳에 살 이웃에게 필요한 것을 살펴봐요.
+AG051	history technology stories	design prioritize	Equip a library so a talking book can actually reach a listener.	소리책을 빌린 사람이 집에서 들으려면 무엇이 더 필요한지 정해요.
+AG052	history nature	design revise	Invent a tree-planting prize the judges could check a year later.	1년 뒤에도 나무를 살펴보고 줄 수 있는 상을 만들어요.
+AG053	school community food	compare design	Try two ways to count a lunch break and see who gets time to eat.	급식시간을 두 방식으로 세 보고 누가 밥 먹을 시간을 얻는지 살펴봐요.
+AG054	everyday stories	compare interpret	Write a lost-and-found label for a teddy bear whose pieces were replaced.	부품을 바꾼 곰 인형을 찾아 줄 분실물 표지를 만들어요.
+AG055	transport everyday	infer compare	Choose a guide and name one clue that would make you trust someone else.	길잡이를 고르고 어떤 단서가 생기면 다른 사람을 따를지 정해요.
+AG056	food community	compare interpret	Decide when someone can count on a muffin you meant to save.	남겨 두려던 머핀이 언제부터 누군가의 약속된 몫인지 따져요.
+AG057	games sports	perspective design	Set up a rematch that both cousins would want to play.	두 사촌이 기꺼이 다시 겨룰 경기의 시작 규칙을 만들어요.
+AG058	light art animals	observe compare	Describe a butterfly in a way two witnesses under different lights could share.	다른 조명에서 본 두 사람이 함께 쓸 수 있는 나비 묘사를 만들어요.
+AG059	language everyday	interpret revise	Give Sam something to say before and after finding out the actual date.	날짜를 확인하기 전과 후에 샘이 할 말을 정해요.
+AG060	technology inventions community	interpret design	Decide what a library robot could do after its apology.	도서관 로봇이 사과한 뒤 무엇을 하면 좋을지 정해요.
+AG061	art inventions	compare perspective	Give credit for a drawing and for the conversation that led to it.	그림을 그린 사람과 아이디어를 나눈 사람의 몫을 짚어 봐요.
+AG062	school games community	compare interpret	Explain an unwritten rule to someone on their first day.	처음 온 친구에게 글로 쓰지 않은 규칙을 어떻게 알려줄지 생각해요.
+AG063	games everyday	perspective design	Tell a helper which puzzle hint would still leave the next move to you.	퍼즐의 다음 수는 내가 고를 수 있게 어떤 힌트를 부탁할지 정해요.
+AG064	transport everyday	revise explain	Turn a wrong turn into one useful direction for the next traveler.	잘못 든 길에서 배운 걸 다음 사람을 위한 길 안내로 바꿔요.
+AG065	animals games	experiment infer	Plan a rabbit's next choice so you can tell what it wanted.	토끼가 무엇을 골랐는지 알아낼 다음 선택지를 짜요.
+AG066	community everyday	perspective design	Choose which surprises your friends should check with you first.	친구들이 깜짝 선물을 준비할 때 무엇은 먼저 물어보면 좋을지 정해요.
+AG067	history language community	perspective interpret	Pick words for an island's museum label from more than one point of view.	섬에 살던 사람과 처음 찾아온 사람의 입장에서 안내문에 쓸 말을 골라요.
+AG068	everyday community	revise compare	Try a promise to your future self against a change you couldn't predict.	나중의 나에게 한 약속을 예상 밖 상황에서도 지킬지 따져요.
+AG069	stories animals language	interpret compare	Report the barn discovery once as a witness and once as someone with a theory.	헛간의 발견을 목격자의 말과 추측을 담은 말로 각각 전해요.
+AG070	stories language school	interpret compare	Pick the moment Nick's invented word starts to belong to other people.	닉이 만든 낱말이 언제부터 다른 사람들의 말이 되는지 골라요.
+AG071	stories art	observe perspective	Compare two accounts of the same park visit using clues in the pictures.	그림에서 단서를 찾아 같은 공원에 다녀온 두 사람의 이야기를 견줘요.
+AG072	stories language	interpret perspective	Choose the gesture that would change how you'd play the scene.	그 장면을 연기한다면 어떤 몸짓 하나가 뜻을 바꿀지 골라요.
+AG073	stories animals	compare interpret	Draw up a winter inventory that can hold more than food.	먹을거리 말고도 넣을 수 있는 겨울 준비 목록을 만들어요.
+AG074	stories animals	design compare	Choose how Frog or Toad could leave the cookies alone.	개구리와 두꺼비가 과자를 내려놓을 방법을 골라요.
+AG075	stories animals art	observe predict	Make a prediction that fits both the narrator's words and the fish's eye.	이야기하는 목소리와 물고기의 눈을 함께 살펴 다음 일을 짐작해요.
+AG076	stories school language	perspective interpret	Choose what to say as the name jar passes to the next person.	이름 단지를 다음 친구에게 건네며 무슨 말을 할지 골라요.
+AG077	stories sound transport	perspective interpret	Tell one minute on the bus from inside and outside a listener's experience.	버스에서 음악을 들은 사람과 곁에 있던 사람이 되어 같은 순간을 이야기해요.
+AG078	stories food community	perspective explain	Leave the cook a message from someone who visited before the pot was empty.	솥이 비기 전에 다녀간 손님이 되어 요리사에게 말을 남겨요.
+AG079	stories animals	perspective revise	Give Frog one extra question that could change how Fish pictures a cow.	물고기가 떠올린 소의 모습을 알아볼 질문을 개구리에게 하나 건네요.
+AG080	stories environment nature	prioritize infer	Decide what you'd need along with the seed before making a promise about it.	씨앗을 받으면서 무엇을 더 받아야 약속을 지킬 수 있을지 정해요.
+AG081	stories animals community	design experiment	Test whether the rule for belonging changed without looking at anyone's stars.	배의 별을 보지 않고도 무리에 드는 규칙이 달라졌는지 알아봐요.
+AG082	stories nature animals	compare perspective	Write two labels for one stone, then say when each one fits.	같은 돌에 붙일 두 설명을 쓰고 각각 언제 들어맞는지 살펴요.
+AG083	stories art	interpret perspective	Choose when a mark became art and make the case for another moment, too.	점이 언제 작품이 됐는지 고르고 다른 순간을 고를 이유도 찾아요.
+AG084	stories animals language	interpret revise	Try another line for Opal and see what she's promising now.	오팔의 말을 바꿔 보고 어떤 약속이 달라지는지 살펴봐요.
+AG085	community school games	prioritize perspective	Give a playground crew its first job and account for the children who can't get in.	놀이터에 들어오지 못한 아이까지 생각해 수리할 곳을 골라요.
+AG086	community everyday	design prioritize	Decide which gift letter a volunteer should pick and what they can promise.	선물 부탁 편지 중 하나를 고르고 무엇을 약속할 수 있을지 정해요.
+AG087	school language	design revise	Fit the detail a family needs into a one-line school announcement.	학교 안내를 한 줄로 쓰고 가족이 어디로 갈지 알 수 있는지 확인해요.
+AG088	space nature	experiment design	Send a plant experiment into orbit with room for just one box.	딱 한 상자만 쓸 수 있는 우주 식물 실험을 설계해요.
+AG089	history art community	perspective design	Negotiate what the museum could borrow and what the family could keep.	가족의 기념품 중 무엇을 박물관에 빌려줄지 정해요.
+AG090	art community language	interpret perspective	Write a museum label and choose whose voice visitors hear first.	박물관 설명을 쓰고 누구의 목소리를 먼저 들려줄지 정해요.
+AG091	animals environment	observe design	Leave a whale sighting note that another spotter could check.	다른 관찰자가 확인할 수 있게 고래를 보고 남길 기록을 만들어요.
+AG092	space technology	design prioritize	Give a distant probe one decision it can make while Earth waits.	지구의 답을 기다리는 동안 탐사선이 스스로 내릴 결정을 골라요.
+AG093	school animals community	compare design	Choose a chicken's name without mixing up votes and donations.	투표와 모금이 뒤섞이지 않게 닭 이름을 고르는 방법을 만들어요.
+AG094	technology environment water	prioritize revise	Pick a site for the servers and identify a finding that would change your choice.	서버를 둘 곳과 그 선택을 바꿀 만한 단서를 골라요.
+AG095	animals nature	infer observe	Choose a replacement spider specimen another scientist could check.	다른 연구자가 확인할 수 있는 거미 표본을 골라요.
+AG096	environment weather	compare interpret	Write a headline that fits both this year's ozone hole and the longer record.	올해의 오존 구멍과 오랜 기록을 함께 담는 기사 제목을 써요.
+AG097	transport art	design observe	Make a map key that someone could read with their fingers.	손끝으로 읽을 수 있는 지도 기호를 만들어요.
+AG098	sports games technology	prioritize predict	Give a catcher a rule for when to spend a replay challenge.	포수에게 언제 비디오 판독을 요청할지 기준을 정해 줘요.
+AG099	space technology transport	infer revise	Check a shortcut across Mars before giving the rover permission to go.	화성 탐사차에 출발 신호를 주기 전 지름길을 점검해요.
+AG100	water environment community	design compare	Choose a second place to measure water before issuing a flood bulletin.	침수 소식을 전하기 전 수위를 한 번 더 잴 장소를 골라요.
+EA013	everyday light	observe experiment	Switch eyes and guess which object your thumb will hide next.	보는 눈을 바꿀 때 엄지 뒤에 숨을 물건을 맞혀 봐요.
+EA201	space inventions	prioritize predict	Budget ten bars of power for a Mars rover before its next move.	화성 탐사차의 배터리 열 칸을 어디에 쓸지 정해요.
+EA202	animals history	infer revise	Choose a clue you would check before reporting a missing dinosaur.	사라진 공룡 소식을 알리기 전에 확인할 단서를 골라요.
+EA203	inventions games	design experiment	Fold a paper crossing and find out what makes it hold six coins.	동전 여섯 개를 올릴 종이 다리를 접고 시험해요.
+EA211	community school	design perspective	Decide how people arriving at two doors should take turns at one fair.	축제 입구 두 곳에서 온 사람들의 차례를 정해요.
+EA212	games math	design infer	Invent two mazes to check whether your partner has found the hidden rule.	미로 두 개를 만들어 상대가 숨은 규칙을 알아냈는지 봐요.
+EA213	animals nature	infer experiment	Explain how two animals could have left the same tracks in the snow.	눈 위에 같은 흔적이 남을 방법을 두 가지 생각해요.
+EA214	space light	observe compare	Compare two moon photos and decide what to check before turning the page.	달 사진 두 장에서 무엇을 비교할지 정해요.
+EA215	animals water inventions	experiment design	Plan a crow's two trips and mark what happens to the water after the first.	까마귀가 두 번 오갈 방법을 짜고 첫 번째 수위 변화를 살펴요.
+EA216	stories community	perspective interpret	Choose what to tell a friend before the emperor comes around the corner.	임금님이 모퉁이를 돌기 전 친구에게 할 말을 골라요.
+EA217	animals nature water	design revise	Reroute a flooded shortcut while leaving the beaver somewhere to live.	비버가 살 곳도 남기며 물에 잠긴 지름길을 고쳐요.
+EA218	language technology	interpret revise	Fix a caption so a friend packs what they actually need.	친구가 필요한 짐을 챙길 수 있게 자막 한 줄을 고쳐요.
+EA219	animals stories	design perspective	Assign each mouse a place and find out who is willing to take the bell.	생쥐마다 자리를 정하고 누가 방울을 들고 갈 수 있을지 살펴요.
+EA220	food math	compare explain	Draw two brownies and decide whether their halves are equally big.	브라우니 두 개를 그리고 각각의 반쪽이 정말 같은 크기인지 살펴요.
+EA231	community environment	prioritize design	Give two people different jobs on a team fixing a flooded park.	침수된 공원을 고칠 사람들에게 서로 다른 역할을 줘요.
+EA232	nature environment	prioritize predict	Spend the blocks you save while counting the blocks each rescue costs.	구해 낸 블록을 어디에 쓸지 정하고 그때마다 치르는 대가를 세요.
+EA233	stories sound	design predict	Act out what the monster does in the dark and let someone guess by sound.	어둠 속 괴물의 행동을 소리만으로 맞혀 보게 해요.
+EA234	inventions transport	design compare	Draw a crossing and trace the trip from each town.	두 마을 사이에 건널 길을 만들고 양쪽에서 길을 따라가요.
+EA235	community nature	perspective design	Map the different claims to a new island and mark where they overlap.	새 섬을 원하는 사람들의 요구를 지도에 표시해요.
+EA236	community inventions	prioritize compare	Split six counters between three goals and see what has to wait.	동전 여섯 개를 세 목표에 나누고 뒤로 미룰 일을 골라요.
+EA237	space inventions	prioritize compare	Fund three of seven space missions, then see if a new clue changes your picks.	우주 임무 일곱 개 중 셋을 고르고 새 단서가 나오면 다시 저울질해요.
+EA238	community transport	design observe	Design a safer street and trace the route as a driver and a walker.	안전한 길을 그려 운전자와 보행자가 되어 따라가요.
+EA239	art community	perspective compare	Give a painting's buyer, maker and visitor a turn to say what should happen to it.	그림을 산 사람과 그린 사람, 보러 온 사람이 되어 그림의 앞날을 얘기해요.
+EA240	space community	perspective revise	Decide who gets to name a comet after several people spot it.	혜성을 본 세 사람의 역할을 바꿔 보며 이름을 지을 사람을 골라요.
+EA241	community math	compare design	Divide twelve coins among the people who helped find the treasure.	보물을 찾는 데 도운 사람들에게 동전 열두 개를 나눠요.
+EA242	animals nature	infer compare	Take away one person's contribution and see whether the fox was still discovered.	한 사람이 한 일을 빼 보면 누가 여우를 발견했다고 할 수 있을지 살펴요.
+EA243	food inventions	perspective design	Negotiate an agreement between the inventor and the shop owner.	발명가와 가게 주인이 함께 받아들일 약속을 만들어요.
+EA244	food community	compare prioritize	Pitch two pizza shops and give both owners the same deciding question.	피자 가게 두 곳을 소개하고 두 주인에게 똑같이 물을 질문을 정해요.
+EA245	space community	design prioritize	Try out a test for who should lead the crew to Mars.	화성 탐사 팀장을 고르는 시험 문제를 만들어 봐요.
+EA246	community school	perspective compare	Tell the voters and the rule keepers what you would do about the winner.	당선자와 나이 규칙을 두고 유권자에게 뭐라고 말할지 정해요.
+EA247	animals history	design prioritize	Choose a home for a fossil and work out who can visit and study it.	화석을 어디에 두면 누가 보고 연구할 수 있을지 정해요.
+EA248	inventions transport	design experiment	Pick a part of a flying bike to improve and decide how to test the change.	날아다니는 자전거에서 고칠 부분과 시험할 방법을 골라요.
+EA249	space language	design perspective	Write a reply you would feel comfortable sending to an unknown listener.	아직 모르는 우주 상대에게 보낼 답장을 만들어요.
+EA250	transport community	perspective design	Draw a flight path and try to make it work for people living underneath.	비행 경로를 그리고 아래 사는 사람들 생각도 반영해요.
+EA251	animals environment	design predict	Move animals across a border and leave room for a neighbor's new trees.	국경을 넘는 동물과 이웃의 어린 나무를 함께 지킬 길을 찾아요.
+EA252	environment water	infer experiment	Trace what could have hurt a lake and pick the first clue to check.	호수에 문제가 생긴 이유를 따라가고 먼저 확인할 단서를 골라요.
+EA253	environment water	infer interpret	Write a lakeside sign that gives credit for a less visible contribution.	되살아난 호숫가 안내판에 잘 보이지 않는 기여를 담아요.
+EA254	food everyday community	perspective design	Negotiate a Halloween deal among the child, the shopkeeper and the town.	아이와 가게 주인, 마을이 함께 받아들일 핼러윈 약속을 정해요.
+EA255	weather water technology	design compare	Try a payment rule for rain on two towns under one cloud.	구름 하나 아래 있는 두 마을에 비 오는 날의 요금 규칙을 적용해요.
+EA256	art community	prioritize observe	Set up three spots in a museum and decide what to watch as people visit.	미술관 전시 세 자리를 정하고 관람객의 어떤 반응을 볼지 골라요.
+EA257	nature environment	prioritize design	Deal with three requests for the last tree while keeping it alive.	마지막 나무를 살려 두면서 세 가지 부탁 중 무엇을 들어줄지 골라요.
+EA258	community school	perspective prioritize	Try a plan for an old school from the seats of a student, a teacher and a neighbor.	학생과 교사, 이웃이 되어 오래된 학교의 다음 쓰임을 정해요.
+EA259	language everyday	perspective experiment	Ask a toy for one of its pens and try giving a reason it might care about.	장난감에게 펜 하나를 부탁하고 이유를 바꾸면 답이 달라질지 봐요.
+EA260	food math	compare perspective	Split a paper pizza and let each guest weigh in on the shares.	종이 피자를 나누고 손님마다 자기 몫에 대해 이야기해요.
+EA261	animals environment	design compare	Lay out a plan for the sheep, then try it with two neighbors' priorities.	양을 지킬 계획을 만들고 생각이 다른 두 이웃과 따져요.
+EA262	community water	design experiment	Try the same water rule with three households that have different budgets.	같은 물값 규칙을 형편이 다른 세 집에 적용해요.
+EA263	games community	design compare	Invent a game shortcut and decide when you would play without it.	게임 지름길을 만들고 언제 그 길을 쓰지 않을지 정해요.
+EA264	sports school	perspective design	Choose what to promise a teammate who might miss the competition.	대회에 못 나갈 수도 있는 팀원에게 지킬 수 있는 약속을 정해요.
+EA265	stories animals transport	perspective revise	Let the pigeon try a new argument on the person looking after the bus.	비둘기가 되어 버스를 지키는 사람에게 새 이유를 대 봐요.

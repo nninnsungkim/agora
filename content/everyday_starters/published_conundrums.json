@@ -1,1 +1,1084 @@
-{"collections": {}, "items": []}
+{
+  "collections": {
+    "astra": {
+      "publisher": "Astra Nova × ClassDojo",
+      "rights": "permission"
+    },
+    "philosophy": {
+      "publisher": "The Philosophy Foundation",
+      "rights": "permission"
+    },
+    "quandary": {
+      "publisher": "Learning Games Network · Quandary",
+      "rights": "permission"
+    },
+    "olympiad": {
+      "publisher": "Ethics Olympiad · Junior School",
+      "rights": "permission"
+    },
+    "prindle": {
+      "publisher": "The Prindle Institute for Ethics",
+      "rights": "permission"
+    },
+    "cc": {
+      "publisher": "The Prindle Institute for Ethics · Teaching Children Philosophy",
+      "rights": "CC BY 4.0",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "items": [
+    {
+      "id": "EA231",
+      "key": "conundrum",
+      "interest": "community",
+      "min_age": 8,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Conundrum Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-conundrum-conundrum/",
+      "minutes": 12,
+      "en": {
+        "title": "Who should lead when nobody knows the answer?",
+        "opening": "Your town has a week to decide what to do with a park that keeps flooding. Nobody agrees on a fix. You get to choose who leads. What would you look for?",
+        "follow_up": "The person with the best idea refuses to listen. The best listener has no idea how to fix the park. Who would you pick now?",
+        "activity": "Give two people different jobs. What does each person get to decide?",
+        "kid_opening": "The park keeps flooding, and the town can’t agree on a fix. You get to choose who leads. What would you look for?"
+      },
+      "ko": {
+        "title": "답을 아는 사람이 없을 때 누가 앞장설까?",
+        "opening": "공원이 자꾸 물에 잠겨. 마을에서는 일주일 안에 대책을 정해야 하는데 의견이 다 달라. 네가 책임자를 고른다면 어떤 사람을 찾을래?",
+        "follow_up": "가장 좋은 방법을 낸 사람은 남의 말을 안 듣고, 가장 잘 들어주는 사람은 해결책을 몰라. 그래도 같은 사람을 고를래?",
+        "activity": "두 사람에게 서로 다른 일을 맡겨 보자. 각자 어디까지 결정하게 할래?",
+        "kid_opening": "공원이 자꾸 물에 잠겨. 마을에서는 일주일 안에 대책을 정해야 하는데 의견이 다 달라. 네가 책임자를 고른다면 어떤 사람을 찾을래?"
+      }
+    },
+    {
+      "id": "EA232",
+      "key": "arctic",
+      "interest": "nature",
+      "min_age": 9,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Arctic Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-arctic-conundrum/",
+      "minutes": 18,
+      "en": {
+        "title": "Every block costs another",
+        "opening": "There’s a material called Anova in the Arctic. Every time a team digs out one block, another block is destroyed. You’re in charge of the teams. What do you tell them to do?",
+        "follow_up": "Suppose one block could fix the heating system for a whole town. How many blocks, if any, would you let people take?",
+        "activity": "Set out eight paper blocks. For every block you take, cross out another. Pick the jobs you’d spend the rescued blocks on.",
+        "kid_opening": "Every time you dig up one block of Anova, another block disappears. You run the digging teams. What do you tell them?"
+      },
+      "ko": {
+        "title": "하나를 캐면 하나가 사라져",
+        "opening": "북극에 아노바라는 물질이 있어. 한 덩이를 캐낼 때마다 다른 한 덩이가 사라져. 채굴팀을 맡은 너라면 어떻게 할래?",
+        "follow_up": "한 덩이로 마을 전체의 난방을 고칠 수 있대. 그래도 캐지 않을래? 캔다면 몇 덩이까지 괜찮을까?",
+        "activity": "종이 조각 여덟 개를 놓자. 하나를 가져올 때마다 다른 하나에 줄을 긋고, 꺼낸 조각을 어디에 쓸지 정해 보자.",
+        "kid_opening": "북극에 아노바라는 물질이 있어. 한 덩이를 캐낼 때마다 다른 한 덩이가 사라져. 채굴팀을 맡은 너라면 어떻게 할래?"
+      }
+    },
+    {
+      "id": "EA233",
+      "key": "light",
+      "interest": "stories",
+      "min_age": 5,
+      "max_age": 8,
+      "collection": "astra",
+      "source_title": "The Light Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-light-conundrum/",
+      "minutes": 8,
+      "en": {
+        "title": "Will the monster go back to sleep?",
+        "opening": "An explorer turns on a flashlight and wakes a sleeping monster. The explorer switches it off. What do you think the monster does next?",
+        "follow_up": "With the light off, you hear one step. What could that sound mean? What would tell you which story is right?",
+        "activity": "Act out two different things the monster might do when the light goes out. Let the other person guess from the sound alone.",
+        "kid_opening": "An explorer’s flashlight wakes a sleeping monster. The explorer turns it off. What do you think the monster does next?"
+      },
+      "ko": {
+        "title": "괴물은 다시 잠들까?",
+        "opening": "탐험가가 손전등을 켰다가 잠든 괴물을 깨웠어. 얼른 손전등을 껐지. 괴물은 이제 뭘 할까?",
+        "follow_up": "불을 끄자 발소리가 딱 한 번 들려. 무슨 소리였을까? 어떻게 하면 네 짐작이 맞는지 알 수 있을까?",
+        "activity": "불이 꺼진 뒤 괴물이 할 만한 행동 두 가지를 소리로만 연기해 보자. 상대가 맞혀 보는 거야.",
+        "kid_opening": "탐험가가 손전등을 켰다가 잠든 괴물을 깨웠어. 얼른 손전등을 껐지. 괴물은 이제 뭘 할까?"
+      }
+    },
+    {
+      "id": "EA234",
+      "key": "ferry",
+      "interest": "inventions",
+      "min_age": 7,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Ferry Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-ferry-conundrum/",
+      "minutes": 14,
+      "en": {
+        "title": "Two towns, one crossing",
+        "opening": "Two towns sit on opposite sides of the water. It’s a nuisance getting from one to the other. Both towns ask you for a better crossing. What would you build or change?",
+        "follow_up": "One town usually needs the crossing in the morning and the other needs it after dark. Can one idea work for both?",
+        "activity": "Draw each town and a route across. Mark where people would have to wait or walk if they followed your plan.",
+        "kid_opening": "Two towns are across the water from each other, and crossing is a pain. They ask you for help. What would you change?"
+      },
+      "ko": {
+        "title": "물 건너 옆 마을로",
+        "opening": "물을 사이에 두고 마을이 두 개 있어. 오가는 길이 불편해서 두 마을이 너에게 더 좋은 방법을 부탁했어. 무엇을 만들거나 바꿀래?",
+        "follow_up": "한쪽 마을은 아침에 주로 건너고, 다른 쪽은 밤에 건넌대. 같은 방법이 두 마을에 다 통할까?",
+        "activity": "두 마을과 건너가는 길을 그려 보자. 네 방법대로라면 어디서 걷고, 어디서 기다려야 할지 표시해 봐.",
+        "kid_opening": "물을 사이에 두고 마을이 두 개 있어. 오가는 길이 불편해서 두 마을이 너에게 더 좋은 방법을 부탁했어. 무엇을 만들거나 바꿀래?"
+      }
+    },
+    {
+      "id": "EA235",
+      "key": "island",
+      "interest": "community",
+      "min_age": 8,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Island Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-island-conundrum/",
+      "minutes": 15,
+      "en": {
+        "title": "Who gets the new island?",
+        "opening": "A new island appears in the sea. Three countries nearby all have ideas about what to do with it. They’ve asked you to come up with a plan. What should happen to the island?",
+        "follow_up": "One country is closest, another has no safe harbor, and birds have started nesting there. What would your plan let each of them do?",
+        "activity": "Draw the island and give each country or group a place to make its case. Add a shared area if your plan needs one.",
+        "kid_opening": "A new island appears. Three nearby countries all want to use it differently. If you got to decide, what would you do?"
+      },
+      "ko": {
+        "title": "새 섬은 누구의 것일까?",
+        "opening": "바다에 새 섬이 생겼어. 가까이에 있는 세 나라가 그 섬을 어떻게 쓸지 서로 다른 생각을 갖고 있대. 네가 방법을 정한다면 어떻게 할래?",
+        "follow_up": "한 나라는 섬에서 가장 가깝고, 다른 나라에는 배를 안전하게 댈 곳이 없어. 섬에는 새들이 둥지를 틀었어. 네 계획에서 각자 뭘 할 수 있을까?",
+        "activity": "섬을 그리고, 세 나라와 새들에게 필요한 곳을 표시해 보자. 함께 쓰는 곳이 필요하면 그것도 그려 봐.",
+        "kid_opening": "바다에 새 섬이 생겼어. 가까이에 있는 세 나라가 그 섬을 어떻게 쓸지 서로 다른 생각을 갖고 있대. 네가 방법을 정한다면 어떻게 할래?"
+      }
+    },
+    {
+      "id": "EA236",
+      "key": "moonshot",
+      "interest": "community",
+      "min_age": 9,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Moonshot Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-moonshot-conundrum/",
+      "minutes": 18,
+      "en": {
+        "title": "A country bets on a few big ideas",
+        "opening": "Your country has decided to spend most of its extra money on a few big goals to make life better. It can’t pay for them all. Which goals would you choose first?",
+        "follow_up": "One idea helps a lot of people a little this year. Another could help fewer people much more, but it might take ten years. Which gets the money?",
+        "activity": "Write down three goals you actually care about. Split six counters between them and show what you would give up.",
+        "kid_opening": "Your country has money for a few big projects that might make life better. It can’t afford them all. Which would you choose?"
+      },
+      "ko": {
+        "title": "나라의 큰 계획을 골라 줘",
+        "opening": "사람들이 더 잘 살 수 있도록 나라가 여윳돈을 몇 가지 큰 계획에 쓰기로 했어. 전부 할 돈은 없어. 무엇부터 해 볼래?",
+        "follow_up": "올해 많은 사람에게 조금씩 도움이 되는 일이 있어. 다른 일은 더 적은 사람에게 큰 도움이 되지만 10년이 걸릴 수도 있대. 어디에 돈을 쓸래?",
+        "activity": "네가 중요하다고 생각하는 일 세 가지를 쓰고 종이 조각 여섯 개를 나눠 놓아 봐. 무엇을 미뤄야 할지도 골라 봐.",
+        "kid_opening": "사람들이 더 잘 살 수 있도록 나라가 여윳돈을 몇 가지 큰 계획에 쓰기로 했어. 전부 할 돈은 없어. 무엇부터 해 볼래?"
+      }
+    },
+    {
+      "id": "EA237",
+      "key": "nasa",
+      "interest": "space",
+      "min_age": 8,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Nasa Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-nasa-conundrum/",
+      "minutes": 18,
+      "en": {
+        "title": "Seven space missions, money for three",
+        "opening": "You run a space agency. There are seven proposed projects, but enough money for only three. What would you want to know before you chose?",
+        "follow_up": "One project might warn people about danger back on Earth. A very different one might find something nobody has ever seen. How would you decide between them?",
+        "activity": "Read the seven mission choices together. Put three coins or scraps of paper on the missions you would fund. Move one if the new clue changes your mind.",
+        "materials": [
+          "Three coins or scraps of paper (optional)"
+        ],
+        "finish": "Name your three missions and one thing you gave up. What news would make you swap one?",
+        "parent_briefing": {
+          "choices": [
+            "Asteroid watch — spot a space rock heading toward Earth early enough to plan.",
+            "Storm satellite — help forecasters see where a dangerous storm is going.",
+            "Moon ice rover — find out where ice is hidden and how hard it is to reach.",
+            "Moon greenhouse — see if plants can grow with a small supply of water.",
+            "Distant-world telescope — look for planets around other stars.",
+            "Moon relay — carry messages from robots on the far side of the Moon.",
+            "Mars rock return — bring rocks back to Earth so several labs can study them."
+          ],
+          "responses": [
+            {
+              "said": "“Pick the three that save people.”",
+              "reply": "“Does a mission have to help right away to count? How long would you wait for a big benefit?”"
+            },
+            {
+              "said": "“Pick the three most exciting.”",
+              "reply": "“Which one would you keep if you had to explain the price to someone who won’t ever go to space?”"
+            }
+          ]
+        },
+        "background_facts": [
+          {
+            "id": "moon-ice-for-budget",
+            "title": "Ice can hide in permanent shadow",
+            "text": "Near the Moon’s poles, some craters stay cold enough to keep water ice. Scientists still need to find out how much is there and how it is spread.",
+            "publisher": "NASA",
+            "url": "https://www.nasa.gov/reference/moonbase-environment/"
+          },
+          {
+            "id": "moon-light-for-budget",
+            "title": "Light matters too",
+            "text": "Some areas near the lunar south pole stay sunlit for long stretches. Sunlight can power a spacecraft, while a nearby shadowed crater can hold ice.",
+            "publisher": "NASA",
+            "url": "https://www.nasa.gov/reference/moonbase-environment/"
+          },
+          {
+            "id": "lcross-budget",
+            "title": "One mission found ice without bringing rocks home",
+            "text": "NASA’s LCROSS mission hit a lunar crater and studied the debris thrown into the air. The instruments found water ice in the material.",
+            "publisher": "NASA",
+            "url": "https://science.nasa.gov/mission/lcross/"
+          }
+        ],
+        "kid_opening": "You run a space agency. There are seven proposed projects, but enough money for only three. What would you want to know before you chose?"
+      },
+      "ko": {
+        "title": "우주 임무, 셋만 고를 수 있다면?",
+        "opening": "네가 우주센터를 맡았다고 해 보자. 하고 싶은 임무는 일곱 개인데, 돈이 모자라서 세 개만 할 수 있어. 고르기 전에 뭘 알아보고 싶어?",
+        "follow_up": "하나는 지구로 다가오는 위험을 미리 알아내는 임무야. 다른 하나는 아무도 본 적 없는 걸 찾아내는 임무고. 둘 중 하나만 고를 수 있다면 뭘 따져 볼래?",
+        "activity": "임무 일곱 개를 같이 읽어 보세요. 고른 임무 세 개에 동전이나 종이 조각을 하나씩 놓으세요. 새 단서를 듣고 마음이 바뀌면 하나를 옮겨 보세요.",
+        "materials": [
+          "동전이나 종이 조각 세 개(선택)"
+        ],
+        "finish": "고른 임무 세 개와 포기한 임무 하나를 말해 보세요. 어떤 소식을 들으면 결정을 바꿀까요?",
+        "parent_briefing": {
+          "choices": [
+            "소행성 감시 — 지구로 향하는 소행성을 일찍 발견해 대비할 시간을 벌어요.",
+            "폭풍 관측 위성 — 위험한 폭풍이 어디로 가는지 예보하는 데 도움을 줘요.",
+            "달 얼음 탐사차 — 얼음이 어디에 있고 얼마나 접근하기 어려운지 알아봐요.",
+            "달 온실 — 물이 많지 않아도 식물을 기를 수 있는지 시험해요.",
+            "외계 행성 망원경 — 다른 별 주위를 도는 행성을 찾아요.",
+            "달 통신 중계기 — 달 뒷면의 로봇이 보내는 소식을 지구에 전해요.",
+            "화성 암석 가져오기 — 화성의 돌을 지구로 가져와 여러 연구실에서 살펴봐요."
+          ],
+          "responses": [
+            {
+              "said": "“사람을 구하는 것만 골라.”",
+              "reply": "“지금 당장 도움이 되는 것만 쳐줄까? 나중에 큰 도움이 된다면 얼마나 기다릴래?”"
+            },
+            {
+              "said": "“제일 재밌는 걸 골라.”",
+              "reply": "“우주에 갈 일이 없는 사람에게 이 돈을 왜 쓰는지 설명해야 한다면 뭐 하나는 꼭 남길래?”"
+            }
+          ]
+        },
+        "background_facts": [
+          {
+            "id": "moon-ice-for-budget",
+            "title": "햇빛이 안 드는 곳에 얼음이 있어요",
+            "text": "달의 극지방에는 아주 차가워 물의 얼음이 남아 있는 분화구가 있어요. 얼음이 얼마나 있는지, 어떻게 퍼져 있는지는 더 알아봐야 해요.",
+            "publisher": "NASA",
+            "url": "https://www.nasa.gov/reference/moonbase-environment/"
+          },
+          {
+            "id": "moon-light-for-budget",
+            "title": "햇빛이 오래 드는 곳도 있어요",
+            "text": "달 남극 근처에는 햇빛이 오랫동안 드는 곳이 있어요. 거기선 태양광을 전기로 쓸 수 있고, 가까운 그늘 속에는 얼음이 남아 있을 수 있어요.",
+            "publisher": "NASA",
+            "url": "https://www.nasa.gov/reference/moonbase-environment/"
+          },
+          {
+            "id": "lcross-budget",
+            "title": "돌을 가져오지 않고도 얼음을 찾았어요",
+            "text": "NASA는 LCROSS 탐사선으로 달의 분화구에 충돌을 일으켰어요. 튀어 오른 물질을 기기로 조사해 물의 얼음을 확인했어요.",
+            "publisher": "NASA",
+            "url": "https://science.nasa.gov/mission/lcross/"
+          }
+        ],
+        "kid_opening": "네가 우주센터를 맡았다고 해 보자. 하고 싶은 임무는 일곱 개인데, 돈이 모자라서 세 개만 할 수 있어. 고르기 전에 뭘 알아보고 싶어?"
+      }
+    },
+    {
+      "id": "EA238",
+      "key": "speed",
+      "interest": "community",
+      "min_age": 7,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Speed Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-speed-conundrum/",
+      "minutes": 12,
+      "en": {
+        "title": "The street cars speed down",
+        "opening": "Cars keep going too fast in Lakeville. People want the street to be safer. The city asks you to try one change. What do you choose?",
+        "follow_up": "Your change slows cars down. It also slows the bus children take to school. What would you keep, change, or undo?",
+        "activity": "Draw a short street. Mark where people cross and where drivers would notice your change. Walk a finger through both routes.",
+        "kid_opening": "Cars keep speeding down one street. The neighbors want it to be safer. You can try one change. What would you do?"
+      },
+      "ko": {
+        "title": "차들이 너무 빨리 달리는 길",
+        "opening": "레이크빌에서는 차들이 자꾸 너무 빨리 달려. 주민들은 길이 더 안전해졌으면 해. 시에서 한 가지부터 바꿔 보자고 하면 뭘 해 볼래?",
+        "follow_up": "네 방법 덕분에 차들이 느려졌어. 그런데 등굣길 버스도 늦어져. 그대로 둘 부분과 다시 바꿀 부분이 있을까?",
+        "activity": "짧은 길을 그리고, 사람이 건너는 곳과 운전자가 바뀐 걸 알아차릴 곳을 표시해. 손가락으로 두 길을 따라가 보자.",
+        "kid_opening": "레이크빌에서는 차들이 자꾸 너무 빨리 달려. 주민들은 길이 더 안전해졌으면 해. 시에서 한 가지부터 바꿔 보자고 하면 뭘 해 볼래?"
+      }
+    },
+    {
+      "id": "EA239",
+      "key": "masterpiece",
+      "interest": "stories",
+      "min_age": 7,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Masterpiece Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-masterpiece-conundrum/",
+      "minutes": 11,
+      "en": {
+        "title": "The painting someone wants to cut up",
+        "opening": "Someone buys a famous painting and starts talking about cutting it into pieces or sending it into space. It belongs to them now. Should they be free to do whatever they like with it?",
+        "follow_up": "What if the painting were the last thing its artist ever made? What if it were your own drawing? Which difference matters to you?",
+        "activity": "Use paper as the painting and take turns speaking as the buyer, the artist, and someone who loves seeing it.",
+        "kid_opening": "Someone buys a famous painting and wants to cut it up or send it into space. It’s theirs. Should they get to do that?"
+      },
+      "ko": {
+        "title": "그림을 샀으면 잘라도 될까?",
+        "opening": "어떤 사람이 유명한 그림을 샀어. 그걸 조각내거나 우주로 보내겠대. 이제 자기 그림이니까 그래도 될까?",
+        "follow_up": "화가가 마지막으로 그린 그림이면 어때? 네가 직접 그린 그림이었다면 생각이 달라질까?",
+        "activity": "종이 한 장을 그림이라고 하자. 산 사람, 그린 사람, 그 그림을 좋아하는 사람을 번갈아 맡아서 한마디씩 해 보자.",
+        "kid_opening": "어떤 사람이 유명한 그림을 샀어. 그걸 조각내거나 우주로 보내겠대. 이제 자기 그림이니까 그래도 될까?"
+      }
+    },
+    {
+      "id": "EA240",
+      "key": "blue-comet",
+      "interest": "space",
+      "min_age": 6,
+      "max_age": 10,
+      "collection": "astra",
+      "source_title": "The Blue Comet Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-blue-comet-conundrum/",
+      "minutes": 8,
+      "en": {
+        "title": "Three people saw the comet",
+        "opening": "A scientist, a student, and an astronaut all spot the same blue comet. Only one of them gets to give it a name. Who would you choose, and why?",
+        "follow_up": "The first person saw a blur and moved on. Someone else worked out it was a comet. Does the person who saw it first still get the name?",
+        "activity": "Take turns giving each person a different part in the discovery. See if any change makes you switch who gets to name it.",
+        "kid_opening": "A scientist, a student, and an astronaut spot the same blue comet. Only one gets to name it. Who should it be?"
+      },
+      "ko": {
+        "title": "파란 혜성의 이름은 누가 지을까?",
+        "opening": "과학자, 학생, 우주비행사가 모두 같은 파란 혜성을 봤어. 이름을 지을 수 있는 사람은 한 명이야. 누구에게 맡길래?",
+        "follow_up": "제일 먼저 본 사람은 뭔가 흐릿한 게 있다고만 생각했어. 다른 사람이 그게 혜성이라는 걸 알아냈대. 그래도 처음 본 사람이 이름을 지을까?",
+        "activity": "세 사람이 발견에 어떤 일을 했는지 하나씩 바꿔 보자. 어느 순간 이름을 맡기고 싶은 사람이 바뀌는지 얘기해 봐.",
+        "kid_opening": "과학자, 학생, 우주비행사가 모두 같은 파란 혜성을 봤어. 이름을 지을 수 있는 사람은 한 명이야. 누구에게 맡길래?"
+      }
+    },
+    {
+      "id": "EA241",
+      "key": "treasure",
+      "interest": "teams",
+      "min_age": 7,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Treasure Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-treasure-conundrum/",
+      "minutes": 14,
+      "en": {
+        "title": "Who earned the biggest share?",
+        "opening": "A group finds an old treasure. They never would have found it without a map somebody managed to translate. Who should get the biggest share? Could the shares all be the same?",
+        "follow_up": "The person who translated the map stayed home. The people digging nearly gave up. Would you pay for effort, for the crucial idea, or something else?",
+        "activity": "Lay out twelve paper coins and divide them between the people you think helped. Explain one share the others might object to.",
+        "kid_opening": "A group found treasure thanks to a map one person could read. How would you share the treasure?"
+      },
+      "ko": {
+        "title": "보물은 누구 몫일까?",
+        "opening": "여러 사람이 오래된 보물을 찾았어. 한 사람이 지도를 번역해 주지 않았다면 못 찾았을 거야. 누가 가장 많이 가져가야 할까? 똑같이 나눠도 될까?",
+        "follow_up": "번역한 사람은 집에 있었고, 땅을 판 사람들은 거의 포기할 뻔했어. 애쓴 만큼 줄까, 꼭 필요한 일을 한 만큼 줄까, 다른 기준이 있을까?",
+        "activity": "종이 동전 열두 개를 놓고 보물을 찾는 데 도움을 준 사람들에게 나눠 줘 봐. 누군가 섭섭해한다면 어떻게 설명해 줄래?",
+        "kid_opening": "여러 사람이 오래된 보물을 찾았어. 한 사람이 지도를 번역해 주지 않았다면 못 찾았을 거야. 누가 가장 많이 가져가야 할까? 똑같이 나눠도 될까?"
+      }
+    },
+    {
+      "id": "EA242",
+      "key": "fox",
+      "interest": "animals",
+      "min_age": 6,
+      "max_age": 10,
+      "collection": "astra",
+      "source_title": "The Fox Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-fox-conundrum/",
+      "minutes": 10,
+      "en": {
+        "title": "Who discovered the fox?",
+        "opening": "People find a kind of fox nobody has officially described before. Several people help make the discovery. What would somebody have to do to deserve credit for finding it?",
+        "follow_up": "One person noticed the tracks. One got a clear picture. Someone else showed how this fox was different. Who would you put on the sign at the museum?",
+        "activity": "Put those three jobs on slips of paper. Take away one slip at a time and see whether the story still counts as a discovery.",
+        "kid_opening": "Several people helped discover a kind of fox nobody had written about before. What would you have to do to say you discovered it?"
+      },
+      "ko": {
+        "title": "새로운 여우를 발견한 사람은?",
+        "opening": "아직 기록된 적 없는 종류의 여우를 찾았어. 여러 사람이 힘을 보탰는데, 어떤 일을 해야 ‘내가 발견했다’고 말할 수 있을까?",
+        "follow_up": "한 사람은 발자국을 봤고, 한 사람은 사진을 찍었어. 또 한 사람은 다른 여우와 뭐가 다른지 알아냈지. 박물관 표지판에 누구 이름을 쓸래?",
+        "activity": "종이 세 장에 각자 한 일을 적어 보자. 하나씩 빼 보면서 그래도 발견했다고 할 수 있는지 생각해 봐.",
+        "kid_opening": "아직 기록된 적 없는 종류의 여우를 찾았어. 여러 사람이 힘을 보탰는데, 어떤 일을 해야 ‘내가 발견했다’고 말할 수 있을까?"
+      }
+    },
+    {
+      "id": "EA243",
+      "key": "chocolate",
+      "interest": "everyday",
+      "min_age": 7,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Chocolate Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-chocolate-conundrum/",
+      "minutes": 13,
+      "en": {
+        "title": "Who gets to use the secret ingredient?",
+        "opening": "A chocolate company is famous for one secret ingredient. The person who invented it wants to use it in her own recipe. Should she be allowed to?",
+        "follow_up": "Would your answer change if she invented it before taking the job? What if the company paid for all the experiments that made it work?",
+        "activity": "Pretend you’re the inventor and I’m the shop owner. Make an agreement that we might both be willing to sign.",
+        "kid_opening": "A secret ingredient made a chocolate company famous. Its inventor wants to use it in her own chocolate. Should she be allowed?"
+      },
+      "ko": {
+        "title": "비밀 재료를 만든 사람도 못 쓸까?",
+        "opening": "어느 초콜릿 가게는 비밀 재료 하나로 유명해졌어. 그 재료를 발명한 사람이 자기 초콜릿에도 넣고 싶대. 그래도 될까?",
+        "follow_up": "가게에서 일하기 전에 발명했다면 어때? 성공하기까지 든 실험비를 가게가 다 냈다면 생각이 달라질까?",
+        "activity": "한 사람은 발명가, 다른 사람은 가게 주인이 돼 보자. 두 사람이 받아들일 수 있는 약속을 만들어 봐.",
+        "kid_opening": "어느 초콜릿 가게는 비밀 재료 하나로 유명해졌어. 그 재료를 발명한 사람이 자기 초콜릿에도 넣고 싶대. 그래도 될까?"
+      }
+    },
+    {
+      "id": "EA244",
+      "key": "pizza",
+      "interest": "everyday",
+      "min_age": 5,
+      "max_age": 9,
+      "collection": "astra",
+      "source_title": "The Pizza Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-pizza-conundrum/",
+      "minutes": 8,
+      "en": {
+        "title": "The town has room for one pizza shop",
+        "opening": "Two pizza shops want to open in your town. There’s only one empty shop. The town asks you to choose who gets it. How would you decide?",
+        "follow_up": "People like the first shop’s pizza more, but more families can afford the second shop. Which should get the space?",
+        "activity": "Make up a short pitch for each shop. Then write or say one question you would ask both owners before deciding.",
+        "kid_opening": "Two pizza shops want to open, but there’s only one empty store. You get to choose. What would help you decide?"
+      },
+      "ko": {
+        "title": "피자 가게 두 곳, 빈 가게 한 칸",
+        "opening": "마을에 피자 가게 두 곳이 들어오고 싶어 하는데 빈 가게는 한 칸뿐이야. 마을에서 너한테 골라 달래. 무엇을 보고 결정할래?",
+        "follow_up": "첫 가게 피자가 더 맛있다는 사람이 많아. 두 번째 가게는 더 많은 가족이 사 먹을 수 있을 만큼 싸대. 어느 가게에 자리를 줄래?",
+        "activity": "두 가게 주인이 되어 자기 가게를 짧게 소개해 봐. 결정하기 전에 두 주인에게 똑같이 물어볼 질문 하나를 골라 보자.",
+        "kid_opening": "마을에 피자 가게 두 곳이 들어오고 싶어 하는데 빈 가게는 한 칸뿐이야. 마을에서 너한테 골라 달래. 무엇을 보고 결정할래?"
+      }
+    },
+    {
+      "id": "EA245",
+      "key": "martian",
+      "interest": "space",
+      "min_age": 7,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Martian Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-martian-conundrum/",
+      "minutes": 15,
+      "en": {
+        "title": "Who should lead the first trip to Mars?",
+        "opening": "Five astronauts have been chosen for the first mission to Mars. They need a leader. If you could talk with each astronaut for a minute, what would you ask before you chose?",
+        "follow_up": "The person who’s best at fixing things panics when the team argues. The person who settles arguments has never been to space. How would you divide the jobs?",
+        "activity": "Invent three short problems the crew might face. Which one would you use to find out who should lead?",
+        "kid_opening": "Five astronauts are going to Mars. One needs to lead. You get a minute with each one. What would you ask?"
+      },
+      "ko": {
+        "title": "화성에 처음 가는 팀, 대장은 누구?",
+        "opening": "화성에 처음 갈 우주비행사 다섯 명이 뽑혔어. 그중 한 명이 대장이 돼야 해. 한 사람하고 딱 1분씩 말할 수 있다면 뭘 물어보고 정할래?",
+        "follow_up": "기계를 제일 잘 고치는 사람은 다툼이 나면 당황해. 다툼을 잘 푸는 사람은 우주에 가 본 적이 없어. 일을 어떻게 나눌래?",
+        "activity": "우주비행사들이 겪을 만한 문제를 세 가지 만들어 봐. 누가 대장을 맡으면 좋을지 알아보려면 어느 문제를 줘 볼래?",
+        "kid_opening": "화성에 처음 갈 우주비행사 다섯 명이 뽑혔어. 그중 한 명이 대장이 돼야 해. 한 사람하고 딱 1분씩 말할 수 있다면 뭘 물어보고 정할래?"
+      }
+    },
+    {
+      "id": "EA246",
+      "key": "presidential",
+      "interest": "community",
+      "min_age": 9,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Presidential Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-presidential-conundrum/",
+      "minutes": 12,
+      "en": {
+        "title": "The voters picked someone too young",
+        "opening": "More people vote for Nova Sweet than for anyone else. But she’s younger than the rules say a president can be. The country asks what should happen next. What do you tell them?",
+        "follow_up": "Suppose the age rule was clearly printed before the vote. Would your answer change if most voters had never seen it?",
+        "activity": "Try saying what you’d tell a person who voted for Nova and what you’d tell a person who followed the age rule.",
+        "kid_opening": "Nova got the most votes, but she’s younger than the rules say a president can be. What should happen now?"
+      },
+      "ko": {
+        "title": "투표에서 이겼는데 대통령이 될 수 없대",
+        "opening": "노바 스위트가 가장 많은 표를 받았어. 그런데 대통령이 되려면 정해진 나이가 있는데 노바는 그보다 어려. 이제 나라에서는 어떻게 해야 할까?",
+        "follow_up": "투표하기 전부터 나이 규칙은 적혀 있었어. 그런데 대부분의 유권자가 그걸 못 봤다면 생각이 달라질까?",
+        "activity": "노바에게 표를 준 사람, 나이 규칙을 지킨 사람에게 각각 네 결정을 어떻게 설명할지 말해 봐.",
+        "kid_opening": "노바 스위트가 가장 많은 표를 받았어. 그런데 대통령이 되려면 정해진 나이가 있는데 노바는 그보다 어려. 이제 나라에서는 어떻게 해야 할까?"
+      }
+    },
+    {
+      "id": "EA247",
+      "key": "dinosaur",
+      "interest": "animals",
+      "min_age": 6,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Dinosaur Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-dinosaur-conundrum/",
+      "minutes": 14,
+      "en": {
+        "title": "One dinosaur skeleton, lots of plans",
+        "opening": "Fossil hunters find the skeleton of a dinosaur nobody has seen before. They get to decide where it goes. If you were there when they uncovered it, what would you want them to do with it?",
+        "follow_up": "The museum nearby is free but has little room to study it. A faraway lab can study it for years, but you’d never get to see it. Could you make a better deal?",
+        "activity": "Draw a label for where you would put the skeleton. Write or say who gets to see it and who gets to study it.",
+        "finish": "Say where the real bones go, who gets to study them, and how other people can see them. Would your answer change if the bones were too fragile to travel?",
+        "parent_briefing": {
+          "choices": [
+            "Nearby museum — anyone can see it for free. It has little room for research.",
+            "Faraway research lab — scientists can study it for years. The public cannot visit.",
+            "Public auction — sell the fossil and let the buyer decide what to do next."
+          ],
+          "responses": [
+            {
+              "said": "“Put it in a museum so everyone can see it.”",
+              "reply": "“If the bones can’t travel safely, what would you want people to learn about them?”"
+            },
+            {
+              "said": "“Sell it. The people who found it deserve the money.”",
+              "reply": "“Would you ask the buyer to promise anything about who gets to study or see it?”"
+            }
+          ]
+        },
+        "background_facts": [
+          {
+            "id": "fossil-prep",
+            "title": "Preparing a fossil takes work",
+            "text": "At the Smithsonian, fossil preparators remove rock, repair and document bones, and help protect them for later study.",
+            "publisher": "Smithsonian",
+            "url": "https://naturalhistory.si.edu/exhibits/david-h-koch-hall-fossils-deep-time/fossilab"
+          },
+          {
+            "id": "fossil-casts",
+            "title": "A museum can display a replica",
+            "text": "Some originals are too fragile for display. The Smithsonian sometimes exhibits a precise copy and keeps the actual fossil under more controlled conditions.",
+            "publisher": "Smithsonian",
+            "url": "https://naturalhistory.si.edu/exhibits/david-h-koch-hall-fossils-deep-time/fossilab"
+          },
+          {
+            "id": "apex-auction",
+            "title": "An auctioned fossil went on public display",
+            "text": "The Stegosaurus known as Apex was bought at auction in 2024. Its owner lent it to the American Museum of Natural History for display and study.",
+            "publisher": "AMNH",
+            "url": "https://www.amnh.org/content/download/426972/6193210/file/apex-stegosaurus---amnh-press-release.pdf"
+          }
+        ],
+        "kid_opening": "People find the bones of a dinosaur nobody has seen before. They get to choose where it goes. Where would you put it?"
+      },
+      "ko": {
+        "title": "새로 발견한 공룡 화석, 어디에 둘까?",
+        "opening": "지금껏 알려진 적 없는 공룡의 뼈를 발굴했어. 어디에 둘지는 발견한 사람들이 정할 수 있대. 네가 그 자리에 있었다면 어디에 두자고 할래?",
+        "follow_up": "가까운 박물관은 무료지만 연구할 공간이 작아. 멀리 있는 연구소는 몇 년 동안 연구할 수 있는데 너는 보러 갈 수 없어. 더 좋은 방법이 있을까?",
+        "activity": "공룡 뼈를 두고 싶은 곳의 안내판을 만들어 보자. 누가 볼 수 있고 누가 연구할 수 있는지도 알려 줘.",
+        "finish": "진짜 뼈는 어디에 두고, 누가 연구하고, 다른 사람들은 어떻게 볼지 정해 보세요. 뼈가 너무 약해서 옮길 수 없다면 생각이 달라질까요?",
+        "parent_briefing": {
+          "choices": [
+            "가까운 박물관 — 누구나 무료로 볼 수 있지만 연구 공간이 부족해요.",
+            "멀리 있는 연구소 — 과학자가 몇 년 동안 연구할 수 있지만 일반인은 들어올 수 없어요.",
+            "공개 경매 — 화석을 팔고, 그다음에 어떻게 할지는 산 사람이 정해요."
+          ],
+          "responses": [
+            {
+              "said": "“박물관에 두면 누구나 볼 수 있잖아.”",
+              "reply": "“뼈를 안전하게 옮길 수 없다면, 사람들이 그 뼈에 대해 뭘 알았으면 좋겠어?”"
+            },
+            {
+              "said": "“찾은 사람들이 팔아서 돈을 받아야지.”",
+              "reply": "“산 사람에게 누가 보고 연구할 수 있는지 약속을 받아 두고 싶어?”"
+            }
+          ]
+        },
+        "background_facts": [
+          {
+            "id": "fossil-prep",
+            "title": "화석을 연구하려면 손질이 필요해요",
+            "text": "스미스소니언에서는 전문가가 뼈에 붙은 돌을 떼고, 부서진 부분을 손보고, 사진과 기록을 남겨 다음 연구에 쓸 수 있게 해요.",
+            "publisher": "Smithsonian",
+            "url": "https://naturalhistory.si.edu/exhibits/david-h-koch-hall-fossils-deep-time/fossilab"
+          },
+          {
+            "id": "fossil-casts",
+            "title": "진짜 화석 대신 복제품을 전시하기도 해요",
+            "text": "화석이 너무 약하면 원본은 온도나 습도를 조절할 수 있는 곳에 보관하고, 전시장에는 정교하게 만든 복제품을 놓기도 해요.",
+            "publisher": "Smithsonian",
+            "url": "https://naturalhistory.si.edu/exhibits/david-h-koch-hall-fossils-deep-time/fossilab"
+          },
+          {
+            "id": "apex-auction",
+            "title": "경매로 팔린 스테고사우루스도 박물관에 왔어요",
+            "text": "‘에이펙스’로 불리는 스테고사우루스 화석은 2024년에 경매로 팔렸어요. 산 사람이 전시와 연구를 위해 미국 자연사박물관에 빌려줬어요.",
+            "publisher": "AMNH",
+            "url": "https://www.amnh.org/content/download/426972/6193210/file/apex-stegosaurus---amnh-press-release.pdf"
+          }
+        ],
+        "kid_opening": "지금껏 알려진 적 없는 공룡의 뼈를 발굴했어. 어디에 둘지는 발견한 사람들이 정할 수 있대. 네가 그 자리에 있었다면 어디에 두자고 할래?"
+      }
+    },
+    {
+      "id": "EA248",
+      "key": "flying-bike",
+      "interest": "inventions",
+      "min_age": 7,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Flying Bike Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-flying-bike-conundrum/",
+      "minutes": 13,
+      "en": {
+        "title": "The flying bike has one spare budget",
+        "opening": "A company makes bikes that fly. Competitors are catching up, and the company can afford to grow only one team. Which kind of team would you make bigger first?",
+        "follow_up": "People love the idea but won’t get on unless landing feels safe. Does that change what you’d spend the money on?",
+        "activity": "Draw the moment a rider takes off, flies, or lands. Mark the part you’d ask your new team to improve and how you’d tell if they did.",
+        "kid_opening": "Your company makes flying bikes. Other companies are catching up, and you can only hire for one team. What should that team work on?"
+      },
+      "ko": {
+        "title": "날아다니는 자전거, 어느 팀을 키울까?",
+        "opening": "자전거가 날아다니는 세상이야. 다른 회사들이 바짝 따라왔는데 우리 회사는 한 팀에만 사람을 더 뽑을 수 있어. 무슨 일을 하는 팀을 키울래?",
+        "follow_up": "사람들이 자전거는 멋지다고 하는데 착륙이 무섭다고 타지는 않아. 그래도 같은 팀에 돈을 쓸래?",
+        "activity": "뜰 때, 날 때, 내릴 때 중 하나를 그려 봐. 어디를 고쳐 달라고 부탁하고, 좋아졌는지는 어떻게 알아볼까?",
+        "kid_opening": "자전거가 날아다니는 세상이야. 다른 회사들이 바짝 따라왔는데 우리 회사는 한 팀에만 사람을 더 뽑을 수 있어. 무슨 일을 하는 팀을 키울래?"
+      }
+    },
+    {
+      "id": "EA249",
+      "key": "alien",
+      "interest": "space",
+      "min_age": 7,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Alien Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-alien-conundrum/",
+      "minutes": 14,
+      "en": {
+        "title": "Should we answer the aliens?",
+        "opening": "An astronomer receives a message from another world. A reply would take years to reach whoever sent it. Would you send one? If you would, what would you tell them?",
+        "follow_up": "The message came so long ago that the people who sent it might never hear your answer. Does that change what you send, or whether you send anything?",
+        "activity": "Make two little replies, one for a friendly unknown listener and one you’d be comfortable sending to anybody. Which would you actually send?",
+        "kid_opening": "A message arrives from another planet. If you reply, it’ll take years to get there. Would you send anything? What would you say?"
+      },
+      "ko": {
+        "title": "외계에서 온 말에 답장을 보낼까?",
+        "opening": "천문학자가 먼 행성에서 온 메시지를 받았어. 답장을 보내도 도착하는 데 몇 년이 걸린대. 넌 보낼래? 보낸다면 무슨 말을 넣을래?",
+        "follow_up": "워낙 오래전에 보낸 메시지라 처음 보낸 상대는 우리 답장을 못 들을 수도 있어. 그래도 보낼까? 내용은 달라질까?",
+        "activity": "우리에게 호의적인 상대에게 할 말과 누가 들어도 괜찮을 말을 짧게 만들어 봐. 실제로 하나만 보낸다면 뭘 고를래?",
+        "kid_opening": "천문학자가 먼 행성에서 온 메시지를 받았어. 답장을 보내도 도착하는 데 몇 년이 걸린대. 넌 보낼래? 보낸다면 무슨 말을 넣을래?"
+      }
+    },
+    {
+      "id": "EA250",
+      "key": "airport",
+      "interest": "community",
+      "min_age": 8,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Airport Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-airport-conundrum/",
+      "minutes": 16,
+      "en": {
+        "title": "Who gets to decide about the airport?",
+        "opening": "The airport wants to get bigger. Some people could get new jobs, and some will hear more planes over their houses. Who should get to make this decision?",
+        "follow_up": "Most of the people who’d get the jobs live far from where the planes fly. Should their vote count the same as a neighbor’s?",
+        "activity": "Draw a neighborhood and a flight path. Put one person’s reason on each side of a line, then look for a change both sides might live with.",
+        "kid_opening": "A bigger airport means new jobs and more noise over some homes. Who should get to decide if it expands?"
+      },
+      "ko": {
+        "title": "공항을 키울지 누가 정할까?",
+        "opening": "공항을 키우려고 해. 새로 일할 곳이 생기는 사람도 있고, 집에서 비행기 소리를 더 많이 듣게 될 사람도 있어. 누가 이 일을 결정해야 할까?",
+        "follow_up": "새 일자리를 얻을 사람들은 대부분 비행기가 지나가는 곳에서 멀리 살아. 가까이 사는 사람과 같은 만큼 의견을 반영할까?",
+        "activity": "동네와 비행기 길을 그려 보자. 서로 다른 쪽에 있는 사람 한 명씩의 이유를 말해 보고, 둘 다 받아들일 만한 변화가 있는지 찾아봐.",
+        "kid_opening": "공항을 키우려고 해. 새로 일할 곳이 생기는 사람도 있고, 집에서 비행기 소리를 더 많이 듣게 될 사람도 있어. 누가 이 일을 결정해야 할까?"
+      }
+    },
+    {
+      "id": "EA251",
+      "key": "neighbor",
+      "interest": "animals",
+      "min_age": 6,
+      "max_age": 10,
+      "collection": "astra",
+      "source_title": "The Neighbor Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-neighbor-conundrum/",
+      "minutes": 9,
+      "en": {
+        "title": "The animals don’t know there’s a border",
+        "opening": "A group of animals called Novaroos wanders into a new forest across the border. The two countries have to decide what to do. What would you try first?",
+        "follow_up": "People in the forest say the animals keep eating their young trees. Back across the border, there’s hardly any food for the animals. What would you change?",
+        "activity": "Draw the border and move a few paper animals around. Show where they could eat without wrecking somebody’s new trees.",
+        "kid_opening": "Some Novaroos wandered into a forest across the border. The two countries have to decide what to do. What would you try first?"
+      },
+      "ko": {
+        "title": "동물은 국경이 있는 줄 몰라",
+        "opening": "노바루라는 동물들이 국경을 넘어 옆 나라의 새 숲에 들어왔어. 두 나라가 어떻게 할지 정해야 한대. 네가 먼저 해 볼 일은 뭐야?",
+        "follow_up": "숲이 있는 쪽에선 동물이 어린 나무를 자꾸 먹는대. 국경 너머 원래 살던 곳엔 먹을 게 거의 없어. 어떻게 하면 좋을까?",
+        "activity": "국경을 그리고 종이 동물 몇 마리를 움직여 보자. 새로 심은 나무를 해치지 않으면서 먹이를 구할 곳을 만들 수 있을까?",
+        "kid_opening": "노바루라는 동물들이 국경을 넘어 옆 나라의 새 숲에 들어왔어. 두 나라가 어떻게 할지 정해야 한대. 네가 먼저 해 볼 일은 뭐야?"
+      }
+    },
+    {
+      "id": "EA252",
+      "key": "lake",
+      "interest": "nature",
+      "min_age": 8,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Lake Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-lake-conundrum/",
+      "minutes": 16,
+      "en": {
+        "title": "Nobody meant to ruin the lake",
+        "opening": "A town’s lake is dying after a lot of things people in town did. Each person can say they only changed one small thing. How would you figure out who is responsible?",
+        "follow_up": "One person knew their change could hurt the lake. Another did more damage but had no idea. Who is more responsible, and who should help fix it?",
+        "activity": "Draw arrows from three things the town might do to what they change in the lake. Mark where you would look for evidence first.",
+        "kid_opening": "A town’s lake is dying. Everyone says they only did one little thing. How would you figure out what happened and who should help?"
+      },
+      "ko": {
+        "title": "호수를 망치려는 사람은 없었어",
+        "opening": "마을 사람들이 한 일들이 겹쳐서 호수가 죽어 가고 있어. 다들 자기는 작은 일 하나만 했다고 해. 누구에게 책임이 있는지 어떻게 알아볼까?",
+        "follow_up": "한 사람은 자기 행동이 해로울 수 있다는 걸 알았어. 다른 사람은 더 큰 피해를 줬지만 몰랐어. 책임이 더 큰 사람과 고치는 일을 맡을 사람은 같을까?",
+        "activity": "마을에서 했을 법한 일 세 가지를 떠올리고 호수에 생긴 변화와 화살표로 연결해 봐. 어디서부터 단서를 찾아볼래?",
+        "kid_opening": "마을 사람들이 한 일들이 겹쳐서 호수가 죽어 가고 있어. 다들 자기는 작은 일 하나만 했다고 해. 누구에게 책임이 있는지 어떻게 알아볼까?"
+      }
+    },
+    {
+      "id": "EA253",
+      "key": "lake-returns",
+      "interest": "nature",
+      "min_age": 8,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Lake Returns Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-lake-returns-conundrum/",
+      "minutes": 15,
+      "en": {
+        "title": "The lake came back. Who gets the credit?",
+        "opening": "The town worked together and brought its lake back to life. Somebody wants to make a sign thanking the person who did the most. What would you put on the sign?",
+        "follow_up": "One person came up with the plan, but someone else cleared trash every weekend. Who helped most, and could your sign say something better than just one name?",
+        "activity": "Make a tiny sign for the lake. Include a contribution people might miss if they only saw the lake after it recovered.",
+        "kid_opening": "The whole town helped save its lake. Someone wants a sign thanking whoever did the most. What would you write on it?"
+      },
+      "ko": {
+        "title": "호수가 살아났어. 누구 덕분일까?",
+        "opening": "마을 사람들이 힘을 합쳐 호수를 살렸어. 누가 제일 큰 일을 했는지 감사 표지판을 세운대. 네가 만든다면 뭐라고 쓸래?",
+        "follow_up": "한 사람은 방법을 생각해 냈고, 다른 사람은 주말마다 쓰레기를 치웠어. 한 사람 이름만 적어야 할까?",
+        "activity": "호수에 세울 작은 표지판을 만들어 봐. 호수가 깨끗해진 뒤에 와 본 사람은 놓치기 쉬운 일도 하나 적어 보자.",
+        "kid_opening": "마을 사람들이 힘을 합쳐 호수를 살렸어. 누가 제일 큰 일을 했는지 감사 표지판을 세운대. 네가 만든다면 뭐라고 쓸래?"
+      }
+    },
+    {
+      "id": "EA254",
+      "key": "halloween",
+      "interest": "everyday",
+      "min_age": 6,
+      "max_age": 10,
+      "collection": "astra",
+      "source_title": "The Halloween Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-halloween-conundrum/",
+      "minutes": 10,
+      "en": {
+        "title": "One candy for the whole haunted town?",
+        "opening": "Two candy companies want to be the official candy of your haunted town. They’re offering a reward if the town chooses them. What would you ask before you picked one?",
+        "follow_up": "The biggest reward pays for a fun party. The catch is that kids could only get that company’s candy there. Do you still want the deal?",
+        "activity": "Take turns speaking for a child, a shopkeeper, and the town. Try making a Halloween deal all three would agree to.",
+        "kid_opening": "Two candy companies offer your haunted town a reward for picking their candy. What would you ask before you chose?"
+      },
+      "ko": {
+        "title": "유령 마을에서 사탕을 딱 하나만?",
+        "opening": "두 사탕 회사가 유령 마을의 공식 사탕으로 자기 사탕을 골라 달래. 골라 주면 마을에 선물도 준대. 고르기 전에 무엇을 물어볼래?",
+        "follow_up": "가장 큰 선물을 받으면 파티를 열 수 있어. 대신 파티에서는 그 회사 사탕만 나눠 줘야 한대. 그래도 할래?",
+        "activity": "아이, 가게 주인, 마을 사람 역할을 번갈아 맡아 보자. 세 사람 다 괜찮다고 할 만한 핼러윈 약속을 만들어 봐.",
+        "kid_opening": "두 사탕 회사가 유령 마을의 공식 사탕으로 자기 사탕을 골라 달래. 골라 주면 마을에 선물도 준대. 고르기 전에 무엇을 물어볼래?"
+      }
+    },
+    {
+      "id": "EA255",
+      "key": "weather",
+      "interest": "technology",
+      "min_age": 9,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Weather Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-weather-conundrum/",
+      "minutes": 15,
+      "en": {
+        "title": "Can a company sell rain?",
+        "opening": "In this story a company finds a way to make it rain. It wants people to pay for the rain it makes. Who, if anyone, should have to pay?",
+        "follow_up": "A farm pays for rain, but the rain falls on the next town too. Can your rule handle both places?",
+        "activity": "Sketch two towns and a moving rain cloud. Show where your payment rule works and where it gets tricky.",
+        "kid_opening": "A company can make rain, and it wants people to pay for it. Who, if anyone, should pay?"
+      },
+      "ko": {
+        "title": "비를 만들어 팔아도 될까?",
+        "opening": "이 이야기에서는 한 회사가 비를 내리게 하는 방법을 알아냈어. 그 비를 쓰는 사람에게 돈을 받고 싶대. 누가, 어떤 경우에 돈을 내야 할까?",
+        "follow_up": "농장이 돈을 냈는데 옆 마을에도 비가 내렸어. 네가 만든 규칙은 두 곳에 다 적용할 수 있을까?",
+        "activity": "마을 두 곳과 움직이는 비구름을 그려 보자. 네 규칙이 잘 통하는 곳과 애매해지는 곳을 찾아봐.",
+        "kid_opening": "이 이야기에서는 한 회사가 비를 내리게 하는 방법을 알아냈어. 그 비를 쓰는 사람에게 돈을 받고 싶대. 누가, 어떤 경우에 돈을 내야 할까?"
+      }
+    },
+    {
+      "id": "EA256",
+      "key": "art",
+      "interest": "stories",
+      "min_age": 7,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Art Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-art-conundrum/",
+      "minutes": 12,
+      "en": {
+        "title": "What goes in the new art museum?",
+        "opening": "Lakeville has a new museum, and it wants lots of people to come in the first year. You get to choose what goes in its first show. What would you put there?",
+        "follow_up": "Everyone wants to see the famous piece. There’s also a picture by a local kid that gets people talking after they leave. Which gets the best spot?",
+        "activity": "Sketch a room with three spots for art. Tell someone why you put one piece near the door and what you’d learn from watching where visitors stop.",
+        "kid_opening": "A new museum wants lots of visitors in its first year. You get to pick its first show. What would you put in it?"
+      },
+      "ko": {
+        "title": "새 미술관 첫 전시에 뭘 걸까?",
+        "opening": "레이크빌에 문을 연 미술관은 첫해에 사람이 많이 찾아오길 바라. 첫 전시에 놓을 작품을 네가 고를 수 있어. 뭘 보여주고 싶어?",
+        "follow_up": "다들 유명한 작품을 보러 오겠대. 그런데 동네 아이가 그린 그림은 집에 가서도 이야기하게 만든대. 제일 좋은 자리는 어느 쪽에 줄래?",
+        "activity": "작품 세 점을 둘 만한 전시실을 그려 봐. 어떤 작품을 입구에 둘지, 사람들이 어디에서 멈추면 뭘 알 수 있을지 이야기해 보자.",
+        "kid_opening": "레이크빌에 문을 연 미술관은 첫해에 사람이 많이 찾아오길 바라. 첫 전시에 놓을 작품을 네가 고를 수 있어. 뭘 보여주고 싶어?"
+      }
+    },
+    {
+      "id": "EA257",
+      "key": "tree",
+      "interest": "nature",
+      "min_age": 7,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Tree Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-tree-conundrum/",
+      "minutes": 11,
+      "en": {
+        "title": "Everybody wants a piece of the last tree",
+        "opening": "The very last Novango tree grows in a family’s yard. Now several people want a piece of it. If you were the family, what would you let people do?",
+        "follow_up": "One person wants a piece to study why the tree survived. Another wants a piece to remember it by. Would your rule treat those requests the same way?",
+        "activity": "Draw the tree and make three request slips someone might leave at the door. Decide which ones you’d accept and whether your answer can keep the tree growing.",
+        "kid_opening": "The last Novango tree grows in your yard. Now different people want a piece. What would you let them take or do?"
+      },
+      "ko": {
+        "title": "마지막 나무를 다들 조금씩 달래",
+        "opening": "세상에 하나 남은 노반고 나무가 어느 집 마당에 있어. 여러 사람이 와서 나무를 조금씩 달래. 네 집이라면 어디까지 허락할래?",
+        "follow_up": "한 사람은 나무가 살아남은 까닭을 연구하고 싶대. 다른 사람은 추억으로 조금 갖고 싶대. 둘 다 똑같이 대할래?",
+        "activity": "나무를 그리고 사람들이 문 앞에 놓고 갈 부탁 쪽지를 세 장 만들어 봐. 어떤 부탁을 들어줄지, 그래도 나무는 계속 자랄 수 있을지 생각해 보자.",
+        "kid_opening": "세상에 하나 남은 노반고 나무가 어느 집 마당에 있어. 여러 사람이 와서 나무를 조금씩 달래. 네 집이라면 어디까지 허락할래?"
+      }
+    },
+    {
+      "id": "EA258",
+      "key": "closing",
+      "interest": "community",
+      "min_age": 8,
+      "max_age": 11,
+      "collection": "astra",
+      "source_title": "The Closing Conundrum",
+      "source_url": "https://ideas.classdojo.com/i/the-closing-conundrum/",
+      "minutes": 14,
+      "en": {
+        "title": "What should happen to the old school?",
+        "opening": "People in town love their old school, but the building is starting to show its age. Some want to save it and some want to close it. Who gets a say, and what would you ask them first?",
+        "follow_up": "The children want to keep going there, but fixing the building could take years. What would you give the children a real say in today?",
+        "activity": "Let each person speak as a student, a teacher, or a neighbor. Make a short decision that deals with both next month and the long run.",
+        "kid_opening": "Your town loves its old school, but the building’s falling apart. Some want it fixed, others want it closed. Who should get a say?"
+      },
+      "ko": {
+        "title": "오래된 학교를 어떻게 할까?",
+        "opening": "사람들이 좋아하는 오래된 학교가 여기저기 낡았어. 고쳐서 쓰자는 사람도 있고 문을 닫자는 사람도 있대. 누가 결정에 참여해야 하고, 그 사람들에게 뭘 먼저 물어볼래?",
+        "follow_up": "아이들은 계속 여기 다니고 싶은데, 고치는 데 몇 년이 걸린대. 오늘 당장 아이들 의견을 들어서 정할 수 있는 일은 뭘까?",
+        "activity": "학생, 선생님, 동네 주민 역할로 한마디씩 해 보자. 당장 다음 달에 할 일과 앞으로 할 일을 나눠 정해 봐.",
+        "kid_opening": "사람들이 좋아하는 오래된 학교가 여기저기 낡았어. 고쳐서 쓰자는 사람도 있고 문을 닫자는 사람도 있대. 누가 결정에 참여해야 하고, 그 사람들에게 뭘 먼저 물어볼래?"
+      }
+    },
+    {
+      "id": "EA259",
+      "key": "magic-words",
+      "interest": "everyday",
+      "min_age": 4,
+      "max_age": 5,
+      "collection": "philosophy",
+      "source_title": "Magic words",
+      "source_url": "https://www.philosophy-foundation.org/enquiries/view/magic-words",
+      "minutes": 6,
+      "en": {
+        "title": "Can I have all your pens, please?",
+        "opening": "This bear has a pile of pens. Rabbit asks for one and says please. What do you think Bear will say? What would you say?",
+        "follow_up": "Rabbit asks for every pen this time, and says please again. Now pretend the pens belong to the school. Would you tell Bear something different?",
+        "activity": "Give a toy three pens. Take turns asking for a pen and saying yes or no as the toy. Try asking for a pen because you need one right now.",
+        "kid_opening": "Bear has a pile of pens. Rabbit says please and asks for one. What would Bear say? What would you say?"
+      },
+      "ko": {
+        "title": "부탁하면 펜을 다 줘야 할까?",
+        "opening": "여기 곰한테 펜이 잔뜩 있어. 토끼가 “펜 한 자루만 줄래?” 하고 얌전히 부탁했어. 곰은 뭐라고 할까? 너라면 뭐라고 할래?",
+        "follow_up": "이번엔 토끼가 펜을 전부 달라고 얌전히 부탁해. 자, 이제 이 펜들이 곰 게 아니라 학교 거라고 해 보자. 곰에게 뭐라고 말해 줄래?",
+        "activity": "인형한테 펜 세 자루를 줘 보자. 번갈아 펜을 달라고 해 보고, 인형이 돼서 대답해 봐. 지금 꼭 한 자루가 필요하다고도 말해 보자.",
+        "kid_opening": "여기 곰한테 펜이 잔뜩 있어. 토끼가 “펜 한 자루만 줄래?” 하고 얌전히 부탁했어. 곰은 뭐라고 할까? 너라면 뭐라고 할래?"
+      }
+    },
+    {
+      "id": "EA260",
+      "key": "fair-pizza",
+      "interest": "everyday",
+      "min_age": 5,
+      "max_age": 7,
+      "collection": "philosophy",
+      "source_title": "Is it fair?",
+      "source_url": "https://www.philosophy-foundation.org/enquiries/view/is-it-fair",
+      "minutes": 8,
+      "en": {
+        "title": "Would you cut the pizza again?",
+        "opening": "Bear and Penguin have one pizza for their picnic. Here it is. Can you show me how you’d split it between them?",
+        "follow_up": "Monkey turns up after you’ve cut the pizza. Would you cut it again? What if Penguin made the whole pizza before anyone else arrived?",
+        "activity": "Use a circle of paper as the pizza. Mark or cut the shares, move them around, and let each toy say what they think.",
+        "kid_opening": "Bear and Penguin have one pizza for their picnic. Here it is. Can you show me how you’d split it between them?"
+      },
+      "ko": {
+        "title": "피자를 다시 자를까?",
+        "opening": "곰과 펭귄이 소풍을 갔어. 여기 피자 한 판이 있네. 둘에게 어떻게 나눠 줄지 한번 보여 줄래?",
+        "follow_up": "피자를 다 잘랐는데 원숭이가 왔어. 다시 자를래? 펭귄이 혼자서 피자를 다 만들었다면 생각이 달라질까?",
+        "activity": "동그란 종이를 피자로 쓰자. 조각을 그리거나 잘라 옮기고, 동물들 역할로 각자 어떤지 말해 봐.",
+        "kid_opening": "곰과 펭귄이 소풍을 갔어. 여기 피자 한 판이 있네. 둘에게 어떻게 나눠 줄지 한번 보여 줄래?"
+      }
+    },
+    {
+      "id": "EA261",
+      "key": "lost-sheep",
+      "interest": "animals",
+      "min_age": 8,
+      "max_age": 11,
+      "collection": "quandary",
+      "source_title": "Lost Sheep",
+      "source_url": "https://quandarygame.org/faq",
+      "minutes": 13,
+      "en": {
+        "title": "The alien animal and the missing sheep",
+        "opening": "You’re in charge of a new settlement on the planet Braxos. A wild animal that lives there is attacking your sheep. The town counts on those sheep for food and clothing. What’s the first thing you’d do?",
+        "follow_up": "A settler tells you the wild animal might also help people fight a disease. What would you do differently now? What do you still need to find out?",
+        "activity": "On paper, put sheep, the wild animals, and houses where you think they should go. Test your plan with a neighbor who needs the sheep and a neighbor who wants to study the wild animals.",
+        "kid_opening": "Your new town on Braxos depends on sheep. A wild animal keeps attacking them. You’re in charge. What would you do first?"
+      },
+      "ko": {
+        "title": "외계 동물이 자꾸 양을 잡아 가",
+        "opening": "브랙소스 행성에 처음 마을을 세웠어. 네가 마을을 맡았는데 원래 그곳에 살던 동물이 자꾸 양을 공격해. 주민들은 양 덕분에 먹을 것과 옷을 얻어. 네가 제일 먼저 할 일은 뭐야?",
+        "follow_up": "주민 한 명이 그 야생 동물이 병을 치료하는 데 도움이 될 수도 있다고 해. 뭘 바꿀래? 아직 뭘 더 알아봐야 할까?",
+        "activity": "종이에 집, 양, 야생 동물이 있을 곳을 그려 봐. 양이 필요한 주민과 야생 동물을 연구하는 주민이 네 계획을 들으면 뭐라고 할까?",
+        "kid_opening": "브랙소스 행성의 마을은 양 덕분에 먹고살아. 그런데 야생동물이 자꾸 양을 공격해. 마을을 맡은 너라면 뭐부터 할래?"
+      }
+    },
+    {
+      "id": "EA262",
+      "key": "water-wars",
+      "interest": "community",
+      "min_age": 8,
+      "max_age": 11,
+      "collection": "quandary",
+      "source_title": "Water Wars",
+      "source_url": "https://quandarygame.org/faq",
+      "minutes": 18,
+      "en": {
+        "title": "The only other well costs money",
+        "opening": "The public well on planet Braxos seems to be polluted. The only other well belongs to one person, who wants people to pay to use it. You run the settlement. What would you do today?",
+        "follow_up": "Testing an alternative takes a week, and some families can only afford water for a day. What would you do about today’s water, and what might you change after the test?",
+        "activity": "Give three imaginary households different amounts of money. Try your water rule with all three and see who has to go without.",
+        "kid_opening": "The town well may be dirty. The only other well has clean water, but its owner wants people to pay. What would you do today?"
+      },
+      "ko": {
+        "title": "마실 물이 한 우물에만 있다면?",
+        "opening": "마을에서 함께 쓰는 우물의 물이 오염된 것 같아. 마실 수 있는 물은 옆집 우물에만 있는데, 주인이 물값을 받겠대. 네가 마을을 맡았다면 오늘 어떻게 할래?",
+        "follow_up": "다른 방법이 통하는지 확인하는 데 일주일이나 걸리는데, 하루치 물값만 낼 수 있는 집도 있어. 오늘은 어떻게 하고, 확인이 끝나면 뭘 바꿀래?",
+        "activity": "돈이 각각 다른 가상의 집 세 곳을 만들자. 네가 만든 규칙대로 물을 나눠 보고, 물을 못 얻는 집이 있는지 알아봐.",
+        "kid_opening": "마을에서 함께 쓰는 우물의 물이 오염된 것 같아. 마실 수 있는 물은 옆집 우물에만 있는데, 주인이 물값을 받겠대. 네가 마을을 맡았다면 오늘 어떻게 할래?"
+      }
+    },
+    {
+      "id": "EA263",
+      "key": "solo-game",
+      "interest": "games",
+      "min_age": 9,
+      "max_age": 11,
+      "collection": "olympiad",
+      "source_title": "Cheating in Single-Player Games",
+      "source_url": "https://ethicsolympiad.org/2025JuniorEthicsOlympiad/2025JuniorSchoolEthicsOlympiadCases.pdf#page=7",
+      "minutes": 11,
+      "en": {
+        "title": "Does it count if nobody else is playing?",
+        "opening": "You’ve been trying to beat the last level in a game, and a cheat would let you finish it right away. Nobody else is playing with you. Would you use it? What would make it okay or not okay?",
+        "follow_up": "Suppose the game already has an easy mode that does almost the same thing. Would you judge the two choices differently? Now what if you post your score for friends to beat?",
+        "activity": "Invent a shortcut for a game you know. Say when you’d happily use it and make up a situation where you’d want everyone to play without it.",
+        "kid_opening": "You can’t beat the last level. A cheat would finish it right now, and nobody else is playing. Would you use it?"
+      },
+      "ko": {
+        "title": "혼자 하는 게임에서도 반칙일까?",
+        "opening": "게임 마지막 판에서 자꾸 막혀. 치트를 쓰면 당장 끝낼 수 있는데 같이 하는 사람은 아무도 없어. 넌 쓸래? 어떤 경우에 괜찮고, 어떤 경우에 싫을까?",
+        "follow_up": "게임에 거의 똑같은 ‘쉬움 모드’가 있다면 그건 어때? 친구들이 네 점수를 보고 이겨 보려고 한다면 생각이 달라질까?",
+        "activity": "네가 아는 게임에 지름길 하나를 만들어 봐. 기꺼이 쓸 때와 모두가 그 지름길을 쓰지 않았으면 할 때를 만들어 보자.",
+        "kid_opening": "게임 마지막 판에서 자꾸 막혀. 치트를 쓰면 당장 끝낼 수 있는데 같이 하는 사람은 아무도 없어. 넌 쓸래? 어떤 경우에 괜찮고, 어떤 경우에 싫을까?"
+      }
+    },
+    {
+      "id": "EA264",
+      "key": "team-captain",
+      "interest": "teams",
+      "min_age": 10,
+      "max_age": 11,
+      "collection": "prindle",
+      "source_title": "The Team Captain",
+      "source_url": "https://www.prindleinstitute.org/wp-content/uploads/2025/02/MSEB-Case-Booklet-2025-.pdf#page=8",
+      "minutes": 12,
+      "en": {
+        "title": "Who gets to compete next week?",
+        "opening": "You captain a team with a math contest next week. Your friend Jordan has worked hard but still struggles with their part. An experienced teammate can take that spot. Jordan wants a chance to prove they’re ready. What do you do?",
+        "follow_up": "You have time for one short practice before you decide. What could you look for to give Jordan a fair chance and still do right by the team?",
+        "activity": "Act out the two-minute conversation you’d have with Jordan. Make one promise you can keep even if you end up choosing the other person.",
+        "kid_opening": "You captain a math team. Jordan practiced hard but still struggles. A stronger teammate could take their spot. The contest is next week. What now?"
+      },
+      "ko": {
+        "title": "다음 주 대회에 누가 나갈까?",
+        "opening": "다음 주에 수학 대회가 있어. 네가 주장이고, 친구 조던은 열심히 했지만 아직 맡은 부분이 어려워. 경험 많은 팀원이 대신할 수 있대. 조던은 자기가 할 수 있다는 걸 보여 주고 싶어 해. 넌 어떻게 할래?",
+        "follow_up": "결정하기 전 짧게 한 번 연습할 수 있어. 조던에게 기회를 주면서 팀에도 공평하려면 연습에서 뭘 확인해 볼래?",
+        "activity": "조던과 2분 동안 나눌 대화를 해 보자. 다른 팀원을 선택하게 되더라도 지킬 수 있는 약속 하나를 건네 봐.",
+        "kid_opening": "다음 주 수학 대회야. 조던은 열심히 연습했지만 아직 맡은 문제가 어려워. 더 잘하는 친구가 대신할 수 있대. 주장이라면 어떻게 할래?"
+      }
+    },
+    {
+      "id": "EA265",
+      "key": "pigeon",
+      "interest": "stories",
+      "min_age": 5,
+      "max_age": 8,
+      "collection": "cc",
+      "source_title": "Don’t Let the Pigeon Drive the Bus — discussion guide",
+      "source_url": "https://www.prindleinstitute.org/books/dont-let-the-pigeon-drive-the-bus/",
+      "minutes": 8,
+      "en": {
+        "title": "Could the pigeon talk you into it?",
+        "opening": "If you have the book, open it to the pigeon asking to drive. Or imagine the bus driver asked us to keep a pigeon out of the driver’s seat while they’re gone. The pigeon asks you for a turn. What would you say?",
+        "follow_up": "The pigeon says it’s a really good driver. Is there anything it could show you that would make you believe it? Would believing it mean you’d let it drive?",
+        "activity": "One of you plays the pigeon, the other looks after the bus. Let the pigeon try a new argument. See which reason would actually matter to the person looking after it.",
+        "kid_opening": "The bus driver asked you to keep a pigeon out of the driver’s seat. The pigeon asks for one turn. What would you say?"
+      },
+      "ko": {
+        "title": "비둘기가 널 설득할 수 있을까?",
+        "opening": "책이 있으면 비둘기가 운전하고 싶어 하는 장면을 펴 봐. 없어도 상상할 수 있어. 운전사가 자리를 비우며 비둘기를 운전석에 앉히지 말라고 했어. 비둘기가 한 번만 몰게 해 달래. 뭐라고 할래?",
+        "follow_up": "비둘기는 자기가 운전을 아주 잘한대. 뭘 보여 주면 믿을 수 있을까? 믿게 되면 운전해도 된다고 할래?",
+        "activity": "한 사람은 비둘기, 한 사람은 버스를 지키는 사람이 되자. 비둘기는 다른 이유를 대 봐. 어떤 이유를 들으면 마음이 움직일까?",
+        "kid_opening": "버스 기사가 너한테 비둘기를 운전석에 앉히지 말라고 했어. 비둘기가 딱 한 번만 몰게 해 달래. 뭐라고 할래?"
+      }
+    }
+  ]
+}

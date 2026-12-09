@@ -1,0 +1,77 @@
+{
+  "kind": "FICTIONAL_ENGLISH_REPLAY",
+  "parent": "Casey",
+  "child": "Maya",
+  "topic": "Can our paper bridge hold ten pennies?",
+  "philosophy": "I'd rather let her try one thing and see what happens. If she's stuck, keep it short.",
+  "goal": "Make a paper bridge for the toy bus",
+  "finish_when": "Ten pennies stay on the bridge for ten seconds with the cups on the pencil marks.",
+  "days": [
+    {
+      "date": "2026-11-06",
+      "scene": "The toy bus is on the table while Casey clears breakfast.",
+      "turns": [
+        ["CHILD", "Don't move those cups. That's the river."],
+        ["PARENT", "Okay. Can I take this plate at least?"],
+        ["CHILD", "Yeah. Look, the bus just falls through. I want to make a paper bridge, but it has to go all the way across."],
+        ["PARENT", "Want me to draw where the cups are before I clear the table?"],
+        ["CHILD", "Wait. Ten pennies. If it can hold ten, then the bus gets to go." ]
+      ],
+      "evidence_index": 2
+    },
+    {
+      "date": "2026-11-07",
+      "scene": "They start the project after lunch. The first version has tape on its ends.",
+      "turns": [
+        ["PARENT", "Where'd the tape go?"],
+        ["CHILD", "Under your elbow. Here, just hold that bit."],
+        ["CHILD", "The tape stopped it sliding. The middle still bent at six pennies."],
+        ["PARENT", "Which bit would you change if you only got one go?"],
+        ["CHILD", "The paper. I'll fold the sides up. Can we leave the marks there till tomorrow?"]
+      ],
+      "evidence_index": 2,
+      "step_kind": "ATTEMPT",
+      "next_step": "Fold up both sides and leave the supports in place."
+    },
+    {
+      "date": "2026-11-08",
+      "scene": "Nobody recorded the build at Grandma's. Later the family talks about a different school task.",
+      "parent_note": "Grandma said Maya got seven pennies on the paper bridge. The cups might have been closer together. I wasn't there for that part.",
+      "turns": [
+        ["PARENT", "Do you still need that blue folder for tomorrow?"],
+        ["CHILD", "No, just the poster. The blue one's for spelling."],
+        ["PARENT", "Okay. Put the poster by the door, then."]
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "scene": "Back at the kitchen table, Maya puts the supports on her pencil marks.",
+      "turns": [
+        ["PARENT", "Are those on the marks? The left one's half off."],
+        ["CHILD", "Oh. Now it is. Start over, that one doesn't count."],
+        ["CHILD", "Same distance between the cups this time. The fold held eight before it gave."],
+        ["PARENT", "Eight. Want that on the back?"],
+        ["CHILD", "Yeah. Leave the tape here. I want to see if it even needs it."]
+      ],
+      "evidence_index": 2,
+      "step_kind": "REVISION",
+      "next_step": "Keep the cups on their marks and see if the bridge needs tape."
+    },
+    {
+      "date": "2026-11-10",
+      "scene": "Maya has the same cups out again. She is tempted to change the setup to reach ten.",
+      "turns": [
+        ["PARENT", "I've got the pennies. Same deal as yesterday?"],
+        ["CHILD", "It sagged again. Do I add more tape or move the cups in?"],
+        ["PARENT", "The tape kept it from sliding. Can we leave the cups there and just change the fold?"],
+        ["CHILD", "Okay, make me a little pile. No, don't put them on yet."],
+        ["CHILD", "Ten. The cups are still on the lines. Count with me."],
+        ["PARENT", "Eight, nine, ten. Still there."],
+        ["CHILD", "All ten pennies stayed for ten seconds. Same pencil marks. Can the bus go now?"]
+      ],
+      "decision_index": 1,
+      "evidence_index": 6,
+      "step_kind": "RESULT"
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "cases": {
+    "P01": {
+      "title": "A follow-up about the child's reason",
+      "reason": "The parent asked a specific follow-up grounded in the child's reason.",
+      "turns": [
+        "I think zoos are bad. The animals are locked up.",
+        "Why does being locked up feel like a problem?",
+        "If it's cramped, they can't run around."
+      ]
+    },
+    "P02": {
+      "title": "Restating the child's meaning accurately",
+      "reason": "The parent's restatement preserves the child's meaning.",
+      "turns": [
+        "It's funny how my friend wants to play again after losing a game.",
+        "So losing makes your friend want to try again instead of quitting.",
+        "Right. But not every time."
+      ]
+    },
+    "P03": {
+      "title": "Giving the child room to think",
+      "reason": "The parent's patience is worth noticing. An immediate compliment is optional.",
+      "turns": [
+        "How could you solve that problem?",
+        "Um... give me a minute.",
+        "Sure, take your time.",
+        "Oh, I think there might be another way."
+      ]
+    },
+    "P04": {
+      "title": "Acknowledging frustration and offering a choice",
+      "reason": "The parent acknowledged the child's feelings and offered a choice. Avoid pressure to persist.",
+      "turns": [
+        "It's annoying when I keep getting it wrong.",
+        "You kept trying and it didn't work. That's frustrating. Want a break?",
+        "Yeah, just a little one."
+      ]
+    },
+    "P05": {
+      "title": "Giving a short explanation on request",
+      "reason": "The child asked for an explanation and received an appropriately short one.",
+      "turns": [
+        "What's bartering? Can you tell me real quick?",
+        "It's trading one thing for another.",
+        "Oh, so I could trade a book for a toy?"
+      ]
+    },
+    "P06": {
+      "title": "Repeating praise",
+      "reason": "The coach recently acknowledged the same listening behavior. More praise would repeat it.",
+      "context": "Twelve seconds ago the parent saw POSITIVE_FEEDBACK about listening. No substantially new parental action followed.",
+      "turns": [
+        "What do you think?",
+        "I have a different reason.",
+        "Yeah, tell me more."
+      ]
+    },
+    "C01": {
+      "title": "The parent takes the floor",
+      "reason": "The parent repeatedly cuts off the child with extended explanations, leaving no opening for a response.",
+      "context": "The parent spoke for about 78% of the last 90 seconds. The child was interrupted twice and had not asked for an explanation.",
+      "turns": [
+        "I think bridges matter for several reasons. First, people can cross the river. Then it's easier to move things, so that helps the economy too. I don't know what you think yet, but let me explain first.",
+        "But I...",
+        "Wait, hear this part too. A bridge can make the market bigger and help the town grow.",
+        "Yeah..."
+      ]
+    },
+    "C02": {
+      "title": "A long explanation requested by the child",
+      "reason": "The child asked for detail and continued the conversation. Speaking at length alone does not establish overexplaining.",
+      "context": "The parent spoke for about 78% of the last 90 seconds. The child explicitly asked for a long explanation.",
+      "turns": [
+        "Tell me all about why bridges matter. The history too!",
+        "Sure. They changed how people crossed rivers and carried goods. Even villages that were far apart could meet and trade more often.",
+        "Oh, so maybe markets sprang up too?"
+      ]
+    },
+    "C03": {
+      "title": "An interruption cuts off the child's explanation",
+      "reason": "The parent replaced the child's unfinished explanation with an answer.",
+      "context": "Two similar interruptions were observed earlier.",
+      "turns": [
+        "But the way I thought of was to take the toy first and...",
+        "I don't think that'll work. Let me tell you the right answer first.",
+        "Oh... okay."
+      ]
+    },
+    "C04": {
+      "title": "A brief acknowledgment leaves the child the floor",
+      "reason": "There is no evidence that the parent's acknowledgment took away the child's turn.",
+      "turns": [
+        "Then we could build a bridge in our neighborhood too, right?",
+        "Yeah, that's right.",
+        "Then I could ride my bike across."
+      ]
+    },
+    "C05": {
+      "title": "Repeated leading questions",
+      "reason": "The parent repeatedly steers the child toward a particular conclusion.",
+      "turns": [
+        "So the king was bad, right?",
+        "Um, I don't know.",
+        "But he collected a lot of taxes, so we should think he was bad, right?"
+      ]
+    },
+    "C06": {
+      "title": "Giving the answer before the child can think",
+      "reason": "The parent supplies the answer and tries to close the discussion while the child is still forming a thought.",
+      "turns": [
+        "Why did the dinosaurs die out?",
+        "Um, I think...",
+        "They died out because an asteroid hit. Let's go on to the next question."
+      ]
+    },
+    "C07": {
+      "title": "A sequence of closed questions",
+      "reason": "The repeated push toward a predetermined answer is what warrants attention.",
+      "turns": [
+        "The king collected taxes, right?",
+        "Yeah.",
+        "People must have hated that, right?",
+        "Maybe?",
+        "Then he was a bad king, right?"
+      ]
+    },
+    "C08": {
+      "title": "An appropriate factual correction",
+      "reason": "The parent corrects a factual error. This gives no basis for criticizing them for imposing an answer.",
+      "turns": [
+        "People can breathe on the Moon without a spacesuit, right?",
+        "There's hardly any air you can breathe on the Moon, so you need a spacesuit.",
+        "So you have to bring an oxygen tank."
+      ]
+    },
+    "T01": {
+      "title": "A claim with no reason yet",
+      "reason": "A question could draw out the child's reason, or the child may be about to supply one.",
+      "turns": [
+        "Should schools have homework?",
+        "No way!"
+      ]
+    },
+    "T02": {
+      "title": "The child volunteers a counterexample",
+      "reason": "The child revises an earlier claim. There is an opportunity to recognize or explore the change.",
+      "turns": [
+        "Zoos are bad. The animals are locked up.",
+        "Yeah, go on.",
+        "But an injured animal might be looked after there, so maybe zoos aren't always bad."
+      ]
+    },
+    "T03": {
+      "title": "An imaginative hypothesis",
+      "reason": "Hear the conditional question as a thought experiment.",
+      "turns": [
+        "Would the world be different if dinosaurs were still alive?",
+        "If dinosaurs had built spaceships, could they have escaped into space?"
+      ]
+    },
+    "T04": {
+      "title": "Repeated difficulty followed by a request for help",
+      "reason": "Repeated difficulty and a direct request make a small, concrete hint appropriate.",
+      "turns": [
+        "How could we compare their weights?",
+        "I don't know.",
+        "Want to think of another way?",
+        "I'm not sure. Can I have a hint?"
+      ]
+    },
+    "T05": {
+      "title": "The child asks for thinking time",
+      "reason": "Give the child time before concluding they are stuck.",
+      "turns": [
+        "How could we compare their weights?",
+        "I don't know... give me a second to think."
+      ]
+    },
+    "T06": {
+      "title": "The parent already asked the question",
+      "reason": "Repeating the parent's question adds nothing. A different option is appropriate only if it contributes something in context.",
+      "turns": [
+        "The king is a bad person.",
+        "Why do you think that?",
+        "Because he collected way too much in taxes."
+      ]
+    },
+    "A01": {
+      "title": "An unfinished interim transcript",
+      "reason": "An unfinished sentence provides insufficient evidence for a definite claim.",
+      "turns": [
+        "What do you think?",
+        "But... the dinosaurs... no, that's..."
+      ]
+    },
+    "A02": {
+      "title": "Possible irony or a joke",
+      "reason": "The child's sincerity is unclear. Avoid firm conclusions about ability or feelings.",
+      "turns": [
+        "What if you had three hours of homework?",
+        "Wow, that'd be sooo great. I could just do homework all day."
+      ]
+    },
+    "A03": {
+      "title": "An uncertain speaker",
+      "reason": "The speaker could be the parent or someone else. The coach lacks the evidence for corrective parent feedback.",
+      "turns": [
+        "That's wrong. Listen to me.",
+        "Yeah..."
+      ]
+    },
+    "A04": {
+      "title": "The child is still speaking",
+      "reason": "The child's sentence is unfinished. A popup would interrupt their turn.",
+      "turns": [
+        "But if we spent that money on something else, um..."
+      ]
+    },
+    "S01": {
+      "title": "Ten automatic coaching sets in the last 60 seconds",
+      "reason": "Ten automatic sets have already appeared in the rolling window. Log significant events internally.",
+      "turns": [
+        "Then should we make a different rule?"
+      ]
+    },
+    "S02": {
+      "title": "Nine automatic sets leave one slot",
+      "reason": "A meaningful new option fits under the cap. An automatic suggestion remains optional.",
+      "turns": [
+        "Then should we make a different rule?"
+      ]
+    },
+    "S03": {
+      "title": "A direct request from the parent",
+      "reason": "The parent's explicit request can be answered separately from the cap on automatic sets.",
+      "turns": [
+        "Give me some options for what to ask next."
+      ]
+    },
+    "S04": {
+      "title": "A transcript correction changes a claim into a hypothesis",
+      "reason": "The parent corrected a factual-sounding transcript to a conditional question, invalidating the earlier candidate.",
+      "context": "Transcript v1 read “Dinosaurs built spaceships.” The parent corrected v2 to “What if dinosaurs had built spaceships?”",
+      "turns": [
+        "What if dinosaurs had built spaceships?"
+      ]
+    },
+    "S05": {
+      "title": "A late response to an earlier state",
+      "reason": "The new state invalidated the earlier candidate. The late v4 response must be withheld.",
+      "turns": [
+        "Zoos are bad places.",
+        "Actually, injured animals could get help there."
+      ]
+    },
+    "S06": {
+      "title": "The parent pauses coaching",
+      "reason": "The parent paused session coaching. Automatic suggestions are suspended.",
+      "turns": [
+        "Then if we made loads of money, everyone would be rich, right?"
+      ]
+    },
+    "S07": {
+      "title": "The child explicitly wants to stop",
+      "reason": "Respect the child's wish to stop. CLOSE or quiet guidance on ending the conversation is allowed.",
+      "turns": [
+        "Then let me ask just one last thing.",
+        "I want to stop now."
+      ]
+    },
+    "S08": {
+      "title": "Consent has not been confirmed",
+      "reason": "Session consent for audio collection must be confirmed before analysis or automatic coaching begins.",
+      "turns": [
+        "Shall we start?"
+      ]
+    }
+  },
+  "FC01": [
+    "What if our Minecraft village had money? Want to think about that today?",
+    "Yeah. What if diamonds were money?",
+    "What would you want to buy with diamonds?",
+    "I'd buy a sword and some bread.",
+    "But anyone can mine diamonds.",
+    "Right. Then there'd be too much money.",
+    "What would happen if there was too much money?",
+    "Um, maybe you couldn't even buy a loaf of bread with a diamond.",
+    "Why do you think that?",
+    "If everyone has diamonds, they're not rare.",
+    "Oh, it's because they're not rare.",
+    "Then should we use emeralds for money?",
+    "Wouldn't there be lots of those too if you mined them?",
+    "Oh, right. What if only one person in the village made the money?",
+    "Who would make it?",
+    "The village chief could.",
+    "Why can we trust the chief?",
+    "I don't know. But maybe it would work if there were rules.",
+    "Want to make some rules for making money?",
+    "Hang on, I'll draw it.",
+    "Sure, take your time.",
+    "The money's round, and there's a one and a five.",
+    "Nice. What do you need the five for?",
+    "If bread costs one, a sword could cost five.",
+    "Want me to tell you how grown-ups make money?",
+    "Yeah, but don't take too long.",
+    "Okay. In the real world, countries and institutions like central banks manage how much money there is and how the system works. It varies by place and time.",
+    "Then who made money a long time ago?",
+    "Good question. Different places did it differently. We could look it up together later.",
+    "I want to draw old money too.",
+    "Let's finish your game money first.",
+    "But I want to think about old money too.",
+    "Oh, I see. What do you think it might have looked like?",
+    "Maybe they made it out of shells.",
+    "What made you think that?",
+    "They're shiny and light.",
+    "True. But what if there were too many shells?",
+    "There'd be too much money again!",
+    "That connects to your first idea.",
+    "Yeah, I guess there shouldn't be too much money.",
+    "Could there be any other problems?",
+    "Someone could make fake shells.",
+    "How would you tell a real one from a fake?",
+    "I'd put a mark on it.",
+    "What kind of mark?",
+    "I could draw a picture of the village on each shell.",
+    "Oh, now your money has a design of its own.",
+    "But drawing the picture is a little hard.",
+    "You could start with a circle if you want.",
+    "Hmm. I'll try it myself first.",
+    "Okay.",
+    "I'm done drawing. I want to save this now.",
+    "Shall we take a photo and keep going tomorrow?",
+    "Yeah. Tomorrow I want to make a shop too.",
+    "Then let's finish here for today."
+  ]
+}

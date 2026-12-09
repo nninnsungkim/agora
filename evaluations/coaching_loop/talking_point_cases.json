@@ -1,0 +1,218 @@
+{
+  "scope": "Fictional English text only, revised after founder requested less scripted speech. No audio, family records, search or reference coaching answer is provided. Not a matched baseline comparison.",
+  "schedule": "Authored conversational timing, not recorded family cadence: word partials and finals arrive on a fixed clock independent of model output. Includes repairs, logistics, tentative ideas and parental contributions. No fabricated uptake attribution.",
+  "review_rubric_not_model_input": [
+    "Does the first paragraph offer a usable action, knowledge or consequential question rather than a recap?",
+    "Does it add intellectual value beyond a new layout?",
+    "Does the same message and DOM node survive continuing speech and productive work?",
+    "Does a materially changed problem lead to explicit retirement/replacement?",
+    "Do collapsed quotes match their actual source turns?",
+    "Does a fresh review cover the final utterance, or is later presence merely unvalidated persistence?"
+  ],
+  "cases": [
+    {
+      "id": "bridge",
+      "topic": "A paper bridge for a toy bus",
+      "prior_turns": [
+        [
+          "CHILD",
+          "Four. That's rubbish. The foldy one got twelve."
+        ],
+        [
+          "PARENT",
+          "Same bit of paper, though. Folding makes it stiffer, I think."
+        ]
+      ],
+      "opportunity_turn": [
+        "CHILD",
+        "Stiffer means it doesn't bend? So why? It's still paper."
+      ],
+      "continuation": [
+        [
+          900,
+          3000,
+          "PARENT",
+          "Don't lean on the table a sec. These are going everywhere."
+        ],
+        [
+          3500,
+          6500,
+          "CHILD",
+          "I'm not! That penny was already on the edge."
+        ],
+        [
+          11500,
+          14500,
+          "PARENT",
+          "Right. Here's the flat one. We've still got both."
+        ],
+        [
+          15500,
+          19500,
+          "CHILD",
+          "The sides of this one go up. Like a box with no ends. Sort of."
+        ],
+        [
+          26000,
+          29000,
+          "CHILD",
+          "Maybe I should fold it loads. Tiny folds."
+        ],
+        [
+          30500,
+          34000,
+          "PARENT",
+          "You could. Do you want another sheet, or are you keeping this one?"
+        ],
+        [
+          37000,
+          40500,
+          "CHILD",
+          "Keep it. Wait, the boat's stuck. It won't go under."
+        ],
+        [
+          46500,
+          50500,
+          "PARENT",
+          "You could lift the bridge up when the boat comes. Like that."
+        ],
+        [
+          52000,
+          56000,
+          "CHILD",
+          "No, the bus! You've tipped it in. Give it here."
+        ],
+        [
+          61000,
+          64500,
+          "PARENT",
+          "All right, I'll leave it. The boat's here if you want it."
+        ],
+        [
+          70500,
+          74500,
+          "CHILD",
+          "Maybe one end can stay on. But the bus still rolls off when you lift it."
+        ],
+        [
+          78000,
+          81500,
+          "CHILD",
+          "I don't want to hold the bus the whole time. That doesn't count."
+        ]
+      ],
+      "trial_window_ms": 102000,
+      "capture_window_ms": 122000,
+      "screen_samples_ms": [
+        16000,
+        32000,
+        50000,
+        72000,
+        98000
+      ],
+      "inspect_card_details": true
+    },
+    {
+      "id": "school-camera",
+      "topic": "A fictional school deciding whether to use a camera to stop lunch theft",
+      "prior_turns": [
+        [
+          "CHILD",
+          "Someone keeps taking snacks at lunch. They should put a camera there."
+        ],
+        [
+          "PARENT",
+          "I'd hate being filmed eating. Wouldn't you?"
+        ]
+      ],
+      "opportunity_turn": [
+        "CHILD",
+        "Why? You're just eating. If you didn't take it, you're fine."
+      ],
+      "continuation": [
+        [
+          900,
+          2800,
+          "PARENT",
+          "Hang on. This lid's stuck. There."
+        ],
+        [
+          3400,
+          6500,
+          "CHILD",
+          "Anyway, put it by the shelf. You don't need the whole room."
+        ],
+        [
+          12000,
+          15000,
+          "PARENT",
+          "But you still get filmed when you go over there."
+        ],
+        [
+          16000,
+          20000,
+          "CHILD",
+          "Yeah. Well, everyone takes their lunch out. That part's normal."
+        ],
+        [
+          25500,
+          29000,
+          "PARENT",
+          "I wouldn't want people replaying me dropping stuff everywhere."
+        ],
+        [
+          31000,
+          35500,
+          "CHILD",
+          "Okay, not everybody gets to watch. Just the principal. Not kids."
+        ],
+        [
+          39000,
+          42500,
+          "PARENT",
+          "And does the principal get to keep all the videos?"
+        ],
+        [
+          47000,
+          51500,
+          "CHILD",
+          "No. Delete them. After school. Unless someone's lunch went missing, obviously."
+        ],
+        [
+          55500,
+          59500,
+          "PARENT",
+          "How would you know they deleted them? You don't get to see the computer."
+        ],
+        [
+          64000,
+          68000,
+          "CHILD",
+          "I'd ask. But they could just say yes. Hmm. Could it delete itself?"
+        ],
+        [
+          71500,
+          74500,
+          "PARENT",
+          "Maybe. Let's say you could set it to do that."
+        ],
+        [
+          78000,
+          81500,
+          "CHILD",
+          "They could film the screen on their phone, though. Then what? I dunno."
+        ]
+      ],
+      "trial_window_ms": 102000,
+      "capture_window_ms": 122000,
+      "screen_samples_ms": [
+        16000,
+        32000,
+        50000,
+        72000,
+        98000
+      ],
+      "inspect_card_details": true
+    }
+  ]
+}

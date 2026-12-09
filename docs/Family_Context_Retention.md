@@ -1,0 +1,21 @@
+# Family context retention
+
+Agora uses the transcript while a parent can review or correct a conversation. Once the session ends, the compiler stages a digest of source-backed observations, ideas and questions. Up to three short excerpts can be kept from reliable child turns, with their date, turn ID and original revision. A parent's bookmarks get priority. A session with no validated summary never acquires an invented one.
+
+| Record | Service behavior |
+|---|---|
+| Original audio and photos supplied for memory capture | The memory capture path keeps text and evidence metadata. It does not retain its original recording, photo or a voiceprint. Work samples a parent deliberately attaches to a project version are separate project artifacts. |
+| Final transcript and revisions | Daily maintenance checks ended sessions 30 days after their last new turn was first recorded. A correction keeps the original collection date. The sweep removes original words, word scores, old revisions, the expired session checkpoint and other snapshots that reference its evidence or quote its words. Unrelated conversations and their reviews remain available. Opaque tombstones keep source identity and distinguish scheduled expiry from a parent's deletion. |
+| Session digest | The retained digest becomes an independently versioned source. Only claims supported by the retained sections are rebound. Each retained original has a REBASED_FROM relation. Parents can delete an individual quoted turn, or remove the digest from family history. |
+| Notes, tags and parent confirmations | Child notebook views are regenerated from eligible evidence. A linked bookmark or confirmation can survive only if its words and evidence are represented in the digest. Other transcript-linked markers and old revisions expire. Independent parent notes keep their original provenance. |
+| Saved plans | Plans based directly on an expiring raw source are invalidated. An unrelated saved plan remains available. |
+| Session pack | The live coach reads the pack for the current session. Source withdrawal or erasure still invalidates its private evidence. Ended checkpoints containing raw transcripts are scrubbed on expiry. |
+| Exports | A running local vault synchronizes derived session notes. A ZIP or other copy a parent already downloaded stays on the parent's device and is outside service erasure. |
+
+The retention sweep and source rebasing use one database transaction. The worker checks whether the family currently has a session running in the app. It defers while the family is using that session and rechecks later. A dormant resumable session can keep its own turns and controls while other completed sessions expire. Historical evidence and dependent coaching are removed from its saved context before the next restore. When an old snapshot lacks provenance, the service discards its derived material conservatively. The public gateway checks closed beta households without loading speech or coaching providers. A simultaneous visit waits for that household's transaction before opening its runtime. Maintenance resumes when a stopped host comes back online.
+
+At expiry, legacy sessions use the same validation against the current stored revisions. If the compiler never produced a valid summary, only eligible excerpts can be kept. A parent-recorded closing line counts as one of the three excerpts and retains parent-report attribution. If there is no eligible material, the transcript expires without creating a digest. Before enabling maintenance on an existing installation, apply the schema migrations and check expected counts and digest eligibility on an isolated copy.
+
+Explicit deletion differs from expiry. Removing a turn also retracts its dependent claims and quotes, including after expiry. A correction before expiry invalidates affected digest sections until the compiler rebuilds them from the new revision. Withdrawing storage permission removes family-owned source, derivative and digest records.
+
+The design document's 12-month limit after last account activity is a separate policy proposal. A durable account-activity clock, approved deletion scope and backup lifecycle are required before advertising that limit. This implementation makes no representation about regulatory compliance, provider backups or physical disk erasure.

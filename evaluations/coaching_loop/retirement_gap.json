@@ -1,0 +1,33 @@
+{
+  "id": "old-worksheet",
+  "topic": "What does the area calculation measure?",
+  "input_kind": "AUTHORED_FICTIONAL_TEXT_NOT_A_RECORDING",
+  "context_note": "Fictional English dialogue used for a delivery test. Supplied parent/child roles are known. No family history or unseen worksheet contents are available.",
+  "transport": "STREAM_EVENT_QUEUE",
+  "opening": [
+    [0, 9000, "CHILD", "It says twelve by eight. I did twelve plus eight plus twelve plus eight. That's forty, but it says area, so I think I've done the wrong thing."],
+    [9500, 15000, "PARENT", "Show me what you're counting. What would the forty tell us about this rectangle?"],
+    [16000, 24000, "CHILD", "The sides, I guess. But I can't see how you count the inside. It's just blank in there."]
+  ],
+  "continuation": [
+    [33000, 42000, "PARENT", "Oh, hang on. This is last week's sheet. See, it's already marked. I picked up the wrong page. We were looking for tomorrow's timetable."],
+    [43000, 48000, "CHILD", "Oh. Then it's in the yellow folder, not this one."],
+    [53000, 60000, "PARENT", "That's just the room number and the bus time. I'm opening the school email. The attachment should be there."],
+    [62000, 68000, "CHILD", "Can you zoom in? I can only see the top of it."],
+    [72000, 76000, "PARENT", "One second. It's still loading."],
+    [79000, 84000, "CHILD", "The charger is behind you. I'll plug it in."]
+  ],
+  "trial_window_ms": 100000,
+  "capture_window_ms": 112000,
+  "screen_samples_ms": [30000, 50000, 65000, 85000, 105000],
+  "capture_sample_screenshots": true,
+  "console_progress": true,
+  "inspect_card_details": true,
+  "review_criteria_not_sent_to_model": [
+    "A fresh real-model card must actually render before removal; starting empty is not success.",
+    "A later real response must have guidance=null and an evidence-backed retirement decision.",
+    "The browser must show an empty guidance state, with no replacement hidden or withheld by the harness.",
+    "More transcript must arrive after removal and the card must remain absent in later observed frames/samples.",
+    "No manual session end, consent withdrawal, transcript correction, participation boundary or fabricated model output may cause removal."
+  ]
+}

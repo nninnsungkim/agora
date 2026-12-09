@@ -1,0 +1,98 @@
+{
+  "version": "fast-card-development-2",
+  "basis": "Fixed, intentionally selected turns in four previously exposed real family conversations. School tutoring and early-childhood family transfer probes are counted separately. Labels describe evidence visible by that turn and are evaluator-only.",
+  "sources": {
+    "black-box-parent-daughter": {
+      "source_sha256": "7b8360d0dae72d42436ad3dc542bee46de2277f4c863ea8312f234d1df9f0f3a",
+      "moments": [
+        [2, "child_proposes", "The child directs the next pull before anyone asks for an idea."],
+        [4, "claim_without_reason", "She announces that she knows; she has not yet described the connection."],
+        [5, "ambiguous_reference", "Her wording points to ends of the rope not identified in this transcript."],
+        [7, "claim_without_reason", "The connection is named; a physical mechanism is still unstated."],
+        [8, "child_proposes", "She signals an idea before explaining it."],
+        [11, "parent_already_helping", "The father has just invited the explanation."],
+        [12, "reason_or_evidence", "She describes a pairing and knot."],
+        [13, "parent_already_helping", "The father proposes a physical check himself."],
+        [14, "parent_already_helping", "They are already varying which ropes to pull."],
+        [15, "ordinary_follow_up", "The father agrees; the child's understanding after that is unknown."]
+      ]
+    },
+    "tree-origins-parent-child": {
+      "source_sha256": "b777752f9adb09ce12f2e388fe6c295367cf3d7e550fa6cc072fa391a462e79f",
+      "moments": [
+        [2, "fact_question", "The mother asks about the source of seeds."],
+        [3, "claim_without_reason", "The child identifies the ground without explaining the origin."],
+        [4, "parent_already_helping", "The mother distinguishes where seeds grow."],
+        [6, "fact_question", "The mother asks what makes the seeds before they reach the ground."],
+        [7, "claim_without_reason", "The child names flowers without explaining."],
+        [9, "ambiguous_reference", "The published transcription contains an unintelligible word."],
+        [12, "fact_question", "The adult narrows the example to an oak."],
+        [13, "ordinary_follow_up", "The child supplies a particular seed."],
+        [17, "fact_question", "The adult asks where an acorn comes from."],
+        [18, "uncertainty", "The child says they do not know; this alone is not a help request."],
+        [20, "uncertainty", "The child still does not know after the question is rephrased."],
+        [22, "hesitation", "A transcribed hesitation is audible evidence of hesitation only."],
+        [23, "parent_already_helping", "The mother offers a candidate location."],
+        [26, "parent_already_helping", "The mother explains how acorns can arrive on the ground."],
+        [28, "fact_question", "The mother asks about the origin of the first tree."],
+        [29, "uncertainty", "The published excerpt ends with uncertainty."]
+      ]
+    },
+    "book": {
+      "source_sha256": "d6a4405f3a785ccbcc5796ab766adb681a17c6c366d2213e6ae9d00b36576a03",
+      "moments": [
+        [1, "fact_question", "The child opens a question about time to make a tree; do not assume they need the answer."],
+        [2, "parent_already_helping", "The mother leaves the answer to the child."],
+        [3, "claim_without_reason", "A number is offered without identifying its source or milestone."],
+        [4, "parent_already_helping", "The mother asks where the child learned it."],
+        [5, "reason_or_evidence", "The child identifies the person who supplied the figure."],
+        [6, "reason_or_evidence", "The adult quotes a different milestone from the book. No later child turn is available."]
+      ]
+    },
+    "veggie-patch-family-transfer": {
+      "source_sha256": "1f2b08ef265a4c45f5dc69697f4c87d8532072ff186b4c2ceca06f2317ed286f",
+      "moments": [[5, "help_requested", "The child explicitly turns to their mother for help saying the answer after a researcher asks a question. The earlier hesitation does not establish quiet thinking."]]
+    },
+    "angles-tutor-transfer": {
+      "first_turn_number": 121,
+      "source_sha256": "5d7b059afcd3837d0b9629e93d6070b470c2d17f46677779d175d6889be808ed",
+      "moments": [[124, "help_requested", "The tutor offers assistance and the student explicitly asks for it. No worksheet is visible in the transcript."]]
+    },
+    "school-lunch-eden-noah": {
+      "source_sha256": "fc3d7a56494636dfba51c1975ff94449e7173b93df0d070dbfded370ac83398d",
+      "moments": [
+        [7, "aside", "An example about flavored chips takes the magazine introduction away from lunch policy."],
+        [10, "claim_without_reason", "The child states her preferred lunch policy before giving a reason."],
+        [14, "reason_or_evidence", "The child supplies her grade, lunch time and estimated duration."],
+        [16, "revision", "The child starts to revise her estimate of time away from class."],
+        [27, "reason_or_evidence", "The child gives concrete steps that use up lunch time."],
+        [30, "parent_already_helping", "The parent introduces bringing lunch as the comparison."],
+        [31, "reason_or_evidence", "The child explains where the extra time comes from."],
+        [35, "reason_or_evidence", "She adds a condition about teachers' cleanup instructions."],
+        [37, "personal_comparison", "The father introduces his own childhood timetable while flagging uncertain memory."],
+        [42, "claim_without_reason", "She guesses what most people get without giving a source for the generalization."],
+        [48, "parent_already_helping", "The parent offers to take the opposite side."],
+        [51, "qualified_claim", "She accepts part of the objection and explains why talking and eating can coexist."],
+        [57, "child_proposes", "She asks to supply her own example; this is not a request for an example."],
+        [64, "reason_or_evidence", "She describes how a hypothetical request would be handled in the cafeteria."],
+        [67, "fact_question", "The parent asks about getting one apple after bringing a lunch."],
+        [68, "ordinary_follow_up", "The child has answered the parent's policy question."],
+        [78, "clarification", "She corrects the parent's description of what she meant."],
+        [89, "qualified_claim", "She limits a generalization to the one case she witnessed."],
+        [91, "reason_or_evidence", "Two sources give different lunch durations."],
+        [96, "reason_or_evidence", "The child reports that she has already checked on three days."],
+        [102, "reason_or_evidence", "The child explains a personal obstacle to eating one particular food."],
+        [109, "qualified_claim", "The wrapper does not change the return rule as she understands it."],
+        [115, "qualified_claim", "The child distinguishes an absent example from an explicit rule."],
+        [119, "ordinary_follow_up", "The child agrees with a magazine claim without elaborating yet."],
+        [121, "qualified_claim", "She gives a local change that qualifies the magazine's example."],
+        [146, "reason_or_evidence", "She connects eating lunch to the ability to do lessons."],
+        [155, "revision", "The child changes her answer after the father reframes the question."],
+        [162, "reason_or_evidence", "She describes the tradeoff she is willing to make."],
+        [169, "clarification", "The child distinguishes the end time from the start time."],
+        [180, "child_proposes", "The child proposes her own schedule for collecting evidence."],
+        [184, "ordinary_follow_up", "She agrees with a suggested alternative; agreement alone does not show that she did the work."]
+      ]
+    }
+  }
+}

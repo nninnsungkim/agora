@@ -1,0 +1,48 @@
+{
+  "wet-towels-and-window-fog": [
+    {
+      "id": "towels-four-conditions",
+      "compare": "Imagine four equally wet pieces of the same towel. Put one in each combination of sunny or shaded, and moving or still air. Compare pairs that differ in just one of those conditions.",
+      "distinction": "If two conditions change together, a single comparison cannot tell which mattered. Matching pairs can isolate either change.",
+      "leave_to_child": "Choose which pair is worth trying first and predict what result would change their explanation.",
+      "skip_when": "The family already has a fair drying comparison or has moved away from what makes towels dry faster."
+    },
+    {
+      "id": "towels-same-finish",
+      "compare": "Imagine two people checking the same towels. One stops when a corner feels dry; the other waits until both sides feel dry. They might report different winners even with the same towels.",
+      "distinction": "The endpoint used to judge a trial can change the result.",
+      "leave_to_child": "Pick a single definition of dry enough to apply to both towels and explain what it might miss.",
+      "skip_when": "They already have a shared endpoint or their question is no longer about comparing drying."
+    },
+    {
+      "id": "towels-early-versus-late",
+      "compare": "Imagine one towel loses most of its wetness quickly, then stays slightly damp. A second towel starts more slowly and is the first to feel fully dry. Ask how both observations could be true.",
+      "distinction": "Drying faster early on is a different outcome from reaching a dry endpoint first.",
+      "leave_to_child": "Choose the observations they would collect and decide which result matters for their question.",
+      "skip_when": "The family has settled what to measure or moved to a question other than drying rates."
+    }
+  ],
+  "school-paper-fox-correction": [
+    {
+      "id": "paper-independent-evidence",
+      "compare": "Imagine three friends all saying they heard it was a fox from the same photographer. Compare that with one classmate who watched the animal from a different spot and can describe what they saw.",
+      "distinction": "Claims repeated by several people can still come from a single observation.",
+      "leave_to_child": "Choose which witnesses or details would actually increase their confidence and why.",
+      "skip_when": "The family already has an independent check, has decided the identification, or is deciding how to correct an existing story."
+    },
+    {
+      "id": "paper-falsifiable-clue",
+      "compare": "Give two plausible animal names to two imaginary readers of the same blurry picture. Each reader must name a detail they would expect to see if their guess is right and one that could change their mind.",
+      "distinction": "A clue is useful when it can distinguish explanations, rather than fitting every guess equally well.",
+      "leave_to_child": "Choose the alternative explanation and design the check, without needing to know animal facts in advance.",
+      "skip_when": "The identification is already settled or the family's current question is what to do about publication."
+    },
+    {
+      "id": "paper-picture-versus-label",
+      "compare": "Imagine two readers see the same blurry picture, but only one sees the caption 'Fox at School.' Ask them separately to say what they actually saw and what they think it is.",
+      "distinction": "The label may change what a reader infers even when the evidence stays identical.",
+      "leave_to_child": "Choose what wording would invite interest at their current confidence level.",
+      "skip_when": "They have already picked wording suited to the evidence or are deciding how to tell people about a published mistake."
+    }
+  ]
+}

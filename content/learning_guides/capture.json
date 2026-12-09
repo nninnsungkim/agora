@@ -1,0 +1,48 @@
+{
+  "checked_at_utc": "2026-11-17T18:07:23.489689+00:00",
+  "records": {
+    "LG001": {
+      "status": "UNVERIFIED",
+      "source_url": "https://docsteach.org/lesson/analyzing-a-photograph-of-a-suffrage-parade/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "LG002": {
+      "status": "UNVERIFIED",
+      "source_url": "https://docsteach.org/lesson/patent-analysis-thomas-edisons-lightbulb/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "LG003": {
+      "status": "UNVERIFIED",
+      "source_url": "https://www.read.gov/aesop/143.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "LG101": {
+      "status": "CAPTURED",
+      "fetched_url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-2/lesson-4/lesson.html",
+      "sha256": "9930be0f21e2a184e87d8095782e3fa2d5035a26a2fb42212c883575067d096a",
+      "rights_evidence_url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-2/lesson-4/lesson.html",
+      "rights_sha256": "9930be0f21e2a184e87d8095782e3fa2d5035a26a2fb42212c883575067d096a"
+    },
+    "LG102": {
+      "status": "CAPTURED",
+      "fetched_url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-5/lesson-6/lesson.html",
+      "sha256": "3009d8a6146b99598c2914119c098bb0286ddafe5f33cac054ffd688d2dca1d7",
+      "rights_evidence_url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-5/lesson-6/lesson.html",
+      "rights_sha256": "3009d8a6146b99598c2914119c098bb0286ddafe5f33cac054ffd688d2dca1d7"
+    },
+    "LG103": {
+      "status": "CAPTURED",
+      "fetched_url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle?page=1",
+      "sha256": "de820f81fd9e759dc882711887894bd9cfe4530c4908268ecd8c7e13c3f37767",
+      "rights_evidence_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted",
+      "rights_sha256": "13c37f203d517f744deacd820fa170aea74e175d833b9fe4b0d6b608a1584da8"
+    },
+    "LG104": {
+      "status": "CAPTURED",
+      "fetched_url": "https://www.grc.nasa.gov/www/K-12/rocket/TRCRocket/paper_rocket.html",
+      "sha256": "483833ccda026f52ca2d8b071dd52e0df27c6e0412a37affd3a46b98e42b758c",
+      "rights_evidence_url": "https://www.grc.nasa.gov/www/K-12/rocket/TRCRocket/Intro.html",
+      "rights_sha256": "8354d62b5fbab8cb899944f7f030bd2e8d78bffc7406eed589d4aa03f1b231d5"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "build": {
+    "iphone-development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "simulator": false
+      }
+    }
+  }
+}

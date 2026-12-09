@@ -1,1 +1,1042 @@
-[]
+[
+  {
+    "id": "019",
+    "sources": [
+      {
+        "publisher": "Bernard Suits · What Is a Game?",
+        "url": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/what-is-a-game/40F5E5452EDEEDC5EF5BADB99E2225FD"
+      }
+    ],
+    "en": {
+      "title": "Does the shortcut win count?",
+      "aim": "Decide what makes a victory count when a legal move changes the game everyone meant to play.",
+      "opening": "You won our race in one turn. You followed the arrows exactly. None of us noticed that the first arrow leads straight to the finish. Do we put your name on the scoreboard?",
+      "explore": "Take the winner's side for a moment, then the side of someone who played yesterday without seeing the move. Split the decision into tonight's score and tomorrow's rules. Your child may want different answers.",
+      "branches": [
+        [
+          "They would count the win",
+          "Tomorrow everyone can finish on turn one. Do you still want the arrow there?"
+        ],
+        [
+          "They would erase the score",
+          "I spent the whole game looking for that move. What can you say to me that still feels fair?"
+        ]
+      ],
+      "finish": "Announce the result of this game and one thing players should know before the next. A disputed first win can stay disputed.",
+      "readings": [
+        [
+          "Why a game has inconvenient rules",
+          "Bernard Suits describes games as pursuits in which people accept limits on how they may reach a goal. A shortcut can obey the written rules and still remove the obstacle people enjoyed. His account gives the family a distinction, not a ruling on this win.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "게임에서 아무도 몰랐던 지름길로 이겼다면?",
+      "aim": "글로 적은 규칙을 지켜 이긴 일과 다 같이 하고 싶었던 게임 사이에 차이가 있는지 살펴봐요.",
+      "opening": "네가 딱 한 번 움직여서 이겼어. 화살표대로 갔는데 첫 칸에서 결승선으로 바로 이어지네. 아무도 여태 못 봤어. 점수판에 네 이름 올릴까?",
+      "explore": "잠깐은 지름길을 발견한 사람 편에서, 다음엔 어제 그 길을 모르고 진 사람 편에서 얘기해 보세요. 오늘 우승을 어떻게 할지와 내일도 이 규칙으로 할지는 따로 정할 수 있어요.",
+      "branches": [
+        [
+          "이번 우승을 인정한다면",
+          "내일은 다들 첫 칸에서 끝낼 텐데, 그래도 화살표를 그냥 둘까?"
+        ],
+        [
+          "점수를 지우자고 하면",
+          "내가 한 판 내내 찾아낸 길이야. 나한테는 뭐라고 말해 줄래?"
+        ]
+      ],
+      "finish": "오늘 점수와 다음 판을 시작하기 전 알려줄 것 한 가지를 발표해 보세요. 첫 우승에 끝내 의견이 갈려도 괜찮아요.",
+      "readings": [
+        [
+          "게임에 일부러 불편한 규칙을 두는 까닭",
+          "버나드 수츠는 사람들이 목표에 이르는 방법을 일부러 제한하고 그 제한을 받아들일 때 게임이 성립한다고 봤어요. 지름길이 규칙에는 맞지만 모두가 즐긴 어려움은 없앨 수 있지요. 이번 점수는 가족이 정해 보세요.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "020",
+    "sources": [
+      {
+        "publisher": "United Nations · Disability Convention, Article 30",
+        "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-30-participation-in-cultural-life-recreation-leisure-and-sport.html"
+      }
+    ],
+    "en": {
+      "title": "One spotlight left",
+      "aim": "Think about what an audience needs in order to take part in a performance.",
+      "opening": "The band is ready. One lamp went out. The one that works can light the soloist's face or the hands of the classmate signing the song. Where should we point it?",
+      "explore": "Give the two performers a say before making the call. One wants the audience to see a very quiet verse. The other says some families follow the words by watching. Your child can move people, change the opening or leave the lamp alone.",
+      "branches": [
+        [
+          "They would split the song in half",
+          "What would somebody following the signing get during the other half?"
+        ],
+        [
+          "They would move the performers together",
+          "Let's picture the view from the back row. What would you ask the two performers to check?"
+        ]
+      ],
+      "finish": "Tell the stage crew how to start the song. If you need the performers' advice first, decide whose answer would settle it.",
+      "readings": [
+        [
+          "What access to culture includes",
+          "Article 30 of the UN disability convention describes access to cultural material in accessible formats and participation in cultural life. For this imagined show, consider both the performer's chance to contribute and the audience's chance to follow the song.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "조명 하나가 고장 난 학예회, 어디를 비출까?",
+      "aim": "무대에 설 수 있는 것과 관객이 공연을 따라갈 수 있는 것을 함께 생각해 봐요.",
+      "opening": "공연 직전에 조명 하나가 나갔어. 남은 조명으로 독주자의 얼굴이나 수어로 노래하는 친구의 손 중 한 곳만 비출 수 있어. 어디에 둘까?",
+      "explore": "먼저 두 친구 얘기를 들어 보세요. 한 친구는 아주 작은 소리로 부르는 대목에서 표정을 보여주고 싶고, 다른 친구는 손을 봐야 노랫말을 알 수 있는 가족도 있다고 해요. 사람의 자리나 첫 장면을 바꿔도 돼요.",
+      "branches": [
+        [
+          "절반씩 비춰 주자고 하면",
+          "손을 보고 노래를 듣는 사람은 나머지 절반 동안 어떻게 따라갈까?"
+        ],
+        [
+          "두 사람을 가까이 세우자고 하면",
+          "맨 뒷줄에서 본다고 생각해 보자. 두 친구한테 뭘 먼저 확인해 달라고 할까?"
+        ]
+      ],
+      "finish": "무대 뒤에 있는 사람에게 첫 장면을 부탁해 보세요. 두 친구 의견을 들어야 정할 수 있다면 무엇을 물어볼지만 정해도 돼요.",
+      "readings": [
+        [
+          "문화생활에 참여한다는 것",
+          "유엔 장애인권리협약 제30조는 누구나 접근할 수 있는 형태로 문화 자료를 접하고 문화생활에 참여할 권리를 다뤄요. 이 가상 공연에서는 무대 위에서 표현할 기회와 객석에서 내용을 따라갈 기회를 나눠 생각할 수 있어요.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "021",
+    "sources": [
+      {
+        "publisher": "Bernard Suits · What Is a Game?",
+        "url": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/what-is-a-game/40F5E5452EDEEDC5EF5BADB99E2225FD"
+      }
+    ],
+    "en": {
+      "title": "Shoot or wait for the keeper?",
+      "aim": "Find a rule you would accept when the other team has the advantage.",
+      "opening": "You're about to score your team's first goal. The keeper shouts, “My lace!” and bends down. Nobody is hurt. This is a backyard game with no referee. Do you kick?",
+      "explore": "Decide what the players should do this time. Then trade jerseys in the story. Suppose there are ten seconds left, or suppose both teams agreed to stop whenever anyone called time. See which detail matters to each of you.",
+      "branches": [
+        [
+          "They want everyone to wait",
+          "Could anyone call time whenever a goal was coming? How would we keep playing?"
+        ],
+        [
+          "They would take the shot",
+          "What if we had both promised at the start to wait for shoelaces?"
+        ]
+      ],
+      "finish": "Agree on the words you would say to both teams before a rematch, or leave two proposed rules for the players to choose.",
+      "readings": [
+        [
+          "What did we agree to play?",
+          "Suits argues that players take on restrictions to make a particular game possible. A backyard team can ask which restrictions it actually agreed on. This story assumes an unhurt player; an actual injury calls for looking after the person.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "골을 넣기 직전 상대 골키퍼 신발끈이 풀렸다면?",
+      "aim": "우리에게 유리한 순간과 상대에게 유리한 순간에 똑같이 받아들일 약속을 생각해요.",
+      "opening": "우리 팀 첫 골을 넣으려는데 골키퍼가 “끈 풀렸다!” 하고 몸을 숙여. 다친 사람은 없어. 심판 없이 마당에서 하는 경기야. 찰까, 기다릴까?",
+      "explore": "이번 공부터 결정하고 유니폼을 바꿔 입었다고 상상해 보세요. 딱 10초 남았을 때도, 시작 전에 누구든 잠깐 멈춰 달라고 할 수 있다고 약속했을 때도 같은 선택인지 살펴봐요.",
+      "branches": [
+        [
+          "기다려 주자고 하면",
+          "그럼 골 먹힐 것 같을 때마다 잠깐 멈추자고 해도 될까? 경기가 계속되려면 어떻게 할까?"
+        ],
+        [
+          "그냥 차겠다고 하면",
+          "시작 전에 신발끈 묶을 때는 기다려 주자고 둘 다 약속했다면 어때?"
+        ]
+      ],
+      "finish": "다시 경기할 두 팀에 어떤 한마디를 해줄지 정해 보세요. 두 안이 남으면 선수들에게 선택을 맡겨도 돼요.",
+      "readings": [
+        [
+          "우리가 하기로 한 경기는 무엇일까?",
+          "수츠는 사람들이 어떤 제한을 받아들여야 비로소 그 게임을 할 수 있다고 설명해요. 동네 경기에서는 실제로 어떤 제한을 서로 약속했는지 물어볼 수 있어요. 이 장면은 다친 선수가 없는 경우예요.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "022",
+    "sources": [
+      {
+        "publisher": "NASA Jet Propulsion Laboratory",
+        "url": "https://www.jpl.nasa.gov/images/pia20334-routine-inspection-of-rover-wheel-wear-and-tear/"
+      }
+    ],
+    "en": {
+      "title": "One last spot on the rover",
+      "aim": "Weigh what a mission might discover against what it needs to keep going.",
+      "opening": "Our pretend rover has space for one more thing. A spare wheel could keep it rolling on sharp rocks. A new camera could show us inside a crack no one has seen. Which gets the ride?",
+      "explore": "Choose a mission together: reach the far side of the valley, or learn something at the first crack. Now pick cargo. If you choose differently, see whether you disagree about the rocks or about what counts as a successful trip.",
+      "branches": [
+        [
+          "They choose the spare",
+          "What's one picture you'd be willing to come home without?"
+        ],
+        [
+          "They want the camera",
+          "If a wheel broke halfway there, what could the rover still find out from that spot?"
+        ]
+      ],
+      "finish": "Give the mission a name and announce the cargo you left behind. If one detail about the route would change the choice, tell the crew what to check.",
+      "readings": [
+        [
+          "A camera can do two jobs",
+          "NASA's Curiosity team used a camera on its arm to inspect wheel wear. Engineering and discovery can share a tool. Our extra wheel and crack camera are imaginary; invite a child with a two-job idea to say what their version would actually show.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "우주선 마지막 짐칸에 바퀴를 실을까, 카메라를 실을까?",
+      "aim": "탐사를 계속할 가능성과 이번에만 볼 수 있는 것을 어떻게 비교할지 정해요.",
+      "opening": "우리가 보내는 탐사차 짐칸이 딱 하나 남았어. 뾰족한 돌에 바퀴가 망가지면 갈아 끼울 바퀴, 아무도 들여다보지 못한 바위틈을 찍는 카메라. 뭘 보낼까?",
+      "explore": "계곡 건너편에 닿고 싶은지, 첫 바위틈에서 무언가 알아내고 싶은지 각자 말해 보세요. 짐 선택이 다르면 길의 험한 정도를 다르게 짐작한 건지, 성공이라고 부를 일이 다른 건지 살펴봐요.",
+      "branches": [
+        [
+          "예비 바퀴를 택하면",
+          "그럼 이번엔 어떤 사진을 못 찍어도 괜찮을까?"
+        ],
+        [
+          "카메라를 고르면",
+          "중간에 바퀴가 고장 나도 그 자리에서 알아낼 수 있는 게 있을까?"
+        ]
+      ],
+      "finish": "임무에 이름을 붙이고 무엇을 두고 갈지 대원들에게 알려 주세요. 길에 대해 한 가지만 더 알면 선택이 달라진다면 그것부터 물어봐도 돼요.",
+      "readings": [
+        [
+          "카메라 하나가 두 가지 일을 해요",
+          "NASA의 큐리오시티 팀은 탐사차 팔에 달린 카메라로 바퀴가 얼마나 닳았는지 살폈어요. 탐구에 쓰는 도구가 차를 점검하는 일도 한 셈이에요. 여분 바퀴와 틈새 카메라는 이 이야기의 설정이에요. 아이가 두 가지를 겸하는 방법을 내면 어떤 장면이 보일지 들어 보세요.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "023",
+    "sources": [
+      {
+        "publisher": "Astra Nova and ClassDojo · The Masterpiece Conundrum",
+        "url": "https://ideas.classdojo.com/i/the-masterpiece-conundrum/"
+      },
+      {
+        "publisher": "U.S. Copyright Office · Title 17, §202",
+        "url": "https://www.copyright.gov/title17/92chap2.html"
+      }
+    ],
+    "en": {
+      "title": "May the owner split the only painting?",
+      "aim": "Explore which decisions come with owning an object, and who else has a stake in it.",
+      "opening": "I bought the only painting of our old neighborhood. I want to give half to each of my kids. The artist is here and so is a neighbor who misses that street. Who do you want to hear first?",
+      "explore": "One child hopes to keep the whole street in view. The other wants something that really belonged to the family. You can offer a print, share custody or cut the canvas. Say which wish your offer leaves unanswered.",
+      "branches": [
+        [
+          "They say the buyer gets to decide",
+          "Would you ask the artist anything even if you had the last word?"
+        ],
+        [
+          "They propose making two prints",
+          "If I could give you the original or a perfect print, would it matter to you which you got?"
+        ]
+      ],
+      "finish": "Make an offer to the second child. They may turn it down. What's worth keeping together, if anything?",
+      "readings": [
+        [
+          "Where the puzzle came from",
+          "The Masterpiece Conundrum from Astra Nova and ClassDojo invites discussion of an owner's decision about an artwork. The street, family and visitors here are Agora's fictional setting for that question.",
+          0
+        ],
+        [
+          "Owning the canvas",
+          "The U.S. Copyright Office distinguishes ownership of an object from ownership of copyright in the work. That distinction can open a conversation about the canvas and its image. It doesn't settle whether this particular imaginary painting may legally be cut.",
+          1
+        ]
+      ]
+    },
+    "ko": {
+      "title": "내가 산 유일한 그림을 둘로 나눠 선물해도 될까?",
+      "aim": "물건을 가진 사람이 결정할 일과 그 물건을 아끼는 다른 사람의 사정을 함께 살펴봐요.",
+      "opening": "옛날 우리 동네를 그린 그림이 딱 한 장 있어. 내가 사서 두 아이에게 반씩 주고 싶어. 그린 사람도 왔고 그 거리가 그립다는 이웃도 왔어. 누구 말부터 들어볼까?",
+      "explore": "한 아이는 거리 전체가 한눈에 보여야 좋고, 다른 아이는 우리 가족이 가졌던 진짜 물건을 원해요. 복사하거나, 번갈아 걸거나, 나누는 제안을 해 보세요. 그 제안으로도 안 풀리는 마음이 있을까요?",
+      "branches": [
+        [
+          "산 사람이 정하면 된다고 하면",
+          "네가 마지막에 정하더라도 그린 사람한테 듣고 싶은 얘기는 있어?"
+        ],
+        [
+          "두 장 복사하자고 하면",
+          "진짜 그림이랑 똑같이 찍은 그림 중 하나를 준다고 하면 너한테는 차이가 있을까?"
+        ]
+      ],
+      "finish": "둘째 아이에게 줄 것을 제안해 보세요. 그 아이는 거절해도 돼요. 끝까지 한데 두고 싶은 게 있다면 무엇인지 들어 봐요.",
+      "readings": [
+        [
+          "이 상황 퍼즐의 출발점",
+          "Astra Nova와 ClassDojo의 The Masterpiece Conundrum은 미술품을 산 사람이 내릴 결정을 다뤄요. 옛 동네 거리와 두 아이, 구경 온 이웃은 이 질문을 풀어볼 수 있게 Agora가 지은 설정이에요.",
+          0
+        ],
+        [
+          "화폭을 사면 무엇을 갖게 될까?",
+          "미국 저작권청 자료는 작품이 담긴 물건의 소유권과 작품에 대한 저작권을 구분해요. 가족은 그 구분을 빌려 진짜 화폭과 이미지가 어떻게 다른지 이야기할 수 있어요. 이 자료만으로 가상 그림을 잘라도 법적으로 괜찮은지는 결정할 수 없어요.",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "024",
+    "sources": [
+      {
+        "publisher": "John Rawls · A Theory of Justice, §3",
+        "url": "https://home.csulb.edu/~cwallis/382/readings/160/TheoryofJustice.html"
+      }
+    ],
+    "en": {
+      "title": "Who gets the last aquarium ticket?",
+      "aim": "Make a promise that both the person booking a ticket and the person in line can understand.",
+      "opening": "There's one ticket left for the penguin feeding. The family that booked it is three minutes late. Another family has been standing right here for twenty minutes. I'm at the window. What should I do?",
+      "explore": "The reminder gave the feeding time but didn't say when unused tickets become available. Hear the explanation each family expected. Then let your child run tomorrow's window and post a clearer notice.",
+      "branches": [
+        [
+          "They want to know why the family was late",
+          "Which reasons would you ask a family to share at a crowded window?"
+        ],
+        [
+          "They say waiting longest wins",
+          "What did the word “reserved” promise to the other family?"
+        ]
+      ],
+      "finish": "Read tomorrow's notice aloud. Choose the family you would find hardest to face today and tell them what happened.",
+      "readings": [
+        [
+          "Choosing without knowing your place",
+          "Rawls invites us to choose principles without knowing our own social position. For this smaller decision, try drafting the notice before you learn which family you'll be. Rawls did not propose a policy for aquarium tickets.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "수족관은 마지막 표를 누구에게 줄까?",
+      "aim": "미리 예약한 사람과 줄을 선 사람이 같은 뜻으로 이해할 약속을 만들어 봐요.",
+      "opening": "펭귄 밥 주는 시간 표 한 장이 남았어. 예약 가족은 3분 늦었고 다른 가족은 창구에서 20분 기다렸어. 내가 표 파는 사람이야. 누구한테 줄까?",
+      "explore": "안내문에는 시작 시간만 있고 빈자리를 언제 풀지는 없었어요. 두 가족이 각각 어떤 약속으로 이해했을지 들어 보세요. 내일은 아이가 창구를 맡아 안내문을 쓸 수 있어요.",
+      "branches": [
+        [
+          "늦은 이유부터 듣고 싶다면",
+          "사람 많은 창구에서 어디까지 사정을 물어봐도 될까?"
+        ],
+        [
+          "오래 기다린 가족이 먼저라면",
+          "다른 가족한테 ‘예약’이라는 말은 뭘 약속한 걸까?"
+        ]
+      ],
+      "finish": "내일의 안내문을 소리 내어 읽고, 오늘 표를 못 받을 가족에게 뭐라고 말할지 골라 봐요.",
+      "readings": [
+        [
+          "내 자리를 모르고 규칙을 고른다면",
+          "롤스는 내가 사회에서 어떤 위치에 놓일지 모르는 상태에서 원칙을 생각해 보자고 했어요. 이 작은 상황에서는 내가 어느 가족인지 알기 전에 안내문부터 써볼 수 있어요. 수족관 표를 다룬 것은 Agora의 응용이에요.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "025",
+    "sources": [
+      {
+        "publisher": "U.S. National Park Service · Delaware Water Gap",
+        "url": "https://home.nps.gov/dewa/learn/nature/wetlands-marshes-and-swamps.htm"
+      }
+    ],
+    "en": {
+      "title": "A month for the tadpoles?",
+      "aim": "Decide how to share a schoolyard while a temporary pond is alive.",
+      "opening": "Ankle-deep water covers the school's only four-square court. Now there are tadpoles. One class wants the court back. Another asks for one more month. What should the principal do?",
+      "explore": "Nobody knows when the tadpoles will leave the water. The dry part of the yard is too narrow for four-square, but could fit another game. Find out what each class would lose and who could check the puddle.",
+      "branches": [
+        [
+          "If the tadpoles should get the month",
+          "Where could the four-square players go meanwhile, and who would check in after a month?"
+        ],
+        [
+          "If getting the court back comes first",
+          "Could the children play this week without draining the whole puddle?"
+        ]
+      ],
+      "finish": "Leave the principal a plan for this week and a condition for changing it.",
+      "readings": [
+        [
+          "A puddle with a surprising advantage",
+          "The Park Service describes seasonal pools that dry periodically and cannot support fish year-round. Some amphibians breed there with fewer fish predators. Moving animals needs local expertise. Our puddle and its weather are invented.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "올챙이에게 한 달을 더 줄까?",
+      "aim": "잠시 웅덩이가 된 학교 운동장을 누구와 어떻게 나눌지 결정함.",
+      "opening": "학교에 하나뿐인 공놀이 코트가 발목까지 물에 잠겼는데 올챙이가 생겼어. 한 반은 다시 놀고 싶고 한 반은 한 달만 더 지켜보재. 네가 교장이라면?",
+      "explore": "올챙이가 언제 물 밖으로 나올지는 모름. 마른 곳은 코트 놀이를 하기엔 좁지만 다른 놀이는 가능함. 두 반이 지금 놓치는 것과 누가 웅덩이 변화를 살펴볼 수 있는지 생각함.",
+      "branches": [
+        [
+          "올챙이에게 한 달을 주자고 할 때",
+          "그동안 공놀이는 어디서 할까? 한 달이 지나면 누가 뭘 확인하면 좋을까?"
+        ],
+        [
+          "놀이터를 당장 되찾자고 할 때",
+          "웅덩이 물을 다 빼지 않고도 이번 주에 놀 방법이 있을까?"
+        ]
+      ],
+      "finish": "이번 주에 할 일과 결정을 바꿔 볼 조건 하나를 교장에게 남겨 봄.",
+      "readings": [
+        [
+          "금방 마르는 웅덩이의 장점",
+          "미국 국립공원관리청에 따르면 계절마다 마르는 웅덩이에는 물고기가 계속 살 수 없어 일부 양서류는 물고기에게 잡아먹힐 위험이 덜한 곳에서 번식함. 실제 야생동물을 옮기는 일은 현장 전문가의 판단이 필요함. 학교 웅덩이와 날씨는 가상 설정임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "026",
+    "sources": [
+      {
+        "publisher": "U.S. National Park Service · Badlands",
+        "url": "https://www.nps.gov/places/fossil-exhibit-trailhead.htm"
+      }
+    ],
+    "en": {
+      "title": "One real fossil, a thousand hands",
+      "aim": "Decide what it means to give visitors access to a fragile object.",
+      "opening": "The fossil you came to see is in a glass case. A sign says you can touch a perfect copy. What are you missing?",
+      "explore": "Imagine the museum has one original. Its ridges wear down with handling. One visitor learns most by touch. Let the child design the exhibit for that visitor and for next year's visitors.",
+      "branches": [
+        [
+          "If the copy seems just as good",
+          "Would you want the label to tell you which one you touched? Why?"
+        ],
+        [
+          "If everyone should touch the original",
+          "Who gets a turn when the curator spots the first worn ridge?"
+        ]
+      ],
+      "finish": "Describe where the real fossil and the copy go, then write the first line of the exhibit sign together.",
+      "readings": [
+        [
+          "What a replica can do",
+          "At Badlands National Park, the Fossil Exhibit Trail uses replicas and a tactile experience to introduce extinct creatures. A replica can give close access to shape and texture while leaving open a different question about the value of touching the original.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "화석은 진짜를 만져 봐야 할까?",
+      "aim": "귀한 물건을 여러 사람이 경험할 수 있게 한다는 말의 뜻을 따져 봄.",
+      "opening": "기대하고 간 화석은 유리장 안에 있고, 똑같이 만든 모형은 만져도 된대. 좀 아쉬워?",
+      "explore": "이 박물관에는 진짜가 하나뿐임. 손이 닿을 때마다 가느다란 무늬가 조금씩 닳음. 손끝으로 모양을 익히는 관람객과 내년에 올 관람객에게 모두 맞는 전시를 궁리해 봄.",
+      "branches": [
+        [
+          "모형이면 충분하다고 할 때",
+          "네가 만진 게 진짜인지 모형인지 알려 줬으면 해? 왜?"
+        ],
+        [
+          "누구나 진짜를 만져야 한다고 할 때",
+          "처음으로 무늬가 닳은 걸 발견하면 그다음 사람은 어떻게 할까?"
+        ]
+      ],
+      "finish": "진짜와 모형을 어디에 놓을지 정하고 관람객이 읽을 안내문 첫 줄을 함께 만들어 봄.",
+      "readings": [
+        [
+          "모형에서 알 수 있는 것",
+          "미국 배드랜즈 국립공원의 화석 전시길에는 멸종한 생물을 소개하는 복제품과 만져 보는 전시가 있음. 손끝으로 모양과 결을 살피는 경험과 오래전의 바로 그 물건에 닿는 경험이 어떻게 다른지 이야기할 때 쓸 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "027",
+    "sources": [
+      {
+        "publisher": "Society of Professional Journalists · Code of Ethics",
+        "url": "https://www.spj.org/wp-content/uploads/2025/04/Code-Of-Ethics-Bookmark.pdf"
+      }
+    ],
+    "en": {
+      "title": "Where does the correction belong?",
+      "aim": "Decide what it takes to repair a public mistake.",
+      "opening": "The school paper put Kai's picture on the front page and said he lost the class hamster. The hamster had been asleep under its wheel. Where should the correction go?",
+      "explore": "The website can change the headline right away. Printed copies are already in backpacks. Kai wants people to know he didn't lose the hamster, but dreads another big photo.",
+      "branches": [
+        [
+          "If the child wants an equally big headline",
+          "How can you reach the same readers without putting Kai's face everywhere again?"
+        ],
+        [
+          "If a tiny note seems enough",
+          "Which readers of the first story would actually see it?"
+        ]
+      ],
+      "finish": "Tell the editor what to print and what to do for the people who only saw yesterday's paper.",
+      "readings": [
+        [
+          "Correcting in public",
+          "The Society of Professional Journalists calls for mistakes to be corrected promptly and prominently. Prominence leaves room for judgment. A correction can reach the audience that saw the error while avoiding unnecessary attention to the person harmed.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "학교 신문의 정정 기사는 어디에 실을까?",
+      "aim": "여러 사람에게 퍼진 실수를 어떻게 바로잡을지 정해 봄.",
+      "opening": "학교 신문 1면에 카이가 반 햄스터를 잃어버렸다고 사진까지 실렸어. 알고 보니 쳇바퀴 밑에서 자고 있었대. 정정 기사는 어디에 놓을까?",
+      "explore": "인터넷 제목은 바로 고칠 수 있지만 종이 신문은 벌써 아이들 가방 속에 있음. 카이는 오해가 풀리면 좋겠지만 얼굴이 또 크게 실리는 건 싫어함.",
+      "branches": [
+        [
+          "1면에 똑같이 크게 싣자고 할 때",
+          "카이 얼굴을 또 올리지 않고도 어제 읽은 사람들에게 알릴 수 있을까?"
+        ],
+        [
+          "작은 안내면 된다고 할 때",
+          "처음 기사를 본 사람 중에 그 안내까지 볼 사람은 누굴까?"
+        ]
+      ],
+      "finish": "편집장에게 어떤 기사를 싣고, 어제 신문만 읽은 사람에게는 어떻게 알릴지 제안해 봄.",
+      "readings": [
+        [
+          "정정도 독자에게 도착해야 함",
+          "미국 전문언론인협회 윤리강령은 실수를 빨리, 눈에 띄게 바로잡으라고 함. 잘 보이게 한다는 원칙만으로 사진의 크기까지 정해지지는 않음. 당사자가 다시 불필요한 관심을 받지 않으면서 같은 독자에게 도달할 길을 찾는 사례임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "028",
+    "sources": [
+      {
+        "publisher": "United Nations · Disability Convention, Article 30",
+        "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-30-participation-in-cultural-life-recreation-leisure-and-sport.html"
+      }
+    ],
+    "en": {
+      "title": "A ramp or the robot?",
+      "aim": "Decide what a museum should fix first and what it owes the people who wait.",
+      "opening": "The science museum can pay for one job this month. Its famous robot has stopped moving. Its front steps keep some visitors from getting in. Repair the robot or build a ramp?",
+      "explore": "The robot is why a class booked a trip. One classmate uses a wheelchair and wants to go with everyone else. No one knows when another grant will arrive. Can the museum keep a promise to each visitor even if only one job goes ahead?",
+      "branches": [
+        [
+          "If the robot would bring more visitors",
+          "Could someone who can't get in have a say before you spend the money?"
+        ],
+        [
+          "If the ramp comes first",
+          "What could the class actually do together on the day of their robot visit?"
+        ]
+      ],
+      "finish": "Tell a family outside and a class expecting a working robot what the museum will do now and what remains to be done.",
+      "readings": [
+        [
+          "Access to culture",
+          "Article 30 of the UN disability convention describes access to cultural materials and places such as museums on an equal basis. It offers a lens for asking what visitors get to participate in. This fictional venue's engineering and local legal duties are unspecified.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "로봇을 고칠까, 입구에 경사로를 놓을까?",
+      "aim": "과학관이 어떤 수리를 먼저 하고 기다리는 사람들에게 뭘 약속할지 정함.",
+      "opening": "동네 과학관에 이번 달 공사를 한 번 할 돈이 있어. 인기 로봇은 멈췄고 입구엔 계단밖에 없어. 로봇을 고칠까, 경사로를 놓을까?",
+      "explore": "로봇을 보려고 견학을 예약한 반이 있음. 휠체어를 쓰는 친구도 반 친구들과 같이 가고 싶어 함. 다음 예산이 언제 들어올지는 모름. 한 가지만 해도 과학관이 양쪽 사람에게 할 수 있는 약속이 있을지 생각함.",
+      "branches": [
+        [
+          "로봇을 고쳐야 손님이 많아진다고 할 때",
+          "돈을 쓰기 전에 아직 못 들어오는 사람에게도 의견을 들어 볼까?"
+        ],
+        [
+          "경사로부터 놓자고 할 때",
+          "로봇을 보러 오는 날 그 반 친구들이 다 같이 무얼 할 수 있을까?"
+        ]
+      ],
+      "finish": "밖에서 기다리는 가족과 로봇을 보려는 반에게 당장 할 일과 아직 남은 일을 설명해 봄.",
+      "readings": [
+        [
+          "문화에 참여할 기회",
+          "유엔 장애인권리협약 제30조는 박물관 같은 문화 공간과 문화 자료를 다른 사람과 동등하게 이용할 권리를 다룸. 이 이야기에서는 관람객이 직접 참여할 수 있는 범위를 살펴보는 근거로 씀. 특정 박물관의 법적 의무나 수리 방법을 가정할 필요는 없음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "029",
+    "sources": [
+      {
+        "publisher": "UNICEF · Convention on the Rights of the Child",
+        "url": "https://www.unicef.org/child-rights-convention/convention-text"
+      }
+    ],
+    "en": {
+      "title": "The best picture of the missing dog",
+      "aim": "Decide how to ask for help without volunteering another person's privacy.",
+      "opening": "Your dog's missing. The clearest photo of its crooked white ear also shows your friend. They asked you not to post their face. What picture goes on the poster?",
+      "explore": "Cropping out the friend cuts off the ear. Drawing a circle over their face or describing the ear separately are possible. Let the child decide how quickly to act and whose permission to seek.",
+      "branches": [
+        [
+          "If the search feels more urgent",
+          "Which information will actually help someone recognize the dog?"
+        ],
+        [
+          "If the friend has to approve everything",
+          "Is there a version we could put up while we wait to hear back?"
+        ]
+      ],
+      "finish": "Read a two-line draft of the poster aloud and name one thing you left out on purpose.",
+      "readings": [
+        [
+          "Having a say in a picture",
+          "Articles 12 and 16 of the Convention on the Rights of the Child address being heard and privacy. They offer two questions for our invented poster: whose view is missing and which personal details does the search require?",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "강아지 사진에 친구 얼굴이 나왔어",
+      "aim": "도움을 구하면서 다른 사람의 사생활을 어떻게 지킬지 생각해 봄.",
+      "opening": "강아지가 없어졌어. 하얗게 접힌 귀가 제일 잘 보이는 사진에 친구 얼굴도 나왔네. 친구는 자기 얼굴 올리지 말랬는데 어떤 사진으로 전단을 만들까?",
+      "explore": "친구를 잘라 내면 귀도 잘림. 얼굴 위에 동그라미를 그리거나 귀 모양을 글로 적을 수도 있음. 서둘러야 하는 일과 허락을 구할 일을 아이가 나눠 보게 함.",
+      "branches": [
+        [
+          "찾는 일이 급하다고 할 때",
+          "강아지를 알아보는 데 진짜 필요한 정보는 뭐야?"
+        ],
+        [
+          "친구가 답할 때까지 기다려야 한다고 할 때",
+          "답이 오기 전에 먼저 붙일 만한 전단도 있을까?"
+        ]
+      ],
+      "finish": "전단 두 줄을 읽어 보고 일부러 싣지 않은 정보 하나를 짚어 봄.",
+      "readings": [
+        [
+          "내 사진에 대해 말할 권리",
+          "아동권리협약 제12조와 제16조는 각각 아이의 의견을 듣는 일과 사생활 보호를 다룸. 여기서는 누구의 의견을 아직 듣지 않았는지, 강아지를 찾는 데 꼭 필요한 개인정보가 무엇인지 따져 보는 실마리가 됨.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "030",
+    "sources": [
+      {
+        "publisher": "WHO · Water and sanitation monitoring",
+        "url": "https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/monitoring-and-evidence/wash-monitoring"
+      }
+    ],
+    "en": {
+      "title": "Two villages, one well",
+      "aim": "Compare sharing the water, the turns and the effort of getting it home.",
+      "opening": "Two villages share the only well. One is twice as far away. Is taking turns, one bucket per household, a fair deal?",
+      "explore": "Water is available for the same two hours each day. Families in the farther village often arrive as the line is closing. Try changing turn order, buckets per turn or who helps carry water. Which burden does your rule share?",
+      "branches": [
+        [
+          "If everyone should get the same turn",
+          "What might one turn cost a family that's twice as far away?"
+        ],
+        [
+          "If the far village should go first",
+          "What could a nearby family count on if it has to come back tomorrow?"
+        ]
+      ],
+      "finish": "Name what the villages agree to divide equally and what they will check after the first week.",
+      "readings": [
+        [
+          "The trip includes waiting",
+          "International drinking-water monitoring counts the round trip to collect water, including waiting in line. This helps a parent distinguish distance on a map from time spent getting water. The two villages are an invented choice.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "두 마을이 우물 하나를 번갈아 쓸까?",
+      "aim": "물의 양과 차례, 물을 집에 나르는 수고를 각각 어떻게 나눌지 따져 봄.",
+      "opening": "두 마을이 우물 하나를 같이 써. 한 마을에서는 거리가 두 배야. 한 집에 한 통씩 번갈아 받으면 공평할까?",
+      "explore": "우물을 쓰는 시간은 하루 두 시간으로 같음. 먼 마을 가족은 도착하면 줄이 거의 끝날 때가 많음. 차례, 한 번에 받는 양, 물 나르는 사람을 바꿔 보며 어느 부담을 나누는지 생각함.",
+      "branches": [
+        [
+          "같은 차례를 줘야 공평하다고 할 때",
+          "두 배 멀리 사는 집에게 같은 한 차례는 얼마나 힘든 일일까?"
+        ],
+        [
+          "먼 마을부터 받자고 할 때",
+          "가까운 마을 사람이 내일 다시 오게 된다면 무엇을 약속해 줄까?"
+        ]
+      ],
+      "finish": "양쪽이 무엇을 똑같이 나누기로 했는지 적고 일주일 뒤 함께 확인할 일 하나를 고름.",
+      "readings": [
+        [
+          "기다리는 시간까지 왕복에 포함됨",
+          "국제 식수 접근성 조사에서는 물을 길으러 가서 줄 서는 시간까지 왕복 시간에 넣음. 지도에 표시된 거리와 물을 얻는 데 쓰는 시간이 달라질 수 있음을 짚을 때 유용함. 두 마을은 이 토론을 위해 만든 설정임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "031",
+    "sources": [
+      {
+        "publisher": "Pew Research Center · Internet use in the U.S.",
+        "url": "https://www.pewresearch.org/short-reads/2026/01/08/internet-use-smartphone-ownership-digital-divides-in-u-s/"
+      }
+    ],
+    "en": {
+      "title": "A free ticket if you can click fast enough",
+      "aim": "Design a free-ticket system that handles different kinds of waiting.",
+      "opening": "The kids' play is free. Every seat goes online at noon and disappears in a minute. Your neighbor's family doesn't have internet at home. How should next Saturday's tickets work?",
+      "explore": "Some families can line up early. Others care for a baby or work at noon. Try a drawing, a phone list, walk-up seats or an idea of your own. See who each plan leaves out.",
+      "branches": [
+        [
+          "If everyone should line up in person",
+          "Who would have to spend the most time to get the same free ticket?"
+        ],
+        [
+          "If the child likes a lottery",
+          "How could someone enter without checking a website?"
+        ]
+      ],
+      "finish": "Choose one rule and tell a family that missed out what they can do next week.",
+      "readings": [
+        [
+          "Online isn't equally convenient for everyone",
+          "Pew's U.S. survey distinguishes people who own a smartphone from those who have broadband at home. A free online reservation can still require a connection at exactly the right time. The theater and its sellout are fictional.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "무료인데 1분 만에 매진되는 표",
+      "aim": "서로 다른 형편의 가족이 무료 공연 표를 구할 방법을 설계해 봄.",
+      "opening": "어린이 연극이 무료인데 낮 12시에 표가 풀리면 1분 안에 동난대. 옆집은 집에서 인터넷을 못 써. 다음 토요일 표는 어떻게 나눌까?",
+      "explore": "일찍 줄 설 수 있는 집이 있고, 정오에 일하거나 아기를 돌보는 집도 있음. 추첨, 전화 신청, 현장 표, 아이가 만든 방법을 놓고 어느 가족이 여전히 어려운지 살펴봄.",
+      "branches": [
+        [
+          "직접 줄을 서야 한다고 할 때",
+          "같은 무료 표를 얻는 데 시간을 제일 많이 써야 하는 사람은 누굴까?"
+        ],
+        [
+          "추첨이 좋다고 할 때",
+          "인터넷에 안 들어가도 신청하려면 어떻게 하면 될까?"
+        ]
+      ],
+      "finish": "규칙 하나를 고르고 이번에 놓친 가족에게 다음 주에는 어떻게 해 보면 좋을지 알려 줌.",
+      "readings": [
+        [
+          "온라인으로 받는 무료 표",
+          "퓨리서치센터의 미국 조사에서는 스마트폰 보유와 집에서 광대역 인터넷을 쓰는지를 구분함. 무료 신청이라도 정해진 시각에 인터넷을 써야 한다면 기회가 똑같지는 않을 수 있음. 이 극장과 매진 상황은 가상임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "032",
+    "sources": [
+      {
+        "publisher": "American Translators Association · Code of Ethics",
+        "url": "https://www.atanet.org/about-us/code-of-ethics/"
+      }
+    ],
+    "en": {
+      "title": "The joke that won't travel",
+      "aim": "Decide what a translator owes to a speaker and to an audience.",
+      "opening": "At the school play a sheep tells a voter, “I pick ewe!” In English, ewe sounds like you and means a female sheep. If you're translating, do you explain it or tell a different joke?",
+      "explore": "The next actor needs the line to know the sheep chose her. The audience wants a laugh. Try a literal version, a whispered explanation, or a fresh joke that keeps the choice clear.",
+      "branches": [
+        [
+          "If a new joke gets the biggest laugh",
+          "Would the next actor still know she'd been picked?"
+        ],
+        [
+          "If every word must stay",
+          "What could the audience see that would let them in on the joke?"
+        ]
+      ],
+      "finish": "Choose a line for the stage. Say what you would do differently in a book with room for a note.",
+      "readings": [
+        [
+          "What accuracy can mean",
+          "The American Translators Association connects accurate, impartial meaning with the message's purpose, audience and medium. Those distinctions help compare a stage line and a printed note. The sheep's election scene is ours.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "번역하면 안 웃기는 농담",
+      "aim": "통역할 때 말뜻과 웃음 중 무엇을 어떻게 살릴지 정해 봄.",
+      "opening": "학교 연극에서 양이 누군가를 뽑으며 “I pick ewe!”라고 해. 영어로 ewe는 '암양'인데 '너'라는 you와 소리가 같아. 한국어로는 설명해 줄까, 다른 농담을 할까?",
+      "explore": "다음 배우는 그 말을 듣고 자기가 뽑혔다는 걸 알아야 함. 관객에게는 웃기는 대목임. 말뜻대로 옮기거나, 몸짓을 넣거나, 선택이 드러나는 새 농담을 만들어 봄.",
+      "branches": [
+        [
+          "다른 농담이 제일 웃기다고 할 때",
+          "그렇게 말해도 다음 배우는 자기가 뽑혔다는 걸 알까?"
+        ],
+        [
+          "낱말을 그대로 살리고 싶어 할 때",
+          "관객이 눈치챌 수 있게 무대에서 뭘 보여 줄 수 있을까?"
+        ]
+      ],
+      "finish": "무대에서 쓸 대사 하나를 골라 봄. 아래에 설명을 붙일 수 있는 책이라면 어떻게 바꿀까?",
+      "readings": [
+        [
+          "정확하게 옮긴다는 것",
+          "미국번역가협회는 뜻을 정확하고 공정하게 전달할 때 원래 메시지의 목적, 듣는 사람, 전달 방식도 고려하도록 함. 무대 대사와 책 속 설명을 비교할 때 쓸 수 있는 기준임. 양이 등장하는 장면은 가상임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "033",
+    "sources": [
+      {
+        "publisher": "American Library Association · Meeting Rooms",
+        "url": "https://www.ala.org/advocacy/intfreedom/librarybill/interpretations/meetingrooms"
+      }
+    ],
+    "en": {
+      "title": "Can the library have a loud hour?",
+      "aim": "Find out whose plans can move and whose depend on one particular space.",
+      "opening": "The library's only meeting room is quiet enough for a reading group and big enough for a drum club. Both need it at four. Who gets the room?",
+      "explore": "The drums carry through the wall. The readers need the library's large-print set. A second room next door becomes available next month. Ask what each group actually needs this week.",
+      "branches": [
+        [
+          "If the loud group always has to move",
+          "What if the library is the only free place they can rehearse?"
+        ],
+        [
+          "If taking turns settles it",
+          "What could the group without the room do this week?"
+        ]
+      ],
+      "finish": "Give the librarian a rule for this month and a reason to revisit it when another room opens.",
+      "readings": [
+        [
+          "Giving groups access",
+          "The American Library Association discusses equitable access and openly stated meeting-room policies. It doesn't prescribe a drummer's timetable. Distinguishing a rule everyone can see from how well each group can actually use the room makes this conflict interesting.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "도서관에도 시끄러운 시간이 있어도 될까?",
+      "aim": "두 모임이 각자 무엇을 꼭 필요로 하는지 살핀 뒤 한 공간을 나눠 봄.",
+      "opening": "도서관 모임방은 조용하게 책 읽기에도, 북을 늘어놓기에도 좋아. 독서 모임과 북 연습이 둘 다 네 시래. 누가 쓸까?",
+      "explore": "북소리는 벽 너머까지 들림. 독서 모임에는 도서관에 비치된 큰글자책이 필요함. 옆 건물 방은 다음 달에야 빌릴 수 있음. 이번 주에 두 모임이 양보할 수 있는 것부터 알아봄.",
+      "branches": [
+        [
+          "시끄러운 쪽이 항상 가야 한다고 할 때",
+          "북을 공짜로 연습할 곳이 여기뿐이라면 어떨까?"
+        ],
+        [
+          "번갈아 쓰면 된다고 할 때",
+          "방을 못 쓰는 모임은 이번 주에 뭘 할 수 있을까?"
+        ]
+      ],
+      "finish": "이번 달 규칙 하나를 정하고 새 방이 생기면 무엇을 다시 의논할지 정함.",
+      "readings": [
+        [
+          "공간을 쓸 기회",
+          "미국도서관협회는 여러 집단이 공정하게 공간을 쓸 수 있도록 모임방 이용 방침을 공개하는 문제를 다룸. 이 자료가 북 연습 시간을 정해 주지는 않음. 모두가 아는 규칙과 각 모임이 실제로 누리는 기회를 함께 생각할 때 쓰면 좋음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "034",
+    "sources": [
+      {
+        "publisher": "NISO · CRediT contributor roles",
+        "url": "https://credit.niso.org/contributor-roles-defined/"
+      }
+    ],
+    "en": {
+      "title": "Whose name goes on the game?",
+      "aim": "Find a way to credit contributions that leave different traces.",
+      "opening": "Ari invented a game on the bus. Jules made the board and fixed the rule that kept everyone stuck. The fair wants one name for “game designer.” What goes on the sign?",
+      "explore": "Ari's first idea is nowhere on paper. Jules's board is what visitors see. Try describing each contribution before deciding whether the fair asked the right question.",
+      "branches": [
+        [
+          "If the first idea gets all the credit",
+          "Would the game people actually play exist with that first rule?"
+        ],
+        [
+          "If the maker gets all the credit",
+          "How would a visitor ever learn where the game began?"
+        ]
+      ],
+      "finish": "Write a sign the two designers could stand beside. It may have more than one line.",
+      "readings": [
+        [
+          "Credits can name the work",
+          "The CRediT taxonomy used in research names roles such as conceptualization and visualization so different contributions can be recorded explicitly. It doesn't settle who deserves first place in a game fair. Borrow the idea of naming the work.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "이 게임은 누가 만들었을까?",
+      "aim": "눈에 보이는 결과물과 눈에 잘 띄지 않는 아이디어에 각각 공을 돌릴 방법을 찾음.",
+      "opening": "아리는 버스에서 게임을 생각해 냈고, 줄스는 판을 만들고 모두가 갇히던 규칙을 고쳤어. 전시 안내판엔 '게임을 만든 사람' 한 명만 적으래. 누구 이름을 쓸까?",
+      "explore": "아리의 첫 생각은 종이에 남지 않았고 손님들에게 보이는 것은 줄스의 게임판임. 전시 측이 물어본 질문부터 바꿔도 됨.",
+      "branches": [
+        [
+          "첫 아이디어를 낸 사람이 주인공이라고 할 때",
+          "처음 규칙대로라면 사람들이 지금 하는 게임을 할 수 있었을까?"
+        ],
+        [
+          "게임판을 만든 사람만 고를 때",
+          "손님들은 게임이 어디서 시작됐는지 어떻게 알지?"
+        ]
+      ],
+      "finish": "둘이 나란히 서도 좋을 안내문을 써 봄. 한 줄이 넘으면 안 된다는 규칙도 바꿀 수 있음.",
+      "readings": [
+        [
+          "무슨 일을 했는지 적는 크레디트",
+          "연구에 쓰이는 CRediT 분류는 아이디어를 구상하는 일이나 시각 자료를 만드는 일처럼 기여한 역할을 구체적으로 밝힘. 게임 전시에서 누가 1등이어야 하는지 정해 주는 표는 아님. 각자 한 일을 이름 붙이는 방법만 빌려 올 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "035",
+    "sources": [
+      {
+        "publisher": "John Rawls · A Theory of Justice, §3",
+        "url": "https://home.csulb.edu/~cwallis/382/readings/160/TheoryofJustice.html"
+      }
+    ],
+    "en": {
+      "title": "Would you hold the ferry?",
+      "aim": "Choose a delay rule before knowing which passenger you are.",
+      "opening": "A family is running for the last ferry. The captain can wait five minutes, but a passenger on board might miss the last bus. You have the captain's radio. What do you say?",
+      "explore": "Nobody knows if the bus can wait. One passenger is already aboard because she came early. Try a rule for tonight, then swap the child's place from the dock to the bus connection.",
+      "branches": [
+        [
+          "If five minutes sounds tiny",
+          "Five minutes for whom? How long until that person's next ride?"
+        ],
+        [
+          "If the timetable settles it",
+          "Would you still leave if the bus driver could wait and told you so?"
+        ]
+      ],
+      "finish": "Record a rule a captain can use tomorrow and a piece of information worth radioing for.",
+      "readings": [
+        [
+          "Choosing without knowing your place",
+          "Rawls's original position is a thought experiment about fair principles under limits on knowledge of one's own position. Swapping ferry passengers is a small analogy. Rawls did not recommend a particular ferry rule.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "막배를 5분만 기다려 줄까?",
+      "aim": "내가 어느 승객인지 모르더라도 받아들일 수 있는 출발 규칙을 찾아봄.",
+      "opening": "막배를 타려고 가족 한 팀이 뛰어와. 5분 기다려 줄 수 있는데 배 안 승객 한 명은 막차를 놓칠지도 몰라. 네가 선장에게 무전하면 뭐라고 할래?",
+      "explore": "버스가 기다려 줄지는 모름. 배 안 승객은 일부러 일찍 왔음. 아이가 오늘 적용할 규칙을 만든 뒤 선착장에 있는 사람과 막차를 타야 하는 사람의 자리를 바꿔 봄.",
+      "branches": [
+        [
+          "5분이 대수롭지 않다고 할 때",
+          "누구에게 5분일까? 버스를 놓치면 다음 차는 언제 있지?"
+        ],
+        [
+          "시간표대로 떠나야 한다고 할 때",
+          "버스 기사가 기다릴 수 있다고 알려 줘도 바로 떠날까?"
+        ]
+      ],
+      "finish": "내일도 선장이 쓸 수 있는 규칙 하나와 무전으로 확인할 것 하나를 정함.",
+      "readings": [
+        [
+          "내가 어느 자리에 있을지 모를 때",
+          "롤스의 '원초적 입장'은 내 사회적 처지를 모르는 조건에서 공정한 원칙을 생각해 보는 사고실험임. 승객의 자리를 바꿔 보는 것은 그 발상을 작게 빌려 온 것임. 롤스가 배의 출발 규칙을 제시한 것은 아님.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "036",
+    "sources": [
+      {
+        "publisher": "Getty Conservation Institute",
+        "url": "https://www.getty.edu/projects/modern-contemporary-art-research-initiative/"
+      }
+    ],
+    "en": {
+      "title": "When is the mural still the mural?",
+      "aim": "Decide what a neighborhood wants to preserve before choosing a repair.",
+      "opening": "Rain has faded the giant neighborhood mural. The artist left paint colors and a sketch. Would repainting the wall save the mural?",
+      "explore": "Some neighbors remember putting the old paint there with their own hands. Others want their little siblings to see the bright birds they remember. Compare repainting all of it, protecting one patch, and leaving the marks of age.",
+      "branches": [
+        [
+          "If the birds should look brand new",
+          "What part of the old wall would you want someone to see up close?"
+        ],
+        [
+          "If none of the paint can change",
+          "What happens when a bird fades so far nobody can see it?"
+        ]
+      ],
+      "finish": "Choose a repair and tell a visitor what the neighborhood saved and what it let change.",
+      "readings": [
+        [
+          "What matters in conserving art",
+          "Getty's conservation research on modern and contemporary art considers materials, artists' intentions and what a work needs in order to be experienced. Those aims can pull apart. Our neighborhood can decide which matter most for its invented mural.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "벽화를 다시 칠하면 같은 벽화일까?",
+      "aim": "보존하고 싶은 것이 무엇인지 먼저 정하고 벽화 수리 방법을 고름.",
+      "opening": "비를 맞은 동네 벽화가 바랬어. 화가가 물감 색과 밑그림을 남겼는데 다시 칠하면 벽화를 살리는 걸까?",
+      "explore": "함께 물감을 칠한 기억을 소중히 여기는 이웃도 있고, 동생에게 예전의 선명한 새를 보여 주고 싶은 이웃도 있음. 전부 다시 칠하기, 한 조각 남기기, 바랜 채 지키기 중 새 방법을 보태도 됨.",
+      "branches": [
+        [
+          "새를 처음처럼 선명하게 만들고 싶을 때",
+          "가까이 가서 볼 수 있게 남겨 두고 싶은 옛 부분이 있을까?"
+        ],
+        [
+          "물감에 절대 손대지 말자고 할 때",
+          "새가 안 보일 만큼 바래 버리면 그때도 그대로 둘까?"
+        ]
+      ],
+      "finish": "수리 방법을 고르고 동네가 지킨 것과 달라지도록 둔 것을 관람객에게 이야기해 봄.",
+      "readings": [
+        [
+          "작품에서 무엇을 지킬까",
+          "게티 보존연구소는 현대미술을 보존할 때 작품의 재료, 작가의 의도, 관람객이 작품을 경험하는 방식 등을 다룸. 때로는 이 목표들이 서로 어긋남. 가상의 동네 벽화에는 어떤 기준이 중요한지 직접 정할 수 있음.",
+          0
+        ]
+      ]
+    }
+  }
+]

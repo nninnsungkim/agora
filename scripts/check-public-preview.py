@@ -1,5 +1,6 @@
 """Run the public catalog and real account gateway against isolated, offline fixtures."""
 from contextlib import contextmanager
+from csv import DictReader
 from functools import partial
 from http.client import HTTPConnection
 from http.cookies import SimpleCookie
@@ -67,8 +68,13 @@ def login(server, action, login_data):
 def run():
     credentials = {'email': 'parent@example.invalid', 'password': token_urlsafe(24)}
     demo = ('AG001', 'AG002', 'AG003')
+    with (Path(__file__).resolve().parents[1] / 'content/catalog/works.tsv').open(
+            encoding='utf-8-sig', newline='') as stream:
+        works = {row['catalog_id'] for row in DictReader(stream, delimiter='\t')}
     for language in ('en', 'ko'):
-        assert set(demo).issubset({row['catalog_id'] for row in catalog_items(language)})
+        rows = catalog_items(language)
+        assert len(rows) == len(works) and {row['catalog_id'] for row in rows} == works, language
+        assert set(demo).issubset(works)
     with TemporaryDirectory(prefix='agora-public-preview-') as directory:
         with server_at(Path(directory)) as server:
             for path in ('/account', '/desktop', '/fonts/PretendardVariable-1.3.9.woff2', '/account.js'):
@@ -89,7 +95,8 @@ def run():
             _, reopened = request(server, '/family/plans/open',
                                   {'child_id': child_id, 'plan_id': plan['plan_id'], 'version': plan['version']}, cookie)
             assert reopened['plan'] == plan
-    print('PASS public catalog in both languages, built assets, family setup, save and reopen after restart.')
+    print(f'PASS {len(works)} catalog entries in both languages, built assets, family setup, '
+          'save and reopen after restart.')
 
 
 if __name__ == '__main__':

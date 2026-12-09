@@ -1,0 +1,155 @@
+{
+  "schema_version": "coaching.validation.reserve.v1",
+  "created_at": "2026-11-22",
+  "conversations": [
+    {
+      "conversation_id": "tutormoments:0014e499-e120-5314-b3d0-962b227fcce0",
+      "split": "validation",
+      "evidence_kind": "PUBLIC_LICENSED_TRANSCRIPT",
+      "source_path": "evaluations/coaching_loop/validation_sources/0014e499-e120-5314-b3d0-962b227fcce0.jsonl",
+      "source_sha256": "6fcf6a214914469fd1392373cba14dac887a6de0e5528432b4738e8af25faef2",
+      "content_sha256": "3c14230c0005e18894441d9d85faf1f40c28a4ab9e1cfcd72ee9c7ddfb4dd6d8",
+      "leakage_keys": [
+        "tutormoments:session:fd407994-7ff1-5efc-884c-ea4a8b21d6c1",
+        "tutormoments:student:90dd669f-7d0a-51fd-9501-d305b1bf9356",
+        "tutormoments:tutor:965bb786-f5e1-5ee7-b20d-5b66b0765519"
+      ],
+      "source_url": "https://huggingface.co/datasets/allenai/tutormoments-preview/resolve/3bb0c104d65e29facffca7ba864ef10fa22d0e78/transcripts.jsonl",
+      "license": "CC-BY-4.0",
+      "license_evidence_path": "evaluations/coaching_loop/validation_sources/tutormoments-README.md",
+      "prior_use": "NO_MATCH_IN_LOCAL_RUN_ARTIFACTS",
+      "status": "RESERVED_NOT_RUN",
+      "source_metadata": {
+        "dataset": "allenai/tutormoments-preview",
+        "revision": "3bb0c104d65e29facffca7ba864ef10fa22d0e78",
+        "transcript_id": "0014e499-e120-5314-b3d0-962b227fcce0",
+        "setting": "TUTOR_STUDENT_NOT_PARENT_CHILD",
+        "duration_s": 2501,
+        "turn_count": 303,
+        "primary_language": "",
+        "transcription_by": "SUT (Gemini 2.5 Pro)",
+        "has_video": false,
+        "participant_ids": "UUIDv5 surrogates; no real participant names",
+        "child_age": "NOT_AVAILABLE",
+        "source_time_range_s": [
+          161,
+          2662
+        ]
+      },
+      "limitations": [
+        "The prior-use scan is local, not proof of no prior external exposure.",
+        "Language metadata is empty; full-content language and suitability have not been annotated.",
+        "This is K-12 math tutoring, not US parent-child inquiry.",
+        "Published machine-produced transcript may contain source transcription/role errors; source is unmodified."
+      ]
+    },
+    {
+      "conversation_id": "tutormoments:00421980-7c0f-5462-9580-e3a68250917e",
+      "split": "validation",
+      "evidence_kind": "PUBLIC_LICENSED_TRANSCRIPT",
+      "source_path": "evaluations/coaching_loop/validation_sources/00421980-7c0f-5462-9580-e3a68250917e.jsonl",
+      "source_sha256": "90ba1733e38430d8ea5ec8c1d729d6c175d23b502fe81fde3bafe0e99470b334",
+      "content_sha256": "03109583bbb16b134be4aa9b132fd4649bfa359e7abd85bcf330eca27d721611",
+      "leakage_keys": [
+        "tutormoments:session:02ffa5b1-789d-5852-873a-e0ef2bc31360",
+        "tutormoments:student:b2977418-485d-5b8d-a84d-41318e2031e7",
+        "tutormoments:tutor:766913b0-d914-50c9-99ef-d9601ac9c753"
+      ],
+      "source_url": "https://huggingface.co/datasets/allenai/tutormoments-preview/resolve/3bb0c104d65e29facffca7ba864ef10fa22d0e78/transcripts.jsonl",
+      "license": "CC-BY-4.0",
+      "license_evidence_path": "evaluations/coaching_loop/validation_sources/tutormoments-README.md",
+      "prior_use": "NO_MATCH_IN_LOCAL_RUN_ARTIFACTS",
+      "status": "RESERVED_NOT_RUN",
+      "source_metadata": {
+        "dataset": "allenai/tutormoments-preview",
+        "revision": "3bb0c104d65e29facffca7ba864ef10fa22d0e78",
+        "transcript_id": "00421980-7c0f-5462-9580-e3a68250917e",
+        "setting": "TUTOR_STUDENT_NOT_PARENT_CHILD",
+        "duration_s": 3819,
+        "turn_count": 523,
+        "primary_language": "",
+        "transcription_by": "SUT (Gemini 2.5 Pro)",
+        "has_video": false,
+        "participant_ids": "UUIDv5 surrogates; no real participant names",
+        "child_age": "NOT_AVAILABLE",
+        "source_time_range_s": [
+          46,
+          3865
+        ]
+      },
+      "limitations": [
+        "The prior-use scan is local, not proof of no prior external exposure.",
+        "Language metadata is empty; full-content language and suitability have not been annotated.",
+        "This is K-12 math tutoring, not US parent-child inquiry.",
+        "Published machine-produced transcript may contain source transcription/role errors; source is unmodified."
+      ]
+    }
+  ],
+  "content_sha256_definition": "SHA256 of UTF-8 JSON parsed original record, sorted keys, ensure_ascii=False, separators=(comma,colon); no newline.",
+  "source_sha256_definition": "SHA256 of the exact original JSONL record bytes, including its original line ending.",
+  "original_corpus": {
+    "path": ".local/evaluations/authentic-conversations-20261115/tutormoments-transcripts.jsonl",
+    "sha256": "34b5d4483302593043f3d9be3bf37f1cde6cba5b031fd2d20d75a15d5498f276",
+    "records": 462
+  },
+  "known_development_conversations": [
+    {
+      "conversation_id": "tutormoments:6513a961-421b-5beb-bb58-4670ddb4ba4a",
+      "split": "development",
+      "leakage_keys": [
+        "tutormoments:session:aa427309-5245-5783-aebc-d38ab75c20d4",
+        "tutormoments:student:dfc99335-9ca5-5355-b606-176392942360",
+        "tutormoments:tutor:3bf981ef-82dd-537f-bc9f-1b46ec70ffcb"
+      ]
+    },
+    {
+      "conversation_id": "tutormoments:eb7362a8-561e-5426-b455-229fecf2aaf2",
+      "split": "development",
+      "leakage_keys": [
+        "tutormoments:session:9d2641be-d331-5b69-9893-6ee00d7609d3",
+        "tutormoments:student:c6c92fb6-84c1-5b04-82e3-ba283d20c8c9",
+        "tutormoments:tutor:7c20aa5c-7bac-59da-a489-02ebc4beb535"
+      ]
+    },
+    {
+      "conversation_id": "tutormoments:dbf61b99-e33d-59ca-8365-1b85113a6594",
+      "split": "development",
+      "leakage_keys": [
+        "tutormoments:session:d2572de1-f43b-5b4a-9b81-941862354e76",
+        "tutormoments:student:dfc99335-9ca5-5355-b606-176392942360",
+        "tutormoments:tutor:3bf981ef-82dd-537f-bc9f-1b46ec70ffcb"
+      ]
+    }
+  ],
+  "reservation_policy": "Do not use reserved dialogue or derived moments to tune prompts, model choices, or thresholds. When used for development, retire its entire leakage group from validation.",
+  "prior_use_scan": {
+    "scope": [
+      "reports",
+      "evaluations",
+      ".local/evaluations"
+    ],
+    "extensions": [
+      ".json",
+      ".jsonl",
+      ".py",
+      ".md",
+      ".txt"
+    ],
+    "exclusions": [
+      "tutormoments-* original corpus/schema/card/inventory",
+      "tutor-shortlist.json metadata screening inventory"
+    ],
+    "matching": "Exact transcript UUIDs; all current corpus UUIDs intersected with local artifact references before reserved files were created.",
+    "referenced_transcript_ids": [
+      "6513a961-421b-5beb-bb58-4670ddb4ba4a",
+      "dbf61b99-e33d-59ca-8365-1b85113a6594",
+      "eb7362a8-561e-5426-b455-229fecf2aaf2"
+    ],
+    "reserved_ids_have_no_matches": true,
+    "participant_groups_disjoint_with_known_development": true,
+    "validation_records_mutually_group_disjoint": true,
+    "interpretation": "No local run artifact reference found; not a claim of global blindness, full scientific validation, or educational effect."
+  },
+  "new_paid_calls": 0,
+  "network_calls": 0
+}

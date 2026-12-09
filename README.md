@@ -2,6 +2,8 @@
 
 Agora helps families plan an inquiry, talk through it together, and look back on what their child thought through. In the project studio, children can build and revisit small web projects. The interface is available in English and Korean.
 
+This repository includes the account server, parent app, live coaching, Codex workbench, Windows and macOS desktop build source, developer tests, and the full bilingual session catalog.
+
 ## Run a local preview
 
 Use Python 3.11 or newer and Node 22 or newer. Run these commands from the repository root on Windows, macOS, or Linux:
@@ -24,12 +26,12 @@ Open [Agora on this computer](http://localhost:18076/account). Create a local pa
 
 ```sh
 python scripts/check-public-preview.py
-node --test "web/*.test.mjs"
+node --test "web/*.test.mjs" "tests/*.test.mjs"
 ```
 
 ## License and hosting
 
-Agora's original software and included original sample lessons are available under [AGPL-3.0-only](LICENSE). [Third-party notices](THIRD_PARTY.md) cover assets and dependencies with their own licenses. The sample catalog is intentionally limited to content cleared for this source distribution.
+Agora's original software and lessons are available under [AGPL-3.0-only](LICENSE). [Third-party notices](THIRD_PARTY.md) cover assets, lesson credits and dependencies with their own terms. Some archived evaluation checks require locally obtained source records. The public preview, bilingual catalog check and JavaScript tests run with the files in this repository.
 
 If you host Agora with modifications, provide users with the corresponding source for the version they use, as required by section 13 of the license. Set `AGORA_ACCOUNT_SOURCE_URL` to the HTTPS download or release address for that source, including the build materials. The link appears in installation and help. Use the [public environment reference](.env.example) for configuration names.
 

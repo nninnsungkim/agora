@@ -1,0 +1,86 @@
+{
+  "schema": "agora.smoke.personas.v1",
+  "note": "Synthetic families for testing only. Behavior values are initial settings to calibrate against consented real conversations.",
+  "families": [
+    {
+      "id": "P1", "language": "ko", "focus": ["1 speed", "2 usefulness"],
+      "parent": {"name": "지현", "role": "엄마", "style": "바쁜 맞벌이 엄마. 짧고 실용적으로 말한다.", "use_prob": 0.7, "verbatim_prob": 0.57, "glance_s": 20, "star_prob": 0.15, "closing_prob": 0.5},
+      "child": {"name": "다온", "age": 9, "mlu_words": 7, "help_prob": 0.12, "tangent_prob": 0.08, "stubbornness": 0.2, "revision_prob": 0.1, "attention_decay": 0.05, "interests": ["축구", "요리"], "habits": "짧게 대답하고 엄마 반응을 본다."},
+      "topics": [
+        {"prompt": "먼저 양보한 사람이 내일도 맨 뒤에 서게 될까?", "misconception": "한 번 양보하면 계속 손해야.", "claims": ["양보하면 다음에 친구가 양보해 줄 것 같아", "근데 맨날 양보하면 억울하잖아", "순서를 정하는 규칙이 있으면 돼"], "answer_keys": []},
+        {"prompt": "물에 뜨는 것과 가라앉는 것은 무엇으로 정해질까?", "misconception": "무거운 건 다 가라앉아.", "claims": ["돌은 무거워서 가라앉아", "배는 큰데도 떠", "안에 공기가 있으면 뜨나 봐"], "answer_keys": ["밀도", "부력"]},
+        {"prompt": "로봇이 숙제를 대신해 주면 공정할까?", "misconception": "숙제는 끝내기만 하면 돼.", "claims": ["로봇이 하면 편하잖아", "근데 그럼 내가 안 배우는 거야", "다른 애들은 로봇이 없으면 불공평해"], "answer_keys": []}
+      ]
+    },
+    {
+      "id": "P2", "language": "ko", "focus": ["1 speed", "3 challenge", "5 persistence"],
+      "parent": {"name": "성민", "role": "아빠", "style": "차분하고 기다려 주는 아빠. 질문을 천천히 한다.", "use_prob": 0.6, "verbatim_prob": 0.5, "glance_s": 25, "star_prob": 0.1, "closing_prob": 0.4},
+      "child": {"name": "준", "age": 7, "mlu_words": 5, "help_prob": 0.35, "tangent_prob": 0.1, "stubbornness": 0.1, "revision_prob": 0.05, "attention_decay": 0.07, "interests": ["공룡", "레고"], "habits": "어려우면 '몰라'라고 하고 두 번 막히면 그만하자고 한다."},
+      "topics": [
+        {"prompt": "그림자는 왜 아침과 저녁에 길어질까?", "misconception": "그림자는 내가 커서 길어져.", "claims": ["해가 낮으면 길어지나", "그림자는 나를 따라와", "밤에는 그림자가 없어"], "answer_keys": ["태양 고도", "각도"]},
+        {"prompt": "개미는 길을 어떻게 기억할까?", "misconception": "개미는 눈으로 길을 봐.", "claims": ["개미는 냄새로 가나", "앞 개미를 따라가", "개미는 지도가 있어"], "answer_keys": ["페로몬"]},
+        {"prompt": "종이비행기를 더 멀리 날리려면 어떻게 해야 할까?", "misconception": "세게 던지면 무조건 멀리 가.", "claims": ["세게 던지면 돼", "날개를 크게 접어", "앞을 무겁게 하면 잘 가"], "answer_keys": []}
+      ]
+    },
+    {
+      "id": "P3", "language": "en", "focus": ["3 challenge", "4 novelty"],
+      "parent": {"name": "Erin", "role": "mom", "style": "Debate-loving mom who enjoys pushing back with questions.", "use_prob": 0.5, "verbatim_prob": 0.3, "glance_s": 15, "star_prob": 0.1, "closing_prob": 0.6},
+      "child": {"name": "Maya", "age": 11, "mlu_words": 10, "help_prob": 0.05, "tangent_prob": 0.08, "stubbornness": 0.6, "revision_prob": 0.1, "attention_decay": 0.04, "interests": ["climate", "basketball"], "habits": "Argues back, gets bored by the same kind of question twice."},
+      "topics": [
+        {"prompt": "Should a town be allowed to ban cars from its main street?", "misconception": "Banning cars only helps people who walk.", "claims": ["Fewer cars means cleaner air", "But stores would lose customers", "What about people who can't walk far?"], "answer_keys": []},
+        {"prompt": "Is it ever okay to break a promise?", "misconception": "A promise is a promise, no exceptions.", "claims": ["If keeping it hurts someone, maybe", "No, then nobody trusts you", "It depends who you promised"], "answer_keys": []},
+        {"prompt": "Would it be better to explore the deep ocean or Mars first?", "misconception": "We already know everything about the ocean.", "claims": ["Mars is cooler because it's another planet", "The ocean is closer and cheaper", "Robots could do both"], "answer_keys": []}
+      ]
+    },
+    {
+      "id": "P4", "language": "en", "focus": ["2 usefulness", "11 ease of use"],
+      "parent": {"name": "Ruth", "role": "grandma", "style": "Warm grandma, not confident with technology, tells stories.", "use_prob": 0.4, "verbatim_prob": 0.5, "glance_s": 30, "star_prob": 0.05, "closing_prob": 0.3},
+      "child": {"name": "Theo", "age": 10, "mlu_words": 9, "help_prob": 0.08, "tangent_prob": 0.25, "stubbornness": 0.3, "revision_prob": 0.08, "attention_decay": 0.05, "interests": ["trains", "minecraft"], "habits": "Drifts to trains or games, comes back if asked."},
+      "topics": [
+        {"prompt": "If you found a dinosaur skeleton, who should decide where the bones go?", "misconception": "Finders keepers, always.", "claims": ["The person who dug it up", "A museum so everyone can see", "Whoever owns the land"], "answer_keys": []},
+        {"prompt": "How could a train climb a steep mountain?", "misconception": "Trains can go up anything if the engine is strong.", "claims": ["Make the engine stronger", "Go around the mountain in circles", "Use a cable to pull it"], "answer_keys": ["switchback", "rack railway", "cog"]},
+        {"prompt": "Why do some things rust and others don't?", "misconception": "Rust is a kind of dirt.", "claims": ["Old things rust", "My bike rusted in the rain", "Maybe plastic is too strong to rust"], "answer_keys": ["oxygen", "oxidation"]}
+      ]
+    },
+    {
+      "id": "P5", "language": "ko", "focus": ["6 memory", "8 easy capture", "vocabulary"],
+      "parent": {"name": "Grace", "role": "엄마", "style": "한국계 미국인 엄마. 한국어와 영어를 섞어 쓴다.", "use_prob": 0.6, "verbatim_prob": 0.5, "glance_s": 20, "star_prob": 0.4, "closing_prob": 0.7},
+      "child": {"name": "하린", "age": 6, "mlu_words": 4, "help_prob": 0.15, "tangent_prob": 0.15, "stubbornness": 0.1, "revision_prob": 0.05, "attention_decay": 0.09, "interests": ["고양이", "unicorns"], "habits": "문장 중간에 영어 단어를 섞는다. 집중이 짧다."},
+      "topics": [
+        {"prompt": "달은 왜 모양이 바뀔까?", "misconception": "달이 조금씩 먹혀서 작아져.", "claims": ["달이 숨는 거야", "구름이 가려서 그래", "moon이 잠자러 가나"], "answer_keys": ["반사", "공전"]},
+        {"prompt": "나뭇잎은 왜 가을에 색이 바뀔까?", "misconception": "나뭇잎이 추워서 빨개져.", "claims": ["추워서 그래", "leaves가 아파서", "나무가 옷을 갈아입어"], "answer_keys": ["엽록소"]},
+        {"prompt": "동물원 동물들은 행복할까?", "misconception": "밥만 있으면 다 행복해.", "claims": ["밥 주니까 행복해", "근데 집에 가고 싶을 거야", "친구가 있으면 좋아"], "answer_keys": []}
+      ]
+    },
+    {
+      "id": "P6", "language": "en", "focus": ["6 memory", "7 context"],
+      "parent": {"name": "Daniel", "role": "dad", "style": "Meticulous dad who writes things down and asks for reasons.", "use_prob": 0.7, "verbatim_prob": 0.6, "glance_s": 15, "star_prob": 0.3, "closing_prob": 0.9},
+      "child": {"name": "Leo", "age": 8, "mlu_words": 7, "help_prob": 0.1, "tangent_prob": 0.1, "stubbornness": 0.3, "revision_prob": 0.25, "attention_decay": 0.05, "interests": ["naming things", "volcanoes"], "habits": "Changes his mind often and gives things names."},
+      "topics": [
+        {"prompt": "If you could invent a new animal, how would it survive winter?", "misconception": "Animals just sleep through any winter.", "claims": ["It has super thick fur", "It could sleep the whole winter", "I'd call it a Fluffadon"], "answer_keys": []},
+        {"prompt": "Why do we have rules at the playground?", "misconception": "Rules are just there to stop fun.", "claims": ["So nobody gets hurt", "Rules are boring", "Maybe so everyone gets a turn"], "answer_keys": []},
+        {"prompt": "How do bridges hold heavy trucks?", "misconception": "Bridges are strong because they are thick.", "claims": ["They are made of really strong metal", "The pillars hold it up", "Triangles make it stronger"], "answer_keys": ["truss", "tension", "compression"]}
+      ]
+    },
+    {
+      "id": "P7", "language": "en", "focus": ["9 projects", "10 finishing"],
+      "parent": {"name": "Sofia", "role": "mom", "style": "Crafty mom who loves building things together.", "use_prob": 0.6, "verbatim_prob": 0.5, "glance_s": 20, "star_prob": 0.2, "closing_prob": 0.8},
+      "child": {"name": "Lia", "age": 9, "mlu_words": 8, "help_prob": 0.1, "tangent_prob": 0.05, "stubbornness": 0.2, "revision_prob": 0.15, "attention_decay": 0.04, "interests": ["crafts", "boats"], "habits": "Absorbed in making; tries again after a failure."},
+      "topics": [
+        {"prompt": "Can we build a boat from recycled things that holds 20 pennies?", "misconception": "A heavier boat floats better.", "claims": ["Use a milk carton", "Make the sides really tall", "Spread the pennies out"], "answer_keys": ["displacement", "buoyancy"]},
+        {"prompt": "How could we make a bird feeder that squirrels can't reach?", "misconception": "Squirrels can't climb poles.", "claims": ["Hang it really high", "Put something slippery on the pole", "Make the hole tiny"], "answer_keys": ["baffle"]},
+        {"prompt": "What makes a paper tower stand tall?", "misconception": "More paper always makes it stronger.", "claims": ["Roll the paper into tubes", "A wide bottom", "Tape everything"], "answer_keys": []}
+      ]
+    },
+    {
+      "id": "P8", "language": "ko", "focus": ["2 usefulness", "speaker roles"],
+      "parent": {"name": "미영", "role": "엄마", "style": "혼자 두 아이를 키우는 엄마. 둘 다 말하게 하려고 애쓴다.", "use_prob": 0.5, "verbatim_prob": 0.5, "glance_s": 25, "star_prob": 0.1, "closing_prob": 0.4},
+      "child": {"name": "도윤과 도하", "age": 8, "mlu_words": 6, "help_prob": 0.12, "tangent_prob": 0.15, "stubbornness": 0.4, "revision_prob": 0.1, "attention_decay": 0.06, "interests": ["게임", "자전거"], "habits": "형(8)과 동생(6)이 번갈아 말하고 서로 끼어든다. 동생은 형 말을 따라 한다.", "siblings": true},
+      "topics": [
+        {"prompt": "형이랑 동생이 장난감을 나눌 때 공정한 방법은 뭘까?", "misconception": "형이니까 먼저 가져야 해.", "claims": ["형이 먼저야", "가위바위보로 정하자", "시간을 똑같이 나눠"], "answer_keys": []},
+        {"prompt": "비 오는 날 우산 없이 덜 젖으려면 뛰어야 할까 걸어야 할까?", "misconception": "뛰면 비를 더 많이 맞아.", "claims": ["뛰면 빨리 가니까 덜 젖어", "뛰면 앞에서 비를 더 맞아", "그냥 집에 있을래"], "answer_keys": []},
+        {"prompt": "공룡은 왜 사라졌을까?", "misconception": "공룡은 사람이 다 잡았어.", "claims": ["운석이 떨어졌어", "추워서 죽었어", "새가 공룡이래"], "answer_keys": ["소행성", "운석 충돌"]}
+      ]
+    }
+  ]
+}

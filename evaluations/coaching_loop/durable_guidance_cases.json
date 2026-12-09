@@ -1,0 +1,59 @@
+{
+  "scope": "Two authored fictional English conversations; no audio, family data, search or causal uptake claims.",
+  "schedule": "Word partials and finals continue on a fixed clock independent of model completion. Quiet gaps are authored household pauses, not evidence of typical family timing.",
+  "review_rubric_not_model_input": [
+    "Does the contribution add a distinction, investigation or grounded parent insight rather than recap?",
+    "Could a parent still use it when reading several turns later?",
+    "Does it remain unchanged through logistics and genuine continuation?",
+    "Is it retired or replaced after the family moves beyond it?",
+    "Are corrections, consent, floor protection and delivery accounting preserved?"
+  ],
+  "cases": [
+    {
+      "id": "bridge",
+      "topic": "A paper bridge for a toy bus",
+      "prior_turns": [
+        ["CHILD", "The flat one sagged at four pennies. This folded one held twelve. Same paper, same marks for the cups."],
+        ["PARENT", "What do you think the fold changed?"]
+      ],
+      "opportunity_turn": ["CHILD", "Made it stronger. But that's just saying what happened. I don't know why. I'd probably just fold it more."],
+      "continuation": [
+        [800, 2400, "PARENT", "Hang on, I need this bit of the table for the plates."],
+        [2700, 6500, "CHILD", "Okay. I'll put both pictures in my book. I still want to figure out the folding bit."],
+        [18000, 20000, "PARENT", "Your book's here, under the blue one."],
+        [20400, 22000, "CHILD", "Oh. I'll put them next to each other."],
+        [34000, 36500, "CHILD", "The middle is down in this picture. The sides are still sticking up. Hmm."],
+        [37500, 39500, "PARENT", "We can leave some room on the page for what you find out."],
+        [56000, 60000, "CHILD", "I want to leave the bending bit for now. My boat can't get under it. I want the bridge to open, but then the bus falls in the hole."],
+        [74500, 76500, "PARENT", "Show me where the bus is when the boat comes."],
+        [77000, 80000, "CHILD", "Here. Boat comes, I take the paper off. Then there's no road. That's all I've got."]
+      ],
+      "trial_window_ms": 96000,
+      "capture_window_ms": 112000,
+      "screen_samples_ms": [16000, 32000, 50000, 72000, 94000]
+    },
+    {
+      "id": "country-rules",
+      "topic": "An invented story about two countries and their spies",
+      "prior_turns": [
+        ["CHILD", "If our spy gets their plans, good. If theirs gets ours, that's bad."],
+        ["PARENT", "Their kids would probably say it the other way round."]
+      ],
+      "opportunity_turn": ["CHILD", "Yeah, I get that. But I still don't want them taking ours. Saying we'd both say that doesn't tell us what to do."],
+      "continuation": [
+        [800, 2400, "PARENT", "Move your cup a little. It's right on the edge."],
+        [2700, 6500, "CHILD", "There. I'm not saying we can do anything we want. I just don't know where the line goes."],
+        [18000, 20000, "PARENT", "These can be the two countries on the map."],
+        [20400, 22000, "CHILD", "Okay, I'll draw the border here."],
+        [34000, 36500, "CHILD", "Maybe warning people is different from taking stuff. I'm not sure yet."],
+        [37500, 39500, "PARENT", "Leave that one on the side while you think."],
+        [56000, 60000, "CHILD", "Let's say they agree on the same rules. Different problem: the leader says the other country broke them. They show a picture. How would anybody know if the picture proves it?"],
+        [74500, 76500, "PARENT", "In our made-up story, both leaders say their picture is the real one."],
+        [77000, 80000, "CHILD", "Then I'd believe our one. No, that puts me back where I started. I don't know how you'd check."]
+      ],
+      "trial_window_ms": 96000,
+      "capture_window_ms": 112000,
+      "screen_samples_ms": [16000, 32000, 50000, 72000, 94000]
+    }
+  ]
+}

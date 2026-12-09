@@ -240,5 +240,727 @@
         "fact_questions": []
       }
     ]
+  },
+  "AG027": {
+    "content_revision": "121d7b802e03f50f",
+    "investigations": [
+      {
+        "approach": "CHECK",
+        "title": "Who gets the news?",
+        "distinction": "Making the correction visible and reaching yesterday’s readers are different jobs.",
+        "compare": "If one reader only saw the paper and one only saw the website, who would hear your correction?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "school paper",
+            "correction",
+            "newspaper"
+          ],
+          "focus_terms": [
+            "paper",
+            "website",
+            "readers"
+          ],
+          "cases": {
+            "same": "the same correction",
+            "change": "where the reader looks",
+            "first_case": "reader only saw the paper",
+            "second_case": "reader only saw the website"
+          },
+          "already": [
+            "print readers can miss a correction only on the website"
+          ]
+        },
+        "extension": null,
+        "fact_questions": []
+      },
+      {
+        "approach": "CHANGE",
+        "title": "Keep the message, change the picture",
+        "distinction": "You can compare how clearly the same words work with and without a photo.",
+        "compare": "Try saying the same correction with and without a photo. Would both tell the reader what changed?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "TRY",
+          "anchor_terms": [
+            "school paper",
+            "correction",
+            "newspaper"
+          ],
+          "focus_terms": [
+            "photo",
+            "picture",
+            "face"
+          ],
+          "cases": {
+            "same": "the same correction words",
+            "change": "include the photo",
+            "first_case": "correction with a photo",
+            "second_case": "correction without a photo"
+          },
+          "already": [
+            "use the same correction without showing his photo"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [
+          {
+            "question": "What does the journalists’ ethics code say about corrections?",
+            "reading_id": "ag-027-en-8cf56778ad478e1f"
+          }
+        ],
+        "answer_units": [
+          [
+            "same correction",
+            "same wording",
+            "same words"
+          ],
+          [
+            "with and without a photo",
+            "with and without the photo",
+            "photo and no photo"
+          ]
+        ]
+      },
+      {
+        "approach": "CHECK",
+        "title": "Unsend the rumor?",
+        "distinction": "Some readers may have repeated the claim even if the story itself is fixed.",
+        "compare": "What would help a reader who heard the rumor from a friend and never saw the original headline?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "school paper",
+            "correction",
+            "newspaper"
+          ],
+          "focus_terms": [
+            "rumor",
+            "friend",
+            "headline"
+          ],
+          "cases": {
+            "same": "the same false claim",
+            "change": "how it reached someone",
+            "first_case": "saw the original headline",
+            "second_case": "heard the rumor from a friend"
+          },
+          "already": [
+            "friends who heard the rumor also need the correction"
+          ]
+        },
+        "extension": null,
+        "fact_questions": []
+      }
+    ]
+  },
+  "AG027-ko": {
+    "content_revision": "f5aa5052f61f783d",
+    "investigations": [
+      {
+        "approach": "CHECK",
+        "title": "누가 정정을 읽을까",
+        "distinction": "눈에 띄는 자리와 어제 그 기사를 본 사람이 오늘 찾는 자리는 다를 수 있어요.",
+        "compare": "종이 신문만 본 사람과 웹사이트만 본 사람은 각자 네 정정을 어디서 보게 될까?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "학교 신문",
+            "정정 기사",
+            "정정을"
+          ],
+          "focus_terms": [
+            "종이 신문",
+            "웹사이트",
+            "독자"
+          ],
+          "cases": {
+            "same": "같은 정정 내용",
+            "change": "독자가 보는 곳",
+            "first_case": "종이 신문만 봄",
+            "second_case": "웹사이트만 봄"
+          },
+          "already": [
+            "종이 신문 독자는 홈페이지 정정을 못 볼 수도 있어"
+          ]
+        },
+        "extension": null,
+        "fact_questions": []
+      },
+      {
+        "approach": "CHANGE",
+        "title": "사진 없이도 전해질까",
+        "distinction": "같은 문장에 사진이 있을 때와 없을 때를 비교해 볼 수 있어요.",
+        "compare": "정정 문장은 그대로 두고, 사진이 있는 쪽과 뺀 쪽을 읽어 볼까? 둘 다 무슨 일인지 알 수 있어?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "TRY",
+          "anchor_terms": [
+            "학교 신문",
+            "정정 기사",
+            "정정"
+          ],
+          "focus_terms": [
+            "사진",
+            "얼굴",
+            "사진만"
+          ],
+          "cases": {
+            "same": "정정 문장",
+            "change": "사진 유무",
+            "first_case": "사진이 있는 정정",
+            "second_case": "사진만 뺀 정정"
+          },
+          "already": [
+            "정정 문장은 같게 두고 사진만 빼자"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [
+          {
+            "question": "전문 언론인의 윤리강령은 정정을 어떻게 하라고 해?",
+            "reading_id": "ag-027-ko-97add8df784da53d"
+          }
+        ],
+        "answer_units": [
+          [
+            "같은 정정 문장",
+            "정정 문장은 같게",
+            "정정 문장 그대로"
+          ],
+          [
+            "사진 유무",
+            "사진을 넣었다가 빼",
+            "사진만 뺀 버전"
+          ]
+        ]
+      },
+      {
+        "approach": "CHECK",
+        "title": "옮겨 간 소문",
+        "distinction": "원래 기사를 고쳐도 그 말을 친구에게 들은 사람은 정정을 놓칠 수 있어요.",
+        "compare": "원래 제목을 본 아이와 친구한테 소문을 들은 아이에게는 정정을 어떻게 다르게 알려 줄래?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "학교 신문",
+            "정정 기사",
+            "정정을"
+          ],
+          "focus_terms": [
+            "제목",
+            "친구",
+            "소문을"
+          ],
+          "cases": {
+            "same": "같은 잘못된 이야기",
+            "change": "소식을 접한 경로",
+            "first_case": "제목을 읽은 아이",
+            "second_case": "친구한테 소문을 들은 아이"
+          },
+          "already": [
+            "친구한테 들은 아이에게도 정정을 전해야 해"
+          ]
+        },
+        "extension": null,
+        "fact_questions": []
+      }
+    ]
+  },
+  "AG040": {
+    "content_revision": "c61096f08a54002b",
+    "investigations": [
+      {
+        "approach": "CHECK",
+        "title": "Risk or distance?",
+        "distinction": "A test near home can reveal a hardware problem before a longer flight.",
+        "compare": "If the landing craft jams near Earth or near the Moon, what would you want to know before flying again?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "apollo 8",
+            "landing craft",
+            "lunar module"
+          ],
+          "focus_terms": [
+            "jams",
+            "hardware",
+            "test"
+          ],
+          "cases": {
+            "same": "the same fault",
+            "change": "where it happens",
+            "first_case": "jams near Earth",
+            "second_case": "jams near the Moon"
+          },
+          "already": [
+            "the same fault could be harder to handle near the moon"
+          ]
+        },
+        "extension": null,
+        "fact_questions": []
+      },
+      {
+        "approach": "CHANGE",
+        "title": "Trade mission notes",
+        "distinction": "A moon orbit and a landing craft test each answer questions the other cannot.",
+        "compare": "If you swap notes with the team that tested the landing craft, what would they want to ask you about Moon orbit?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "TRY",
+          "anchor_terms": [
+            "apollo 8",
+            "moon orbit",
+            "landing craft"
+          ],
+          "focus_terms": [
+            "notes",
+            "landing craft",
+            "learn"
+          ],
+          "cases": {
+            "same": "the next mission crew",
+            "change": "which trip we report",
+            "first_case": "notes from the landing craft test",
+            "second_case": "notes from Moon orbit"
+          },
+          "already": [
+            "swap flight notes between orbit and hardware test crews"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [
+          {
+            "question": "Did Apollo 8 carry a lunar module?",
+            "reading_id": "ag-040-en-88845e7ff3edacfa"
+          }
+        ]
+      },
+      {
+        "approach": "CHECK",
+        "title": "One more rehearsal",
+        "distinction": "Knowing a route and being able to fix a tool on that route are different kinds of readiness.",
+        "compare": "With time for one rehearsal, would you practice getting home or fixing the landing craft? Why?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "apollo 8",
+            "lunar module",
+            "landing craft"
+          ],
+          "focus_terms": [
+            "rehearsal",
+            "getting home",
+            "fixing"
+          ],
+          "cases": {
+            "same": "time for one rehearsal",
+            "change": "what we practice",
+            "first_case": "practice getting home",
+            "second_case": "practice fixing the landing craft"
+          },
+          "already": [
+            "choose either getting home or fixing the landing craft"
+          ]
+        },
+        "extension": null,
+        "fact_questions": []
+      }
+    ]
+  },
+  "AG040-ko": {
+    "content_revision": "f68f8906eab9d12b",
+    "investigations": [
+      {
+        "approach": "CHECK",
+        "title": "고장 난 곳이 다르다면",
+        "distinction": "같은 고장도 지구 가까이에서 날 때와 달 가까이에서 날 때 알아야 할 것이 달라요.",
+        "compare": "착륙선이 지구 근처에서 멈출 때와 달 근처에서 멈출 때, 다음 비행 전에 뭘 확인하고 싶어?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "아폴로 8호",
+            "착륙선",
+            "착륙선이"
+          ],
+          "focus_terms": [
+            "멈출 때",
+            "고장",
+            "지구 근처"
+          ],
+          "cases": {
+            "same": "같은 고장",
+            "change": "문제가 생긴 곳",
+            "first_case": "지구 근처에서 멈출 때",
+            "second_case": "달 근처에서 멈출 때"
+          },
+          "already": [
+            "같은 고장이라도 달 근처에서 나면 다를 거야"
+          ]
+        },
+        "extension": null,
+        "fact_questions": []
+      },
+      {
+        "approach": "CHANGE",
+        "title": "비행 기록 바꿔 보기",
+        "distinction": "달을 돌고 온 팀과 착륙선을 시험한 팀은 서로 다른 질문에 답할 수 있어요.",
+        "compare": "착륙선 시험 팀과 기록을 바꾼다면, 그 팀은 달 궤도에 대해 너한테 뭘 묻고 싶을까?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "TRY",
+          "anchor_terms": [
+            "아폴로 8호",
+            "달 궤도",
+            "착륙선"
+          ],
+          "focus_terms": [
+            "시험",
+            "기록을",
+            "기록"
+          ],
+          "cases": {
+            "same": "다음 비행 팀",
+            "change": "어떤 비행인지",
+            "first_case": "착륙선 시험 기록",
+            "second_case": "달 궤도 비행 기록"
+          },
+          "already": [
+            "달에 간 팀과 착륙선 시험 팀이 기록을 바꿔"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [
+          {
+            "question": "아폴로 8호에 달 착륙선이 실렸어?",
+            "reading_id": "ag-040-ko-cb00ad6890efe62e"
+          }
+        ]
+      },
+      {
+        "approach": "CHECK",
+        "title": "연습은 한 번만",
+        "distinction": "오는 길을 아는 것과 그 길에서 쓸 장비를 고치는 건 서로 다른 준비예요.",
+        "compare": "한 가지 연습만 할 수 있다면, 지구로 돌아오기와 착륙선 고치기 중 뭘 고를래?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "아폴로 8호",
+            "착륙선",
+            "달 비행"
+          ],
+          "focus_terms": [
+            "연습만",
+            "고치기",
+            "돌아오기"
+          ],
+          "cases": {
+            "same": "한 번뿐인 연습",
+            "change": "무엇을 연습하는지",
+            "first_case": "지구로 돌아오기",
+            "second_case": "착륙선 고치기"
+          },
+          "already": [
+            "지구로 돌아오는 연습과 착륙선 고치는 연습 중 골라"
+          ]
+        },
+        "extension": null,
+        "fact_questions": []
+      }
+    ]
+  },
+  "AG053": {
+    "content_revision": "095ee569120a5dd8",
+    "investigations": [
+      {
+        "approach": "CHECK",
+        "title": "Choose before you queue",
+        "distinction": "Choosing before you know your spot lets you check whose lunch each rule protects.",
+        "compare": "If you pick the lunch rule before you know your place, what changes when you end up last?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "lunch",
+            "lunch line",
+            "lunch rule"
+          ],
+          "focus_terms": [
+            "last",
+            "line",
+            "place"
+          ],
+          "cases": {
+            "same": "the same lunch rule",
+            "change": "your place in line",
+            "first_case": "first in line",
+            "second_case": "last in line"
+          },
+          "already": [
+            "pick the rule before knowing where we are in line"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [
+          {
+            "question": "Why would you choose a rule before knowing your place in line?",
+            "reading_id": "ag-053-en-3aeb41443d7bfacf"
+          }
+        ]
+      },
+      {
+        "approach": "CHECK",
+        "title": "What did the minutes buy?",
+        "distinction": "Equal minutes can create different chances to eat or talk.",
+        "compare": "If both get twelve minutes to eat, would you choose a quiet seat or a seat near your friend?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "lunch",
+            "lunch break",
+            "cafeteria"
+          ],
+          "focus_terms": [
+            "seat",
+            "friend",
+            "quiet"
+          ],
+          "cases": {
+            "same": "twelve minutes to eat",
+            "change": "where you can sit",
+            "first_case": "quiet seat alone",
+            "second_case": "seat near your friend"
+          },
+          "already": [
+            "same time to eat but one person can sit with a friend"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [
+          {
+            "question": "Can the same lunch minutes give people different chances?",
+            "reading_id": "ag-053-en-026965b389ea990b"
+          }
+        ]
+      },
+      {
+        "approach": "CHANGE",
+        "title": "Track one lunch",
+        "distinction": "Waiting for a tray and finding a seat use different parts of the break.",
+        "compare": "Can we mark tray and seat on one lunch timeline and see where eating could start?",
+        "leave_to_child": "Let your child make and explain the choice.",
+        "when_to_use": "When this difference is still open in the conversation.",
+        "skip_when": "Skip once you have compared these cases or moved on.",
+        "resource": {
+          "kind": "TRY",
+          "anchor_terms": [
+            "lunch",
+            "lunch break",
+            "lunch line"
+          ],
+          "focus_terms": [
+            "tray",
+            "seat",
+            "timeline"
+          ],
+          "cases": {
+            "same": "one imagined lunch",
+            "change": "what we mark",
+            "first_case": "time you get a tray",
+            "second_case": "time you find a seat"
+          },
+          "already": [
+            "marked getting a tray and sitting down on the same timeline"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [],
+        "answer_units": [
+          [
+            "get a tray",
+            "get school lunch",
+            "picked up my tray"
+          ],
+          [
+            "then",
+            "afterwards",
+            "after that"
+          ],
+          [
+            "sit down",
+            "back to your seat",
+            "got to my seat"
+          ]
+        ]
+      }
+    ]
+  },
+  "AG053-ko": {
+    "content_revision": "5f1c836ac5a482bc",
+    "investigations": [
+      {
+        "approach": "CHECK",
+        "title": "줄에 서기 전에",
+        "distinction": "내가 어디에 설지 모른 채 고르면, 그 규칙이 누구의 점심시간을 지켜 주는지 볼 수 있어요.",
+        "compare": "급식 규칙부터 고른 다음 줄 맨 마지막에 서게 된다면, 규칙을 바꾸고 싶어질까?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "급식",
+            "급식 줄",
+            "점심시간"
+          ],
+          "focus_terms": [
+            "마지막에",
+            "규칙",
+            "줄"
+          ],
+          "cases": {
+            "same": "같은 급식 규칙",
+            "change": "줄에서 내 자리",
+            "first_case": "줄 맨 앞에 섬",
+            "second_case": "줄 맨 마지막에 섬"
+          },
+          "already": [
+            "줄 어디에 설지 모르고 규칙부터 고르자"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [
+          {
+            "question": "줄에서 어디에 설지 모른 채 규칙을 고르는 이유가 뭐야?",
+            "reading_id": "ag-053-ko-e1cd9d0a2f2e87a5"
+          }
+        ]
+      },
+      {
+        "approach": "CHECK",
+        "title": "같은 시간, 다른 자리",
+        "distinction": "먹을 시간이 같아도 앉는 곳에 따라 하고 싶은 것을 못 할 수 있어요.",
+        "compare": "둘 다 12분 동안 먹을 수 있다면, 조용한 자리와 친구 옆 자리 중 어디에 앉고 싶어?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "COMPARE",
+          "anchor_terms": [
+            "급식",
+            "점심시간",
+            "급식 시간"
+          ],
+          "focus_terms": [
+            "자리",
+            "친구",
+            "조용한"
+          ],
+          "cases": {
+            "same": "밥 먹는 시간 12분",
+            "change": "앉을 수 있는 곳",
+            "first_case": "혼자 먹는 조용한 자리",
+            "second_case": "친구 옆 자리"
+          },
+          "already": [
+            "먹는 시간은 같아도 친구 옆에 앉을 수 있는지는 달라"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [
+          {
+            "question": "같은 급식 시간을 받아도 할 수 있는 게 달라?",
+            "reading_id": "ag-053-ko-3be5ec656a7fd420"
+          }
+        ]
+      },
+      {
+        "approach": "CHANGE",
+        "title": "점심시간을 따라가 보기",
+        "distinction": "식판을 받는 시간과 자리를 찾는 시간은 다를 수 있어요.",
+        "compare": "한 번의 급식을 떠올려 식판 받은 때와 자리 찾은 때를 짚어 보자. 언제부터 먹을 수 있었어?",
+        "leave_to_child": "어느 쪽일지와 그 이유는 아이가 골라요.",
+        "when_to_use": "이 차이가 지금 이야기에서 궁금해질 때.",
+        "skip_when": "이미 비교했거나 다른 궁금증을 따라갈 때.",
+        "resource": {
+          "kind": "TRY",
+          "anchor_terms": [
+            "급식",
+            "급식 시간",
+            "점심시간"
+          ],
+          "focus_terms": [
+            "식판",
+            "자리",
+            "먹을"
+          ],
+          "cases": {
+            "same": "한 번의 급식",
+            "change": "어떤 순간을 짚는지",
+            "first_case": "식판 받은 때",
+            "second_case": "자리 찾은 때"
+          },
+          "already": [
+            "식판 받은 시각과 자리에 앉은 시각을 모두 짚었어"
+          ]
+        },
+        "extension": null,
+        "fact_questions": [],
+        "answer_units": [
+          [
+            "식판 받았어",
+            "급식 받고",
+            "밥 받고"
+          ],
+          [
+            "그다음",
+            "그 뒤에",
+            "그리고 나서"
+          ],
+          [
+            "자리에 앉았어",
+            "자리로 돌아가",
+            "앉아서 먹었어"
+          ]
+        ]
+      }
+    ]
   }
 }

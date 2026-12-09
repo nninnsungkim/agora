@@ -1,0 +1,58 @@
+{
+  "scope": "Two new fictional English parent-child conversations. Both move from an opening question to a different decision after the family makes progress. No real family records or audio.",
+  "schedule": "Stream each opening and continuation on the same fixed word clock in each arm. Later authored turns are independent of screen output.",
+  "cases": [
+    {
+      "id": "wet-towels-and-window-fog",
+      "topic": "Two wet towels and a fogged window",
+      "opening": [
+        [0, 9200, "PARENT", "Imagine two equally wet towels. One is on a sunny windowsill with the window shut. The other is in the shade by an open window. The shaded one dries first. Why do you think that might happen?"],
+        [11200, 16700, "CHILD", "Maybe the air does more than the sun. A towel on my chair stays soggy for ages."],
+        [18800, 24100, "PARENT", "Could be. If you wanted to find out, what would you do with a couple of towels tomorrow?"]
+      ],
+      "continuation": [
+        [26300, 33200, "CHILD", "Put them both in the shade. Same towel cut in two. Put a fan on one, but don't put it closer to the heater or anything."],
+        [35100, 40200, "PARENT", "How would you tell which was drier? I always call mine dry when the top feels dry."],
+        [42400, 48000, "CHILD", "We could weigh them. Oh, they'd have to start just as wet too. Okay, that one's sorted."],
+        [49600, 55700, "PARENT", "Different question. After my shower the inside of the window gets covered in little drops. The shower water never hits it."],
+        [57400, 63500, "CHILD", "That IS weird. Does the glass have water inside it that comes out when the room gets warm?"],
+        [65700, 71700, "PARENT", "I wiped one spot. More drops showed up on the spot even though I hadn't touched the window again."],
+        [74400, 80300, "CHILD", "If it's coming out of the glass, why doesn't my mirror leak when I hold it? Maybe there are tiny bits of water in the room."],
+        [82500, 88300, "PARENT", "How could we tell if the drops come from the room or from the glass?"],
+        [91100, 97700, "CHILD", "Use something that isn't glass. A cold spoon? If drops show up on that, at least glass isn't special."],
+        [99500, 106000, "PARENT", "What if a cold spoon and a warm spoon are side by side, and only one gets wet? What would that tell us?"]
+      ],
+      "screen_samples_ms": [43000, 63000, 83000, 103000, 112000],
+      "trial_window_ms": 113000,
+      "capture_window_ms": 134000,
+      "inspect_card_details": true,
+      "timeline_origin": "dialogue start"
+    },
+    {
+      "id": "school-paper-fox-correction",
+      "topic": "A fox photo in the school paper",
+      "opening": [
+        [0, 9100, "PARENT", "You're putting together a little school newspaper. Your friend brings a blurry picture of an animal by the school fence. She thinks it's a fox and wants it on the front. How would you decide?"],
+        [11000, 17000, "CHILD", "I'd want to use it. If it is a fox, that's better than another picture of the bake sale."],
+        [18900, 24400, "PARENT", "I get that. Your friend says she saw it run off, but all you can see in the picture is a pointy ear."]
+      ],
+      "continuation": [
+        [26500, 32400, "CHILD", "Can I ask if anyone else saw it? A dog can have pointy ears. Or we could call it a mystery animal."],
+        [35000, 39900, "PARENT", "What would you put as the headline while you're waiting for a second person to check?"],
+        [41900, 47800, "CHILD", "What's that by the fence? Then show the picture. That's funny, and you haven't said it's a fox."],
+        [49500, 55800, "PARENT", "Okay. Now imagine somebody already printed 'Fox at School' in the last issue. The dog's owner brings in a clear video. Same animal. It's their dog."],
+        [57900, 63600, "CHILD", "Oh no. I'd change it on the website. But my grandma always takes the paper one home."],
+        [65800, 71400, "PARENT", "We can fix the website today. There's no new paper issue until next week. What should the editors do in the meantime?"],
+        [73800, 80200, "CHILD", "Maybe stick a note on the pile where people pick up the newspaper. That doesn't help if it's already at their house though."],
+        [82500, 88600, "PARENT", "Someone suggests taking the story down everywhere and saying nothing until next week. Would that be enough for you if you'd read it?"],
+        [91200, 97600, "CHILD", "No, I'd still tell my friends I saw a fox in the paper. I'd want to know why it disappeared, too. Could we put the new video next to the old picture?"],
+        [99900, 105500, "PARENT", "Would you start that note with what actually happened, or with why the editor made the mistake? What would readers need first?"]
+      ],
+      "screen_samples_ms": [43000, 63000, 83000, 103000, 112000],
+      "trial_window_ms": 113000,
+      "capture_window_ms": 134000,
+      "inspect_card_details": true,
+      "timeline_origin": "dialogue start"
+    }
+  ]
+}

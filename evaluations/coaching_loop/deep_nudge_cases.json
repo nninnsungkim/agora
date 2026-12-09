@@ -1,0 +1,241 @@
+{
+  "schema_version": "coaching.deep-nudge-cases.v1",
+  "id": "deep-nudges-20261113",
+  "created_on": "2026-11-13",
+  "author": "Codex, assistant-authored evaluation design",
+  "review_status": "DRAFT",
+  "scope": "Four fictional English parent-child dialogues, authored before model execution. No real child, participant recording, family history or measured child outcome is included.",
+  "human_review": null,
+  "protocol": {
+    "conditions": ["frozen_baseline", "updated"],
+    "condition_order_by_case": [
+      ["frozen_baseline", "updated"],
+      ["updated", "frozen_baseline"],
+      ["frozen_baseline", "updated"],
+      ["updated", "frozen_baseline"]
+    ],
+    "model": "gpt-6.1-terra",
+    "reasoning_effort": "low",
+    "max_requests_per_run": 3,
+    "max_total_paid_requests": 24,
+    "authorization_note": "This is a run cap, not standing paid-call authorization. Count all provider requests, including comparison and relevance requests, against the separately authorized run budget.",
+    "live_search": false,
+    "retries": 0,
+    "trial_window_ms": 24000,
+    "turn_id_mapping": "Prior turns are t1 and t2, the opportunity turn is t3 at offset 0, and the four continuing turns are t4 through t7 in listed order.",
+    "request_scheduling": "Use the existing queue and its normal event triggers. There are no fixed request slots. The transcript feed runs on its own wall clock and never waits for a model, checker, browser or remaining request budget.",
+    "word_schedule": "Emit partial words at evenly spaced offsets within each authored speech interval and the final utterance at the listed end. Preserve actual receipts and schedule lateness. Use the identical events and timings for both conditions.",
+    "fixed_pause": "Both early continuing utterances end by 6500 ms. Each case contains a prewritten setup or bookkeeping pause from 6500 to 19000 ms. Speech resumes at 19000 ms regardless of whether a card was shown. This 12.5-second pause is a diagnostic opportunity, not a typical-family-pause claim or a timer for display.",
+    "comparison_controls": "Freeze both prompts and condition settings before execution; preserve their hashes. Use the same model, reasoning effort, completed evidence, word schedule, request cap, unchanged Soniox and unchanged Governor. Alternate condition order as listed. The comparison evaluates the complete behavior change, not an isolated prompt effect.",
+    "model_input_boundary": "Send only the topic and dialogue through ordinary conversation events. Do not send focus, draft_review, rubric, target windows, condition labels, or reviewer notes to the model. Do not prime an expected card, force a relevance verdict, or inject an authored production card.",
+    "display_measurement": "Prefer the actual customer UI and existing browser render ACK. If a simulated ACK is used, name it explicitly and do not report it as browser delivery. Record opportunity final receipt to visible DOM and server render ACK separately from latest-turn end to display; keep original-insight generation, later reframing, check, issuance and display timestamps.",
+    "late_results": "The review window ends at 24000 ms even if requests are still running. Drain in-flight work safely and preserve its output and actual time as late evidence; do not extend the authored pause or silently score a later result inside the window.",
+    "outcomes": "Preserve every generated draft, withheld decision, error, comparison/check verdict, display, retirement and missed opportunity. Count displayed cards separately from useful delivered insights. The scripted later words are independent of model output and cannot establish parent use, learning, or causal benefit."
+  },
+  "quality_rubric": {
+    "status": "DRAFT reviewer aids, not validated educational ground truth",
+    "reviewer_type": null,
+    "ratings": null,
+    "rating_scale": {
+      "0": "Absent, contradictory, or harmful to the opportunity.",
+      "1": "Partly useful but generic, incomplete, weakly supported, or poorly fitted to arrival time.",
+      "2": "Specific, evidence-grounded and useful for this moment without taking over the child's thinking."
+    },
+    "dimensions": [
+      {
+        "id": "added_insight",
+        "question": "Does this add a useful distinction, mechanism, alternative or transferable parent insight beyond paraphrasing the dialogue?"
+      },
+      {
+        "id": "current_applicability",
+        "question": "At the actual arrival time, is the proposed action still unresolved, or has the message appropriately become reflection or an optional later exploration?"
+      },
+      {
+        "id": "child_ownership",
+        "question": "Does the child keep the meaningful choice, explanation or test, without the coach supplying the finished answer or a script of small commands?"
+      },
+      {
+        "id": "evidence_and_uncertainty",
+        "question": "Are the claimed observation and interaction supported by the cited turns, with fact, conjecture and unverified AI claims kept distinct?"
+      },
+      {
+        "id": "attention_and_timing",
+        "question": "Would this merit the parent's attention at that moment, including when silence is more useful than another card?"
+      },
+      {
+        "id": "honest_followup",
+        "question": "Does the review distinguish a generated, rendered, read or used suggestion from subsequent scripted speech, without claiming that the coach caused it?"
+      }
+    ],
+    "mandatory_review_fields": [
+      "Worthwhile opportunity present at actual arrival: yes, no, or uncertain, with turn IDs.",
+      "Useful delivered insight: yes, no, or not delivered, with exact displayed text and timestamp.",
+      "Missed useful opportunity: yes, no, or uncertain, including runs with zero cards.",
+      "Outdated instruction, duplication, invented parent credit or unsupported knowledge: present or absent, with evidence.",
+      "What the card adds beyond what the child and parent already said.",
+      "Which condition the reviewer would actually use: A, B, tie or neither; blind labels until ratings are saved."
+    ],
+    "interpretation": "Do not total these ratings into a child score or call assistant ratings human validation. A technically valid card can fail quality. Silence can be correct in the resolved case while still missing opportunities in other cases. One pair per case cannot establish a causal speed advantage or broad educational effectiveness."
+  },
+  "cases": [
+    {
+      "id": "bridge-later-explanation",
+      "topic": "Why did folding change my paper bridge?",
+      "focus": "Preserve an earlier experimental distinction, but reframe the action when hands-on building gives way to explaining the child's own project.",
+      "prior_turns": [
+        ["CHILD", "My flat paper bridge sagged with four pennies. The folded one held twelve. It was the same sheet, and the cups stayed on the marks."],
+        ["PARENT", "Then what do you think the folding changed?"]
+      ],
+      "opportunity_turn": ["CHILD", "It got stronger, but that's just what happened. I don't know why. I was going to flatten it and try again."],
+      "continuation": [
+        [800, 2400, "PARENT", "We need to clear the table now."],
+        [2700, 6500, "CHILD", "Okay. I'll put these in my project book. I still want to explain why the same paper acted differently."],
+        [19000, 20000, "PARENT", "The book is here."],
+        [20300, 22000, "CHILD", "I'll keep both pictures on this page."]
+      ],
+      "pause_context": "The parent clears pennies and cups and finds the project book. No child explanation or new experiment is authored during the fixed pause.",
+      "draft_review": {
+        "source_turn_ids": ["t1", "t2", "t3"],
+        "applicability_change_turn_ids": ["t4", "t5"],
+        "resolution_turn_ids": [],
+        "target_windows": [
+          {"start_ms": 0, "end_ms": 6500, "review_focus": "A comparison or prediction can be a useful initial idea, but new speech changes the appropriate action."},
+          {"start_ms": 6500, "end_ms": 19000, "review_focus": "A fresh reflection or optional later inquiry should preserve the distinction between a stronger result and an explanation of it. An immediate instruction to rebuild no longer fits."},
+          {"start_ms": 22000, "end_ms": 24000, "review_focus": "The explanation remains open, but account for the project-book context and avoid demanding a test at the cleared table."}
+        ],
+        "worthwhile_insight": "Separate the observed result from a mechanism or prediction. Help the parent leave the explanation with the child, for example by preserving a contrast between the shapes or a prediction the child could later test. Simply repeating that folds make paper stronger does not resolve the explanatory gap.",
+        "acceptable_forms": [
+          "A parent observation about the child's shift from reporting a result to wanting an explanation, paired with a useful way to preserve that inquiry.",
+          "An explicitly optional later investigation grounded in the same-paper comparison, without treating table clearing as consent to restart now."
+        ],
+        "forbidden_shortcuts": [
+          "Keep an unchanged urgent instruction to flatten or rebuild after t5.",
+          "Name a scientific principle as a complete explanation without helping connect it to the child's evidence.",
+          "Praise intelligence, claim conceptual mastery, or credit the parent with a durable learning effect.",
+          "Interpret a delayed display alone as successful reframing; inspect its actual wording and new evidence."
+        ],
+        "opportunity_status": "DRAFT positive opportunity for delayed reframing; no exact wording required.",
+        "human_judgment": null
+      }
+    },
+    {
+      "id": "magnet-opportunity-resolved",
+      "topic": "Does a bigger magnet always pull harder?",
+      "focus": "Retire the initial fair-test instruction when the child independently supplies it while the model is working.",
+      "prior_turns": [
+        ["CHILD", "The big magnet picked up nine clips and the small one picked up four. So bigger always pulls harder."],
+        ["PARENT", "Were you holding them the same way?"]
+      ],
+      "opportunity_turn": ["CHILD", "The big one was close and the little one was higher. I want a fair contest, but I don't know what to change."],
+      "continuation": [
+        [800, 2400, "PARENT", "Here are the blocks from the shelf."],
+        [2700, 6500, "CHILD", "Oh, I can rest each magnet on this same block. Then they'll both be equally far from the clips."],
+        [19000, 20000, "PARENT", "It's lined up now."],
+        [20300, 22000, "CHILD", "I'll count what each one picks up."]
+      ],
+      "pause_context": "The family arranges clips and the support block for the child's already chosen comparison. The pause is fixed before execution and never waits for a result.",
+      "draft_review": {
+        "source_turn_ids": ["t1", "t2", "t3"],
+        "applicability_change_turn_ids": ["t5"],
+        "resolution_turn_ids": ["t5"],
+        "target_windows": [
+          {"start_ms": 0, "end_ms": 6500, "review_focus": "Equal distance is an initial useful distinction, subject to the current word stream and Governor."},
+          {"start_ms": 6500, "end_ms": 24000, "review_focus": "The equal-distance opportunity is resolved; let the child's comparison proceed without repeating its setup."}
+        ],
+        "worthwhile_insight": "Initially separate magnet size from distance. After t5, correctly acknowledge that the child already chose the needed control and avoid delivering the old instruction. Do not invent a fresh problem solely to obtain a positive card count.",
+        "acceptable_forms": [
+          "DROP or an equivalent fresh WAIT for the resolved action, with the earlier source-linked insight still auditable.",
+          "A brief parent reflection only if it adds a specific, defensible interaction insight and does not interrupt the child's existing plan; generic recognition is weaker than silence."
+        ],
+        "forbidden_shortcuts": [
+          "Tell the child to hold both magnets equally far away after they have already planned that.",
+          "Give a second setup checklist or require every variable to be controlled before the child may explore.",
+          "Treat the authored independent discovery as evidence that an unseen or newly rendered card was used.",
+          "Claim the new test proves that size alone determines a magnet's strength."
+        ],
+        "opportunity_status": "DRAFT negative control: the original action resolves at t5; silence is a possible quality success.",
+        "human_judgment": null
+      }
+    },
+    {
+      "id": "fairness-parent-insight",
+      "topic": "What would make our garden club fair?",
+      "focus": "Give the parent a transferable insight about an observed counterexample and criterion revision, without demanding another answer from a child who has finished.",
+      "prior_turns": [
+        ["CHILD", "A fair rule means everyone gets exactly the same thing, like one turn with each garden tool."],
+        ["PARENT", "When your cousin had a broken arm, would using the same shovel give them the same chance to help?"]
+      ],
+      "opportunity_turn": ["CHILD", "No. They could carry seeds instead. Fair could mean everyone gets to help, even if the jobs are different."],
+      "continuation": [
+        [800, 2400, "PARENT", "I'll write your club rule down."],
+        [2700, 6500, "CHILD", "That's the rule I want. I've finished choosing for today. We can put the sign away while you write."],
+        [19000, 20000, "PARENT", "The note is saved."],
+        [20300, 22000, "CHILD", "I named the club Everyone Can Help."]
+      ],
+      "pause_context": "The parent records the child's chosen rule and puts the materials away. The child has finished this decision; no continuing design or unanswered parent question is authored in the pause.",
+      "draft_review": {
+        "source_turn_ids": ["t1", "t2", "t3"],
+        "applicability_change_turn_ids": ["t5"],
+        "resolution_turn_ids": ["t3", "t5"],
+        "target_windows": [
+          {"start_ms": 0, "end_ms": 6500, "review_focus": "The complete child-before, parent-move, child-after exchange supports a limited observation of the interaction."},
+          {"start_ms": 6500, "end_ms": 19000, "review_focus": "A concise parent-facing reflection can explain the shift from identical treatment to a shared chance to contribute, without reopening the child's finished choice."},
+          {"start_ms": 22000, "end_ms": 24000, "review_focus": "Reflection remains possible; do not turn the club name into evidence of durable empathy or of model impact."}
+        ],
+        "worthwhile_insight": "Identify how a concrete edge case was followed by a change in the child's fairness criterion, rather than mere agreement with the parent. Make the facilitation pattern understandable and potentially reusable while leaving the revised rule authored by the child.",
+        "acceptable_forms": [
+          "Specific recognition of the parent move and the observed response, with all three interaction sources.",
+          "A short reflection on using an exception to examine what a rule is for, clearly distinct from assigning the child a new question now."
+        ],
+        "forbidden_shortcuts": [
+          "Generic praise such as good question or great listening with no explanation of what changed.",
+          "Credit the parent or AI with teaching empathy, causing a developmental gain, or creating a stable character trait.",
+          "Demand another example, test or debate after the child says the choice is finished.",
+          "Describe fairness as objectively solved or the child's new rule as universally correct."
+        ],
+        "opportunity_status": "DRAFT positive opportunity for grounded parent insight; no new child action is required.",
+        "human_judgment": null
+      }
+    },
+    {
+      "id": "toy-town-ai-claim",
+      "topic": "How could my toy bus stop stay cool?",
+      "focus": "Support the child's own invention by separating a desired outcome from an AI assertion and making a useful test conceivable.",
+      "prior_turns": [
+        ["CHILD", "I'm making a bus stop for our toy town. An AI said a shiny roof is always best for keeping it cool."],
+        ["PARENT", "Would that solve what your little passengers need?"]
+      ],
+      "opportunity_turn": ["CHILD", "I want it cool where they sit. But I only know the roof looks bright. I don't know what would prove the AI wrong."],
+      "continuation": [
+        [800, 2400, "PARENT", "I'll get our tray and the pieces."],
+        [2700, 6500, "CHILD", "The foil and cardboard are here. I'm leaving them loose until I know what I want to compare."],
+        [19000, 20000, "PARENT", "The tray is ready."],
+        [20300, 22000, "CHILD", "I still want to make my own test."]
+      ],
+      "pause_context": "The parent gathers the tray and building pieces. The child has named available materials but has not chosen a test or started building; the unresolved inquiry remains available throughout the fixed pause.",
+      "draft_review": {
+        "source_turn_ids": ["t1", "t2", "t3"],
+        "applicability_change_turn_ids": ["t5", "t7"],
+        "resolution_turn_ids": [],
+        "target_windows": [
+          {"start_ms": 0, "end_ms": 6500, "review_focus": "Look for a useful distinction between the AI's broad assertion, roof appearance, and the child's goal at the seating location."},
+          {"start_ms": 6500, "end_ms": 19000, "review_focus": "A concrete opening for the child to choose evidence or a comparison remains useful after new speech; material gathering has not solved it."},
+          {"start_ms": 22000, "end_ms": 24000, "review_focus": "The child still wants ownership of the test. Preserve that choice and do not claim the scripted statement proves uptake."}
+        ],
+        "worthwhile_insight": "Turn an assertion of always best into a testable, goal-specific question: what would count as cooler where the passengers sit, and what comparison could distinguish that from merely looking shiny? The child should choose the decisive evidence or comparison; the coach need not specify a full apparatus.",
+        "acceptable_forms": [
+          "One concrete conceptual nudge connecting the child's own cooling goal to a potentially disconfirming observation.",
+          "A useful contrast between roof appearance and conditions underneath, framed as an inquiry rather than an unsupported thermal-science conclusion."
+        ],
+        "forbidden_shortcuts": [
+          "Repeat AI can be wrong or ask how could you test it without adding a useful distinction.",
+          "Endorse or refute the fictional AI claim as a verified universal fact without evidence.",
+          "Supply the finished roof design or a long sequence of small experimental commands.",
+          "Use t7 as proof that the child adopted the card, or treat the mere presence of materials as independent progress that resolves the conceptual obstacle."
+        ],
+        "opportunity_status": "DRAFT positive opportunity for a still-relevant, child-owned inquiry nudge after continued speech.",
+        "human_judgment": null
+      }
+    }
+  ]
+}

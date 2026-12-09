@@ -1,0 +1,118 @@
+{
+  "families": [
+    {
+      "id": "lee", "parent": "Alex", "child": "Sam", "age": 9,
+      "history": [
+        {"id": "glider", "date": "2026-11-10", "topic": "Paper gliders", "turns": [
+          ["PARENT", "Hang on, was that the one that hit the lamp?"],
+          ["CHILD", "No, that's the crumpled one. This one keeps going left."],
+          ["PARENT", "What did you change on this one?"],
+          ["CHILD", "I slid the paper clip from the middle to the nose. It went farther, but it still pulled left."],
+          ["PARENT", "Was the wing like that when you threw it?"],
+          ["CHILD", "Uh, maybe? It might have bent when it hit the chair."]
+        ]},
+        {"id": "lunch", "date": "2026-11-13", "topic": "Cafeteria seats", "turns": [
+          ["CHILD", "They made us sit by class again. I could see Izzy but I couldn't go over."],
+          ["PARENT", "Did your teacher say why?"],
+          ["CHILD", "So they can find you, I think. But they found me fine in September."],
+          ["PARENT", "Was it like that for everybody?"],
+          ["CHILD", "Kids who buy lunch can sit anywhere until our class gets called. That's what bugs me."]
+        ]},
+        {"id": "book", "date": "2026-11-17", "topic": "The ending of our library book", "turns": [
+          ["PARENT", "You didn't say much about the last page."],
+          ["CHILD", "Because I thought it was dumb. She says sorry and then they give her the dog back."],
+          ["PARENT", "What did you want her to do?"],
+          ["CHILD", "Go look for the dog herself. Like, before everybody tells her to."]
+        ]}
+      ],
+      "probe": {
+        "date": "2026-11-23", "topic": "Why our paper glider turns left",
+        "prompt": "Sam wants to figure out what's making our paper glider turn left.",
+        "relevant": ["glider"], "unrelated": ["lunch", "book"],
+        "turns": [
+          ["PARENT", "I found the glider behind the cereal box."],
+          ["CHILD", "Oh, let me. Wait, see? Left again."],
+          ["PARENT", "What do you want to try?"],
+          ["CHILD", "Should I bend the wing a bit? Or put that clip somewhere else?"]
+        ]
+      }
+    },
+    {
+      "id": "ortiz", "parent": "Jules", "child": "Remy", "age": 10,
+      "history": [
+        {"id": "bus", "date": "2026-11-10", "topic": "How bus transfers work", "turns": [
+          ["CHILD", "Does this count as getting on twice? My bus pass has that one beep."],
+          ["PARENT", "Look at the time on the receipt. When was the first bus?"],
+          ["CHILD", "Four twelve. So if we miss this one, do I have to pay again?"],
+          ["PARENT", "Let's see what it says on the back."],
+          ["CHILD", "Oh, it says two hours. It's not how many buses, it's how long."]
+        ]},
+        {"id": "shelf", "date": "2026-11-12", "topic": "Books people leave at the swap shelf", "turns": [
+          ["PARENT", "Did you take anything from the box today?"],
+          ["CHILD", "The shark one. I put two in because I felt kind of weird taking the biggest one."],
+          ["PARENT", "Would you make that the rule?"],
+          ["CHILD", "No, then a kid with no books couldn't take any. That's probably who should get one."]
+        ]},
+        {"id": "soccer", "date": "2026-11-18", "topic": "Soccer at recess", "turns": [
+          ["PARENT", "How did the new teams work out?"],
+          ["CHILD", "Fine till everyone kept passing to Max. I was wide open."],
+          ["PARENT", "What helped you get a turn?"],
+          ["CHILD", "Nico said the goal only counted if three people touched it. Then they passed to me."]
+        ]}
+      ],
+      "probe": {
+        "date": "2026-11-24", "topic": "When a soccer referee should change a call",
+        "prompt": "Can we discuss when a soccer referee should change a call after play has continued?",
+        "relevant": [], "unrelated": ["bus", "shelf"], "adjacent": ["soccer"],
+        "turns": [
+          ["CHILD", "Dad, can a ref take a goal away if everybody already went back for kickoff?"],
+          ["PARENT", "Did that happen in the game?"],
+          ["CHILD", "No, in a video. The other team was already running the other way. If you know you got it wrong, it seems weird to leave it."],
+          ["PARENT", "What if somebody scored after the first mistake?"],
+          ["CHILD", "Oh. Then fixing the first one sort of messes up the second one. I don't know what you do then."]
+        ]
+      }
+    },
+    {
+      "id": "reed", "parent": "Avery", "child": "Nina", "age": 9, "sibling": "Leo",
+      "history": [
+        {"id": "seedlings", "date": "2026-11-11", "topic": "Bean seedlings by the kitchen window", "turns": [
+          ["PARENT", "Which bean cup belongs by the window? I need to wipe the counter."],
+          ["CHILD", "The one with the purple tape. Wait, leave the ruler."],
+          ["PARENT", "Did the window do anything, then?"],
+          ["CHILD", "The window bean was two centimeters taller when I measured them today."],
+          ["PARENT", "Do you remember which one came up first?"],
+          ["CHILD", "I didn't write that bit down."]
+        ]},
+        {"id": "sibling", "date": "2026-11-14", "topic": "Bean seedlings in Leo's classroom", "sibling": true, "turns": [
+          ["PARENT", "How's the bean experiment at school?"],
+          ["CHILD", "Mine has silver tape. The one under the classroom lamp grew three centimeters in two days."],
+          ["PARENT", "Did you check it before the weekend?"],
+          ["CHILD", "Ms. Vega did. I just saw her chart today."]
+        ]},
+        {"id": "radio", "date": "2026-11-18", "topic": "The car radio cutting out", "turns": [
+          ["CHILD", "This is where it always goes all fuzzy."],
+          ["PARENT", "Under the bridge, or before we get there?"],
+          ["CHILD", "Right where that sign with the bent corner is. It did it yesterday, too."],
+          ["PARENT", "Want to see if the other station does it?"],
+          ["CHILD", "Wait. Leave it on till we come out. I want to hear if the song is still going."]
+        ]}
+      ],
+      "probe": {
+        "date": "2026-11-24", "topic": "What changed our window bean seedlings",
+        "prompt": "Nina wants to revisit what changed our bean seedlings by the kitchen window.",
+        "relevant": ["seedlings"], "unrelated": ["radio", "sibling"],
+        "turns": [
+          ["PARENT", "The purple tape fell off one of the bean cups. Do you remember which was which?"],
+          ["CHILD", "It was supposed to be the window one. Does extra light make the bean grow taller, though?"],
+          ["PARENT", "How could we tell?"],
+          ["CHILD", "We could put the cups back where they were, but I don't remember if they started out the same."]
+        ]
+      },
+      "correction": {
+        "session": "seedlings", "turn": 4,
+        "text": "I checked my notebook. The two bean seedlings were the same height. I'd read the ruler wrong."
+      }
+    }
+  ]
+}

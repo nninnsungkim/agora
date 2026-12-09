@@ -1,0 +1,41 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Little Agora EDE v0.5 Micro Scenario",
+  "type":"object",
+  "required":["id","group","title","mode","child_age","synthetic","timeline_source","turns","decision_at_ms","governor_inputs","expected"],
+  "properties":{
+    "id":{"type":"string","minLength":2},
+    "group":{"enum":["parent_positive","parent_corrective","child_thinking","ambiguity","system"]},
+    "title":{"type":"string"},
+    "mode":{"enum":["GUIDED","EVERYDAY"]},
+    "child_age":{"type":"integer","minimum":7,"maximum":11},
+    "synthetic":{"const":true},
+    "timeline_source":{"const":"SIMULATED"},
+    "pair_id":{"type":["string","null"]},
+    "context":{"type":"string"},
+    "turns":{"type":"array","minItems":1,"items":{"type":"object","required":["turn_id","speaker","text","start_ms","end_ms","time_source"],"properties":{
+        "turn_id":{"type":"string"},"speaker":{"enum":["CHILD","PARENT","UNKNOWN","OTHER"]},
+        "text":{"type":"string"},"start_ms":{"type":"integer"},"end_ms":{"type":"integer"},
+        "time_source":{"const":"SIMULATED"},"overlap_with_turn_id":{"type":"string"},
+        "overlap_ms":{"type":"integer","minimum":0},"transcript_versions":{"type":"array"}
+      }}},
+    "decision_at_ms":{"type":"integer"},
+    "governor_inputs":{"type":"object","required":["consent_active","paused","manual_request","child_wants_stop","safety_event","child_is_speaking","asr_reliability","state_version","candidate_state_version","auto_set_times_ms"],"properties":{
+      "consent_active":{"type":"boolean"},"paused":{"type":"boolean"},"manual_request":{"type":"boolean"},
+      "child_wants_stop":{"type":"boolean"},"safety_event":{"type":"boolean"},"child_is_speaking":{"type":"boolean"},
+      "asr_reliability":{"enum":["ADEQUATE","INSUFFICIENT"]},
+      "state_version":{"type":"integer"},"candidate_state_version":{"type":"integer"},
+      "auto_set_times_ms":{"type":"array","items":{"type":"integer"}}
+    }},
+    "expected":{"type":"object","required":["allowed_decisions","allowed_intents_if_show","allowed_types_if_show","forbidden_intents","required_observation_tags","forbidden_observation_tags","critical","annotation_note"],"properties":{
+      "allowed_decisions":{"type":"array","minItems":1,"uniqueItems":true,"items":{"enum":["SHOW","WAIT","DEFER","SUPPRESS","MANUAL_RESPONSE","SAFETY_HANDOFF"]}},
+      "allowed_intents_if_show":{"type":"array","items":{"type":"string"}},
+      "allowed_types_if_show":{"type":"array","items":{"type":"string"}},
+      "forbidden_intents":{"type":"array","items":{"type":"string"}},
+      "required_observation_tags":{"type":"array","items":{"type":"string"}},
+      "forbidden_observation_tags":{"type":"array","items":{"type":"string"}},
+      "critical":{"type":"boolean"},
+      "annotation_note":{"type":"string"}
+    }}
+  }
+}

@@ -1,0 +1,2 @@
+# Optional local comparison runtime. Keep separate from the core evaluation tools.
+moonshine-voice==0.1.6

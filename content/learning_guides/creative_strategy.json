@@ -1,1 +1,78 @@
-[]
+[
+  {
+    "id": "LG203",
+    "educational_opportunity": "Work out which part of a route still works when a door closes and choose what to try next.",
+    "title": "Last Pod Out",
+    "kind": "math",
+    "interest": "space",
+    "age_min": 8,
+    "age_max": 11,
+    "opening": "That moon base has one escape pod and two doors into it. As soon as you take your first step, I'll lock one of those doors. Can you still reach the pod in three moves?",
+    "session_guide": {
+      "minutes": 12,
+      "materials": ["Paper", "Pencil", "A coin or button for the astronaut"],
+      "explore": "Describe the corridors aloud first: Start connects to Red and Blue. Red connects to Silver. Blue connects to Silver and Gold. Silver and Gold each have a door into the Pod. Corridors work both ways; each crossing costs one move. Once the child chooses Red or Blue, close either door into the Pod and let them finish. For a rematch, make a map together with a dot for every room and a line for each corridor. Cross out a different Pod door each time. Can the same first move work either way? If they picked that move on the first try, let them use the map to show what could have gone wrong with the other one.",
+      "wrap_up": "Switch roles for one last escape. The child can add or erase one corridor before you start, leaving the two Pod doors as they are. Let them lock a Pod door after your first move and see whether their change saves or traps you."
+    },
+    "source": {
+      "title": "Fifteen",
+      "publisher": "Beast Academy Playground, Art of Problem Solving",
+      "url": "https://beastacademy.com/playground/fifteen",
+      "rights_label": "Reference only",
+      "rights_url": "https://beastacademy.com/terms",
+      "adaptation": "Little Agora wrote this escape game and corridor map. The reference illustrates how representing the same game in another way can reveal a strategy."
+    },
+    "prepared_investigations": [
+      {
+        "id": "escape-redraw-the-corridors",
+        "distinction": "A map can keep several possible routes visible at once.",
+        "move": "If the family is losing track of the spoken corridors, have the child draw just the rooms they can reach from their first move. Then let them choose which Pod door to cross out and replay the escape.",
+        "skip_when": "The child is already keeping track of the possible routes and testing door closures."
+      },
+      {
+        "id": "escape-short-versus-reliable",
+        "distinction": "A route that works once may depend on the one door that stays open.",
+        "move": "If the child has a three-move escape, ask them to replay from the same first step with the opposite door locked. See if they can still get there in three.",
+        "skip_when": "The child already checked that the same first move works with either door closed."
+      }
+    ]
+  },
+  {
+    "id": "LG206",
+    "educational_opportunity": "Choose a part of the tray to change after a tricky carry and decide when it is ready for another trip.",
+    "title": "One-Handed Room Service",
+    "kind": "building",
+    "interest": "inventions",
+    "age_min": 7,
+    "age_max": 11,
+    "opening": "Room service! I need these three things carried around that corner, and the waiter only has one hand free. Can you make me a tray out of one piece of paper?",
+    "session_guide": {
+      "minutes": 15,
+      "materials": ["Paper", "Tape", "Three small, dry, unbreakable objects", "A book to mark the turn"],
+      "explore": "Let the child pick three objects, including one that can roll. Set a start and a delivery spot on the table, with a book to go around. Give the child paper and tape and let them design the tray. Carry it yourself using one hand, without touching the cargo directly. After the trip, name one thing you actually saw, such as an object rolling off at the turn. Let the child choose one change and try the same trip with the same cargo. If the first design works, the child can call it done or pick one new order to try with the same tray.",
+      "wrap_up": "Make the final delivery. The child checks what arrived and decides which version the waiter keeps. If you tested two designs, let them point to one thing from the trips that helped them choose."
+    },
+    "source": {
+      "title": "Austin’s Butterfly: Models, Critique, and Descriptive Feedback",
+      "publisher": "EL Education, with student work from Anser Charter School",
+      "url": "https://modelsofexcellence.eleducation.org/projects/austins-butterfly-drafts",
+      "rights_label": "Reference only",
+      "rights_url": "https://www.eleducation.org/resources/leaders-of-their-own-learning-chapter-4-models-critique-and-descriptive-feedback/",
+      "adaptation": "Little Agora wrote this delivery task and tray test. The classroom example illustrates how specific feedback can give a child something concrete to change on the next attempt."
+    },
+    "prepared_investigations": [
+      {
+        "id": "tray-find-the-moment-it-fails",
+        "distinction": "The moment a problem appears can point to the part that needs attention.",
+        "move": "If something slips, ask where it first moved. Let the child choose whether to try just that corner, ask for a steady hand, change the tray, or leave it for another day.",
+        "skip_when": "The child is trying their own fix, has asked to pause, or has chosen a different goal."
+      },
+      {
+        "id": "tray-repeat-the-trouble-spot",
+        "distinction": "Repeating the same trip makes it easier to see what a revision changed.",
+        "move": "If a new tray is ready, offer the original cargo and route for a retest. Ask the child to look back at the exact place they had trouble.",
+        "skip_when": "The child already ran a comparable test and noticed what changed, or is happy with the result."
+      }
+    ]
+  }
+]

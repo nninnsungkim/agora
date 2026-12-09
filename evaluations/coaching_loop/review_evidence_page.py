@@ -1,0 +1,87 @@
+"""Render recorded reviewer decisions and continuing browser delivery separately."""
+import argparse
+from copy import deepcopy
+import json
+from pathlib import Path
+from .deep_nudge_review import prepare
+
+
+PAGE=r'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Little Agora · Review evidence</title><style>
+[hidden]{display:none!important}:root{font:16px/1.5 system-ui,sans-serif;color:#203d32;background:#f4f3ed}*{box-sizing:border-box}body{margin:0}main{max-width:1320px;margin:auto;padding:28px}h1{font-size:30px}h2{font-size:22px;margin:24px 0 8px}h3{font-size:17px;margin:0 0 10px}p{margin:9px 0}.muted{color:#69786e;font-size:13px}.notice{padding:14px 18px;background:#e6ecdf;border-radius:7px;margin:15px 0}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.columns{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:#fffef9;border:1px solid #d4ddce;border-radius:9px;padding:18px;min-width:0}button,select,textarea{font:inherit;color:inherit;border:1px solid #b8c5b3;border-radius:5px;background:#fffef9;padding:8px 10px}button,select{cursor:pointer}button:disabled{opacity:.5}textarea{width:100%;min-height:90px}.transcript{max-height:330px;overflow:auto;padding:10px 0;border-block:1px solid #dce3d5}.turn{padding:6px 0}.who{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#667866}.partial{font-style:italic;color:#738373}.card{padding:15px;border-left:4px solid #43785c;background:#edf2e7;margin:12px 0}.empty{border-color:#bac3b3;background:#f0f1ea}.tag{font-size:12px;font-weight:700;letter-spacing:.05em}details{margin:14px 0}summary{cursor:pointer}pre{font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:450px;overflow:auto;background:#f0f2e9;padding:12px;border-radius:5px}input[type=range]{width:100%;accent-color:#43785c;margin-top:15px}a{color:#2b6751}.error{color:#9b412f}.field{display:grid;gap:7px;margin:12px 0}footer{font-size:13px;color:#6a796f;margin:24px 0}@media(max-width:850px){main{padding:18px}.columns{grid-template-columns:1fr}}
+</style><main><div class="tag" id="mode"></div><h1>Is the review preserving useful help?</h1>
+<p id="summary" class="muted"></p><div class="notice">Two separate tests: <strong>identical saved drafts</strong> isolate the review decision; <strong>fresh continuing conversations</strong> measure what actually reaches the parent. Neither establishes child benefit.</div>
+<div class="row"><button id="prev">Previous</button><span id="position"></span><button id="next">Next</button><select id="case" aria-label="Conversation"></select></div><h2 id="topic"></h2>
+<section id="fixedSection"><h2>1. Archived draft and conversation evidence</h2><p class="muted" id="fixedNote">New review responses to an archived draft at turn t5. These are fixed-input judgments, not new coaching generation or display measurements.</p>
+<div class="panel"><div id="fixedTranscript" class="transcript"></div><h3 style="margin-top:16px">Original unshown draft</h3><div id="draft" class="card"></div></div>
+<div id="fixed" class="columns" style="margin-top:18px"></div></section>
+<h2 id="freshTitle">2. Fresh coaching while the conversation continues</h2><p class="muted">Current engine only. Independent word arrivals; unchanged scripted pause from +6.5 to +19 seconds; speech then resumes. Full delay starts at the initial opportunity, not the latest review call.</p>
+<div class="row"><button id="play">Play from start</button><button id="restart">Restart</button><button id="result">Captured result</button><span id="clock" class="muted"></span></div><input type="range" id="scrub" min="0" step="1" aria-label="Replay time"><div id="fresh"></div>
+<details><summary>All fresh requests, decisions and execution limits</summary><pre id="trace"></pre></details>
+<section class="panel"><h3>Your review</h3><p class="muted">Blank until you enter it. Open labels, not a blind comparison.</p><div class="columns"><div class="field"><label for="preference">Which fixed-input review would you use?</label><select id="preference"><option value="">Not reviewed</option><option>Prior</option><option>Current</option><option>Tie</option><option>Neither</option><option>Uncertain</option></select></div><div class="field"><label for="freshQuality">Actual delivered result</label><select id="freshQuality"><option value="">Not reviewed</option><option>Useful</option><option>Partly useful</option><option>Too shallow</option><option>No card — appropriate silence</option><option>No card — missed opportunity</option><option>Uncertain</option></select></div></div><div class="field"><label for="notes">What did the coach add, miss, or misunderstand?</label><textarea id="notes"></textarea></div><button id="export">Export entered review</button><span id="saved" class="muted"></span></section>
+<p><a href="audit.json">Raw audit</a> · <a href="protocol.json">Protocol</a> · <a href="matched-inputs.json">Exact matched inputs</a></p>
+<footer>Model explanations are judgments, not validated educational scores. Known development cases, fictional speech, no audio. Render ACK proves delivery—not reading, use or learning. Later dialogue was fixed before outputs and cannot show an effect of the card. Budget stops and stale results remain visible. Card retirement uses server CLEAR evidence, not a measured DOM removal time.</footer></main><script>
+'use strict';const DATA=__DATA__;const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sec=v=>Number.isFinite(v)?(v/1000).toFixed(2)+' s':'unmeasured';
+let index=Math.max(0,DATA.cases.findIndex(c=>c.id===location.hash.slice(1))),at=24000,playing=false,last=0,ratings={};const key='agora-review-evidence-'+DATA.id+'-'+DATA.mode;
+try{ratings=JSON.parse(localStorage.getItem(key)||'{}')}catch{}
+const current=()=>DATA.cases[index];const limit=()=>{const r=current().fresh;return Math.max(24000,r?.elapsed_ms||0,...(r?.requests||[]).map(q=>(q.completed_at_ms??q.started_at_ms)-r.anchor_ms))};
+function turns(rows){return rows.map(t=>`<div class="turn ${t.event_type==='TRANSCRIPT_PARTIAL'?'partial':''}"><div class="who">${esc(t.speaker)} · ${esc(t.turn_id)}${Number.isFinite(t.offset_ms)?' · '+sec(t.offset_ms):''}${t.event_type==='TRANSCRIPT_PARTIAL'?' · arriving words':''}</div>${esc(t.text)}</div>`).join('')}
+function review(row){if(!row)return '<article class="panel">No captured review.</article>';const out=row.output||{},response=out.response?.guidance?.message||out.guidance?.message;return `<article class="panel"><h3>${row.condition==='prior'?'Prior review':'Current evidence review'}</h3><div class="tag">${esc(out.verdict||'NO RESPONSE')}</div><p class="muted">Request time ${sec(row.elapsed_ms)}. No card was delivered in this fixed-input test.</p>${row.error||row.validation_error?'<p class="error">'+esc(row.error||row.validation_error)+'</p>':''}<p>${esc(out.reason||'No reason returned.')}</p><div class="card ${response?'':'empty'}">${response?esc(response):'No guidance selected.'}</div>${out.alternative?'<p><strong>Alternative:</strong> '+esc(out.alternative)+'</p>':''}${out.interaction?'<h3>What the evidence establishes</h3><pre>'+esc(JSON.stringify(out.interaction,null,2))+'</pre><h3>What the selected message adds</h3><pre>'+esc(JSON.stringify(out.contribution,null,2))+'</pre>':''}<details><summary>Complete actual response</summary><pre>${esc(JSON.stringify(out,null,2))}</pre></details></article>`}
+function fresh(){const r=current().fresh;if(!r){$('fresh').innerHTML='<p>No fresh run captured.</p>';return}const rows=new Map(current().prior_turns.map((x,i)=>['t'+(i+1),{turn_id:'t'+(i+1),speaker:x[0],text:x[1]}]));for(const e of r.transcript)if(e.offset_ms<=at)rows.set(e.turn_id,e);
+const card=[...(r.cards||[])].reverse().find(c=>c.visible_offset_ms<=at&&(c.cleared_offset_ms===null||c.cleared_offset_ms>at));const completed=r.requests.filter(q=>q.completed_at_ms-r.anchor_ms<=at),lastReq=completed.at(-1),decision=r.decisions.filter(d=>d.decided_at_ms-r.anchor_ms<=at).at(-1),budget=r.budget_blocks.filter(b=>b.at_ms-r.anchor_ms<=at).length;
+const selected=lastReq?.output?.guidance?.message||lastReq?.output?.response?.guidance?.message;
+const selection=lastReq?'<h3>Latest model selection — not a displayed card</h3><p>'+esc(selected||lastReq.output?.reason||lastReq.error||'No guidance selected.')+'</p>':'';
+const visible=card?`<div class="card"><div class="tag">Actually displayed</div><p>${esc(card.message)}</p><div class="muted">Opportunity → DOM ${sec(card.dom_offset_ms)} · render ACK ${sec(card.ack_offset_ms)} · latest final → ACK ${sec(card.latest_final_delay_ms)}</div>${card.screenshot_url?'<p><a href="'+esc(card.screenshot_url)+'">Captured browser screen</a></p>':''}</div>`:'<div class="card empty">'+(r.harness_error?'Display timeline is incomplete for this run.':'No displayed card at this time.')+'</div>';
+$('fresh').innerHTML=`<div class="columns"><article class="panel"><h3>Conversation received</h3><div class="transcript">${turns([...rows.values()])}</div></article><article class="panel"><h3>Parent screen</h3>${visible}<p class="muted">Latest decision: ${esc((decision?.reason_codes||[]).join(', ')||'none yet')}${budget?' · '+budget+' local budget stop(s)':''}</p>${selection}${lastReq?'<details><summary>Raw last model response</summary><pre>'+esc(JSON.stringify(lastReq.output,null,2))+'</pre></details>':''}</article></div>`;
+if(r.harness_error){const screens=(r.screen_evidence||[]).map(s=>'<div class="card"><div class="tag">Captured screen before run failure</div><p>'+esc(s.message)+'</p><a href="'+esc(s.url)+'">Actual browser screenshot</a><p class="muted">Screenshot evidence only; full DOM/render-ACK timing was not retained.</p></div>').join('');$('fresh').innerHTML='<p class="notice error">Capture failed: '+esc(r.harness_error)+'. Missing final measurements are not deliberate silence.</p>'+$('fresh').innerHTML+screens;}
+const readable=completed.map(q=>{const o=q.output||{},m=o.guidance?.message||o.response?.guidance?.message;return '<div class="panel" style="margin-top:10px"><div class="tag">'+esc(q.task)+' · '+esc(o.verdict||(m?'DRAFT':'NO GUIDANCE'))+' · +'+sec(q.completed_at_ms-r.anchor_ms)+'</div><p>'+esc(m||o.reason||q.error||'No guidance selected.')+'</p><p class="muted">Model output; approval and display are separate.</p></div>'}).join('');if(readable)$('fresh').innerHTML+='<details><summary>All completed drafts and review selections ('+completed.length+')</summary>'+readable+'</details>';
+const captured=(r.cards||[]).map(c=>`<div class="card"><p>${esc(c.message)}</p><span class="muted">Actual render ACK +${sec(c.ack_offset_ms)}${c.cleared_offset_ms!==null?' · later retired':''}</span></div>`).join('');if(captured)$('fresh').innerHTML+='<details><summary>All captured displayed cards ('+r.cards.length+')</summary>'+captured+'</details>';
+$('trace').textContent=JSON.stringify({requests:r.requests,decisions:r.decisions,budget_blocks:r.budget_blocks,feed_errors:r.feed_errors,browser_errors:r.browser_errors},null,2);$('clock').textContent='+'+sec(at);$('scrub').value=at;$('play').textContent=playing?'Pause':'Play from start';for(const el of document.querySelectorAll('#fresh .transcript'))el.scrollTop=el.scrollHeight;}
+function load(){$('fixedSection').hidden=DATA.fixed_count===0;$('preference').closest('.field').hidden=DATA.fixed_count===0;if(!DATA.fixed_count){document.querySelector('h1').textContent='What does the coach add?';$('freshTitle').textContent='Fresh coaching while the conversation continues';document.querySelector('.notice').textContent='Fresh generation and review during continuing fictional dialogue. Actual display is separate from an unshown suggestion. Child benefit is not measured.'}playing=false;at=limit();const c=current();$('topic').textContent=c.topic;$('position').textContent=(index+1)+' / '+DATA.cases.length;$('case').value=index;$('prev').disabled=index===0;$('next').disabled=index===DATA.cases.length-1;$('scrub').max=limit();$('fixedTranscript').innerHTML=turns(c.input.current_context.session_evidence);$('draft').textContent=c.input.original_draft.guidance?.message||'No original draft';$('fixed').innerHTML=c.fixed_planned?c.fixed_conditions.map(name=>review(c.reviews.find(x=>x.condition===name))).join(''):'<p class="notice">No fixed-review call was planned for this case in this phase. Its fresh continuing run is below.</p>';$('fixedNote').textContent=c.fixed_conditions.length===1?'Current-only review of the same archived t5 input. This phase contains no paired prior review. Earlier revision results are separate.':'Review responses to the same archived draft at t5; no new generation or display measurement in this section.';for(const id of ['preference','freshQuality','notes'])$(id).value=ratings[c.id]?.[id]||'';$('saved').textContent='';fresh()}
+function save(){ratings[current().id]=Object.fromEntries(['preference','freshQuality','notes'].map(id=>[id,$(id).value]));try{localStorage.setItem(key,JSON.stringify(ratings));$('saved').textContent=' Saved locally.'}catch{$('saved').textContent=' Export to save your review.'}}
+$('mode').textContent=DATA.mode.includes('FIXTURE')?'AUTHORED FIXTURE — NOT MODEL QUALITY':'ACTUAL MODEL RESPONSES — FICTIONAL TEXT';$('summary').textContent=`${DATA.paid_calls} recorded paid dispatches; ${DATA.fixed_count} fixed-input reviews and ${DATA.fresh_count} fresh run records. Status: ${DATA.status}. Human review and child benefit are unmeasured.`+(DATA.possible_unrecorded?` Earlier logging gap: up to ${DATA.possible_unrecorded} additional attempts may be unrecorded; conservative ceiling ${DATA.attempt_ceiling}.`:'')+(DATA.retest?' Separate revised-review phase: two-call fresh cap can prevent recovery. Earlier phase reserves 14 recorded + 3 possible attempts; this phase is capped at 9.':'');
+$('case').innerHTML=DATA.cases.map((c,i)=>`<option value="${i}">${esc(c.topic)}</option>`).join('');$('case').onchange=()=>{index=Number($('case').value);load()};$('prev').onclick=()=>{index--;load()};$('next').onclick=()=>{index++;load()};$('play').onclick=()=>{if(at>=limit())at=0;playing=!playing;fresh()};$('restart').onclick=()=>{playing=false;at=0;fresh()};$('result').onclick=()=>{playing=false;at=limit();fresh()};$('scrub').oninput=()=>{playing=false;at=Number($('scrub').value);fresh()};for(const id of ['preference','freshQuality','notes'])$(id).oninput=save;
+$('export').onclick=()=>{save();const blob=new Blob([JSON.stringify({schema_version:'coaching.review-evidence-human.v1',audit_id:DATA.id,labels:'OPEN_NOT_BLINDED',reviewer:'HUMAN_SELF_ENTERED_NOT_VERIFIED',ratings,child_benefit:'NOT_MEASURED'},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='little-agora-review-evidence.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+function tick(t){if(playing){at=Math.min(limit(),at+t-last);if(at>=limit())playing=false;fresh()}last=t;requestAnimationFrame(tick)}load();requestAnimationFrame(tick);
+</script></html>'''
+
+
+def build(audit_path):
+    path=Path(audit_path);folder=path.parent
+    audit=json.loads(path.read_text(encoding='utf-8'))
+    protocol=json.loads((folder/'protocol.json').read_text(encoding='utf-8'))
+    matched=json.loads((folder/'matched-inputs.json').read_text(encoding='utf-8'))
+    # Reuse only timestamp normalization; actual conditions and labels stay current.
+    normalized=deepcopy(audit)
+    for row in normalized['runs']:
+        row['condition']='deeper_nudge'
+    fresh=prepare(normalized,protocol)['cases']
+    cases=[]
+    for c in protocol['cases']:
+        source=next(x for x in matched if x['case_id']==c['id'])
+        row=next(x for x in fresh if x['id']==c['id'])
+        current=next((r for r in row['runs'] if not r.get('missing')),None)
+        if current:
+            current['condition']='current'
+            raw=next(r for r in audit['runs'] if r['case_id']==c['id'])
+            current['screen_evidence']=[dict(message=s['message'],
+                url=raw.get('artifact_folder','')+'/'+s['path']) for s in raw.get('screenshots',[])]
+        planned=c['id'] in protocol.get('fixed_review',{}).get('planned_case_ids',[case['id'] for case in protocol['cases']])
+        cases.append(dict(id=c['id'],topic=c['topic'],prior_turns=c['prior_turns'],input=source['input'],
+            fixed_planned=planned,fixed_conditions=protocol.get('fixed_review',{}).get('conditions',['prior','current']) if planned else [],
+            reviews=[r for r in audit['fixed_reviews'] if r['case_id']==c['id']],fresh=current))
+    data=dict(id=protocol['id'],mode=audit['mode'],paid_calls=audit['paid_calls'],
+              fixed_count=len(audit['fixed_reviews']),fresh_count=len(audit['runs']),cases=cases,
+              status=audit['status'],possible_unrecorded=audit.get('possible_unrecorded_paid_attempts',0),
+              attempt_ceiling=audit.get('paid_attempts_upper_bound'),retest=protocol.get('focused_retest',False))
+    encoded=json.dumps(data,ensure_ascii=False).replace('<','\\u003c')
+    output=folder/'review.html'
+    output.write_text(PAGE.replace('__DATA__',encoded),encoding='utf-8')
+    return output
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('audit',type=Path)
+    print(build(parser.parse_args().audit))

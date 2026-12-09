@@ -1,0 +1,97 @@
+{
+  "mode": "AUTHORED_PROVIDER_LOGICAL_CLOCK",
+  "turns": [
+    [
+      "P",
+      "Leo, here's a puzzle. A museum found a dinosaur skeleton, almost the whole body, but no head. The scientists have two ideas for what the head looked like, and both fit the little pieces they found. The museum has to put up a picture next week. What should people see?"
+    ],
+    [
+      "C",
+      "The scary one. With the big teeth."
+    ],
+    [
+      "P",
+      "Hmm. What could the museum show people about the other possible head?"
+    ],
+    [
+      "C",
+      "Um, a small picture in the corner? But the big picture is the scary one."
+    ],
+    [
+      "P",
+      "If somebody only sees the big scary picture, what would they think about which head it had?"
+    ],
+    [
+      "C",
+      "That it had the scary head. But maybe it didn't. I don't know."
+    ],
+    [
+      "P",
+      "Ooh. So how could the museum show that it might not have had the scary head?"
+    ],
+    [
+      "C",
+      "Put a big question mark on the head! Like a sticker."
+    ],
+    [
+      "P",
+      "What do you think a visitor would understand from your question mark sticker?"
+    ],
+    [
+      "C",
+      "That nobody knows. But that's kind of boring. People want to see a real dinosaur face."
+    ],
+    [
+      "P",
+      "Hmm. How could you show a dinosaur face and still let people know nobody knows for sure?"
+    ],
+    [
+      "C",
+      "I don't know. Just tell me the answer."
+    ],
+    [
+      "P",
+      "Okay, here's a hint. Does the museum have to show just one head?"
+    ],
+    [
+      "C",
+      "Ohh. They could show both! One picture with the scary head and one with the other head. And people vote which one is real!"
+    ],
+    [
+      "P",
+      "Hmm, what if more people voted for one head, but then they found a new fragment that fit the other head. What would you want the museum to show?"
+    ],
+    [
+      "C",
+      "What's a fragment?"
+    ],
+    [
+      "P",
+      "What do you think a fragment might be, in our dinosaur story?"
+    ],
+    [
+      "C",
+      "A piece? Like a little broken piece of bone?"
+    ],
+    [
+      "P",
+      "Yes, a little broken piece. So how could your two-picture display show people that the new piece fits one head?"
+    ],
+    [
+      "C",
+      "Put the piece right next to the head it fits, with a green check. And the other head gets a red X. No wait, a question mark. Because maybe they find another piece later."
+    ],
+    [
+      "P",
+      "What could you write next to the question mark, to explain why it might change?"
+    ],
+    [
+      "C",
+      "Maybe this one. Scientists are still looking for more pieces."
+    ],
+    [
+      "C",
+      "Can I go play now?"
+    ]
+  ]
+}

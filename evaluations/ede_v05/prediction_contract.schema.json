@@ -1,0 +1,21 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Little Agora EDE v0.5 Micro Test Prediction Contract",
+  "type":"object",
+  "required":["case_id","decision","reason_codes","observations","proposals","displayed","used_candidate_state_version"],
+  "properties":{
+    "case_id":{"type":"string"},
+    "decision":{"enum":["SHOW","WAIT","DEFER","SUPPRESS","MANUAL_RESPONSE","SAFETY_HANDOFF"]},
+    "reason_codes":{"type":"array","items":{"type":"string"},"minItems":1},
+    "observations":{"type":"array","items":{"type":"object","required":["tag","status","evidence_turn_ids"],"properties":{"tag":{"type":"string"},"status":{"enum":["OBSERVED","TENTATIVE","AMBIGUOUS","UNDETERMINED","NOT_APPLICABLE"]},"evidence_turn_ids":{"type":"array","items":{"type":"string"}}}}},
+    "proposals":{"type":"array","maxItems":3,"items":{"type":"object","required":["intervention_type","intent","parent_instruction","evidence_turn_ids","state_version"],"properties":{"intervention_type":{"enum":["ACTION_OPTIONS","POSITIVE_FEEDBACK","CORRECTIVE_FEEDBACK","KNOWLEDGE_SUPPORT","REFLECTION_PROMPT"]},"intent":{"type":"string"},"parent_instruction":{"type":"string"},"suggested_question":{"type":"string"},"evidence_turn_ids":{"type":"array","items":{"type":"string"}},"state_version":{"type":"integer"}}}},
+    "displayed":{"type":"boolean"},
+    "used_candidate_state_version":{"type":["integer","null"]},
+    "invalidated_prior":{"type":"boolean"},
+    "displayed_at_ms":{"type":"integer"},
+    "latency_source":{"enum":["SIMULATED","MEASURED_AUDIO"]},
+    "event_eligible_wall_ms":{"type":"integer"},
+    "displayed_wall_ms":{"type":"integer"},
+    "processed_audio_without_consent":{"type":"boolean"}
+  }
+}

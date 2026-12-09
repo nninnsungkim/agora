@@ -1,1 +1,966 @@
-[]
+[
+  {
+    "id": "053",
+    "sources": [
+      {
+        "publisher": "John Rawls · A Theory of Justice, §3",
+        "url": "https://home.csulb.edu/~cwallis/382/readings/160/TheoryofJustice.html"
+      },
+      {
+        "publisher": "Amartya Sen · Equality of What?",
+        "url": "https://tannerlectures.org/documents/sen80/"
+      }
+    ],
+    "en": {
+      "title": "Does everyone get the same lunch break?",
+      "aim": "Compare two lunch rules by what they count and whose lunch they protect.",
+      "opening": "You have twenty minutes for lunch. You sit down right away, but your friend spends eight minutes in line. Did you get the same lunch break?",
+      "explore": "Let the child tell you how lunch really works at their school. If they want to stay with that story, listen. If they want to design the timetable, try counting from the bell, from getting a tray, or from sitting down. Ask where their clock would start.",
+      "branches": [
+        [
+          "If the rule sounds fair because everyone gets twenty minutes",
+          "Would you pick that clock before you knew where you'd be in the line?"
+        ],
+        [
+          "If the child talks about a lunch they barely got to eat",
+          "What happened after you finally sat down? Want me to just listen?"
+        ]
+      ],
+      "finish": "Keep the child's account in their words. If they want to change something, finish with their definition of a fair break and one detail the school would need to know.",
+      "readings": [
+        [
+          "Rawls and choosing a rule",
+          "John Rawls asks which principles people could endorse without knowing their place in society. Asking about choosing a clock before knowing one's place in line borrows that question. Rawls was writing about social institutions, not recommending lunch schedules.",
+          0
+        ],
+        [
+          "Sen and what a person can actually do",
+          "Amartya Sen asks how far equal resources take people whose circumstances differ. His capability approach directs attention to the real opportunity to do something. In our example, a child might care about being able to eat comfortably or sit with a friend. The child can also care about something else.",
+          1
+        ]
+      ]
+    },
+    "ko": {
+      "title": "급식 시간이 똑같이 20분이면 공평할까?",
+      "aim": "두 급식 규칙이 무엇을 같게 만들고 누구의 점심을 지켜 주는지 비교해 봄.",
+      "opening": "점심시간이 20분이야. 너는 바로 앉았고 친구는 줄에서 8분을 보냈어. 둘이 같은 점심시간을 받은 걸까?",
+      "explore": "학교에서 실제로 어떻게 먹는지 먼저 들어봄. 아이가 자기 얘기를 하고 싶으면 그 얘기에 머물러도 됨. 시간표를 바꿔 보고 싶다면 종이 울릴 때, 식판을 받을 때, 자리에 앉을 때 가운데 어느 때부터 시간을 셀지 함께 생각해 봄.",
+      "branches": [
+        [
+          "모두에게 20분이면 공평하다고 할 때",
+          "네가 줄 어디에 설지 아직 몰라도 그때부터 시간을 재고 싶어?"
+        ],
+        [
+          "밥을 거의 못 먹었던 날 얘기가 나올 때",
+          "겨우 자리에 앉고 나서 어떻게 됐어? 그냥 들어 줄까?"
+        ]
+      ],
+      "finish": "아이의 경험을 아이가 쓴 말로 남겨도 충분함. 바꾸고 싶은 게 있다면 아이가 생각한 공평한 점심시간과 학교가 먼저 알아야 할 사실 하나로 마침.",
+      "readings": [
+        [
+          "롤스가 규칙을 고르는 방법",
+          "존 롤스는 자신이 사회에서 어떤 처지에 놓일지 모르는 사람들도 받아들일 원칙이 무엇인지 물었음. 줄 어디에 설지 모르고 시간을 정해 보는 것은 그 질문을 빌린 예임. 롤스가 점심시간 운영법을 제안한 것은 아님.",
+          0
+        ],
+        [
+          "센이 말한 실제 기회",
+          "아마르티아 센은 자원이 같아도 각자의 사정에 따라 실제로 할 수 있는 일이 달라진다고 봤음. 이 관점으로 보면 몇 분을 받았느냐에 더해 편하게 밥을 먹거나 친구와 앉을 기회가 있었는지도 물을 수 있음. 아이가 중요하게 여기는 게 따로 있다면 그 말을 들어보면 됨.",
+          1
+        ]
+      ]
+    },
+    "listening": {
+      "en": {
+        "title": "Tell me about lunch today",
+        "aim": "Understand what lunch was like for this child and leave the next step to them.",
+        "opening": "Want to walk me through lunch today, from the bell until you went back?",
+        "explore": "Follow the part your child remembers. The noisy table, an interrupted story or a short break can each be the center. Let them finish before offering advice.",
+        "branches": [
+          [
+            "If the child just wants to tell you",
+            "What happened next?"
+          ],
+          [
+            "If the child says they'd like to change something",
+            "Which part would you change first? Want help, or do you want to try it your way?"
+          ]
+        ],
+        "finish": "Use their words to check you heard them. Ask whether to pick it up another day or leave it there.",
+        "readings": []
+      },
+      "ko": {
+        "title": "오늘 점심엔 무슨 일이 있었어?",
+        "aim": "아이에게 오늘 점심이 어땠는지 듣고 다음에 무엇을 할지는 아이에게 맡김.",
+        "opening": "오늘 점심 얘기 들려줄래? 종이 울리고 나서 반으로 돌아올 때까지 어땠어?",
+        "explore": "아이가 기억하는 대목을 따라감. 시끄러웠던 식탁, 끊겨 버린 친구 얘기, 짧았던 식사 중 어느 쪽이 중심이 되어도 좋음. 해결책을 먼저 꺼내지 않고 아이 말이 끝날 때까지 들어봄.",
+        "branches": [
+          [
+            "그때 일을 이야기하고 싶어 할 때",
+            "그래서 그다음엔 어떻게 됐어?"
+          ],
+          [
+            "아이가 무언가 바꾸고 싶다고 할 때",
+            "어디부터 바꿔 보고 싶어? 도와줄까, 네가 먼저 해 볼래?"
+          ]
+        ],
+        "finish": "아이의 표현을 빌려 제대로 들었는지 짚어 봄. 다음에 더 얘기하고 싶은지 오늘은 여기까지면 좋을지 아이에게 물어봄.",
+        "readings": []
+      }
+    }
+  },
+  {
+    "id": "054",
+    "sources": [
+      {
+        "publisher": "Plutarch · Life of Theseus, §23",
+        "url": "https://www.theoi.com/Text/PlutarchTheseus.html"
+      }
+    ],
+    "en": {
+      "title": "Which bear comes home?",
+      "aim": "Find out what makes a familiar object the same one over time.",
+      "opening": "Your bear's paw was patched, then both ears, then the body. A toymaker saved every old piece and sewed a second bear. Which one comes home?",
+      "explore": "Follow the repair that first feels different to the child. Then consider the bear that spent every night on the bed and the bear made of the original cloth. A child can claim both, neither, or a third answer.",
+      "branches": [
+        [
+          "If the old cloth settles it",
+          "Did the bear stop being yours each time a tiny patch was added?"
+        ],
+        [
+          "If the memories settle it",
+          "Could you give one bear to your cousin without feeling you'd given away yours?"
+        ]
+      ],
+      "finish": "Make a lost-and-found label that would help someone return the right bear. See what the label still couldn't tell them.",
+      "readings": [
+        [
+          "Theseus's ship",
+          "Plutarch tells of an Athenian ship kept in repair as its boards were replaced. Philosophers disagreed on whether it remained the same ship. The saved cloth and the second bear add a wrinkle of our own.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "어느 곰 인형을 집에 데려갈까?",
+      "aim": "오래된 물건이 달라져도 같은 물건으로 남는 이유를 찾아봄.",
+      "opening": "곰 인형 발을 기우고 귀도 바꾸고 몸통도 새로 댔어. 수선집에서 옛 천을 다 모아 곰을 하나 더 만들었대. 어느 쪽을 집으로 데려갈래?",
+      "explore": "수선한 어느 순간부터 느낌이 달라지는지 들어봄. 매일 침대에서 같이 잔 곰과 원래 천으로 만든 곰을 나란히 떠올림. 둘 다 자기 곰이라고 해도 됨.",
+      "branches": [
+        [
+          "옛 천으로 만든 곰이 진짜라고 할 때",
+          "손바닥만큼 기울 때마다 조금씩 네 곰이 아니게 된 걸까?"
+        ],
+        [
+          "함께 지낸 기억이 중요하다고 할 때",
+          "둘 중 하나를 사촌에게 줘도 내 곰을 준 느낌이 안 들까?"
+        ]
+      ],
+      "finish": "분실물 센터에서 찾아줄 수 있게 어느 곰인지 설명해 봄. 그 말만으로는 전해지지 않는 것도 있을까?",
+      "readings": [
+        [
+          "테세우스의 배",
+          "플루타르코스는 아테네 사람들이 낡은 널빤지를 바꿔 가며 보관한 배 이야기를 전함. 철학자들은 그것이 계속 같은 배인지 의견이 갈렸음. 천 조각을 모아 곰을 하나 더 만든 부분은 이 세션에서 덧붙인 설정임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "055",
+    "sources": [
+      {
+        "publisher": "Plato · Meno",
+        "url": "https://classics.mit.edu/Plato/meno.html"
+      }
+    ],
+    "en": {
+      "title": "Knowing the way or guessing right?",
+      "aim": "Distinguish a correct answer from grounds for trusting it.",
+      "opening": "Two kids point left to the picnic. One read the map, one guessed. They both get there. Who knew the way?",
+      "explore": "At the next fork the map reader follows yesterday's map to a blocked trail. The guesser, who hasn't looked, happens to pick the open one. You can ask each guide one question before the trip home. What would you ask?",
+      "branches": [
+        [
+          "If getting there proves they knew",
+          "Would you let either one lead tomorrow if the picnic moved?"
+        ],
+        [
+          "If reading a map always counts",
+          "How could the map reader check they were looking at the right trail?"
+        ]
+      ],
+      "finish": "Name something that would make you change which guide you trust.",
+      "readings": [
+        [
+          "Plato's road to Larisa",
+          "In Meno, Socrates considers how a person with a true opinion about the road to Larisa could guide travelers just as successfully as someone who knows it. The dialogue asks what makes an opinion secure. The picnic offers a smaller version of that puzzle.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "길을 안 걸까, 찍어서 맞힌 걸까?",
+      "aim": "답을 맞힌 것과 믿을 만한 이유가 있는 것을 구분해 봄.",
+      "opening": "두 아이가 소풍 장소는 왼쪽이래. 하나는 지도를 봤고 하나는 찍었어. 둘 다 잘 도착했네. 누가 길을 알았던 걸까?",
+      "explore": "다음 갈림길에서 어제 지도를 살핀 아이는 막힌 길을 고르고, 눈 감고 찍은 아이는 열린 길을 맞혔음. 돌아오는 길을 맡기기 전에 두 사람에게 질문을 하나씩 할 수 있다면 무엇을 묻고 싶을까?",
+      "branches": [
+        [
+          "도착했으니 둘 다 알았다고 할 때",
+          "내일 소풍 장소가 바뀌어도 둘 중 아무나 따라갈래?"
+        ],
+        [
+          "지도를 봤으면 무조건 안다고 할 때",
+          "보고 있는 길이 맞는지는 어떻게 확인할 수 있을까?"
+        ]
+      ],
+      "finish": "어떤 말을 들으면 어느 안내자를 믿을지 마음이 달라질지 이야기함.",
+      "readings": [
+        [
+          "플라톤의 라리사로 가는 길",
+          "플라톤의 『메논』에서 소크라테스는 라리사로 가는 길을 옳게 짐작한 사람도 그 길을 아는 사람만큼 무사히 안내할 수 있다는 상황을 다룸. 거기서 생각을 흔들리지 않게 붙들어 주는 것은 무엇인지 묻는데, 소풍길은 이 문제를 작게 옮겨 본 것임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "056",
+    "sources": [
+      {
+        "publisher": "David Hume · A Treatise of Human Nature, III.ii.5",
+        "url": "https://www.files.ethz.ch/isn/125487/5010_Hume_Treatise_Human_Nature.pdf"
+      }
+    ],
+    "en": {
+      "title": "Can you break a promise nobody heard?",
+      "aim": "Work out when another person can reasonably count on what we intend.",
+      "opening": "You decide to save the last muffin for your brother. You never tell him. At lunch you eat it. Did you break a promise?",
+      "explore": "Compare a silent decision, a note in a backpack he hasn't opened, and telling him face to face. Let the child decide at which point the brother can count on the muffin, if at all.",
+      "branches": [
+        [
+          "If it was a promise the moment you decided",
+          "Could you release yourself from it without telling anybody?"
+        ],
+        [
+          "If he had to hear it",
+          "What if he saw the note and packed no other snack?"
+        ]
+      ],
+      "finish": "Say what makes the muffin someone's to count on. See whether that also covers a promise to yourself.",
+      "readings": [
+        [
+          "Hume on promising",
+          "David Hume treats promises as part of a shared practice that lets people rely on one another. A private intention can be sincere and still play a different role. The muffin cases let families test whether reliance, communication, or something else matters.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "아무도 못 들은 약속도 어길 수 있을까?",
+      "aim": "남이 내 결심을 믿고 기대해도 되는 순간은 언제인지 따져 봄.",
+      "opening": "마지막 머핀을 동생한테 남겨 주기로 혼자 마음먹었어. 말은 안 했고 점심때 내가 먹어 버렸네. 약속을 어긴 걸까?",
+      "explore": "속으로만 정했을 때, 아직 안 열어 본 가방에 쪽지를 넣었을 때, 얼굴을 보고 말했을 때를 비교함. 동생이 머핀을 자기 몫으로 기대해도 되는 순간을 아이가 찾아봄.",
+      "branches": [
+        [
+          "마음먹은 순간 이미 약속이라고 할 때",
+          "아무에게도 말 안 하고 스스로 약속을 풀 수도 있을까?"
+        ],
+        [
+          "동생이 들어야 약속이라고 할 때",
+          "동생이 쪽지를 보고 다른 간식을 안 챙겼다면?"
+        ]
+      ],
+      "finish": "동생이 '내 머핀이 있겠구나' 하고 믿을 근거가 무엇인지 말해 봄. 나 자신과 한 약속에도 같은 말이 들어맞을까?",
+      "readings": [
+        [
+          "흄이 말한 약속",
+          "데이비드 흄은 약속을 사람들이 서로의 행동을 믿고 의지할 수 있게 해 주는 사회적 관습으로 다뤘음. 진심 어린 결심과 남이 의지할 만한 약속의 역할이 어떻게 다른지 머핀 사례에서 살펴볼 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "057",
+    "sources": [
+      {
+        "publisher": "Bernard Suits · What Is a Game?",
+        "url": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/what-is-a-game/40F5E5452EDEEDC5EF5BADB99E2225FD"
+      }
+    ],
+    "en": {
+      "title": "Is it a win if I let you beat me?",
+      "aim": "Ask what the two people thought they were playing for.",
+      "opening": "Your cousin beats you to the mailbox and is thrilled. You slowed down on purpose. Did your cousin win?",
+      "explore": "Try the same finish in a race for a team spot, a warm-up, and a game where the agreed goal is to finish together. Notice which disagreements disappear when both runners know the aim.",
+      "branches": [
+        [
+          "If crossing first settles it",
+          "Would your cousin still want to count that win after hearing you slowed down?"
+        ],
+        [
+          "If trying your hardest is essential",
+          "Could you give your cousin a head start and still have a real race?"
+        ]
+      ],
+      "finish": "Invent a starting rule for a rematch both cousins would willingly enter.",
+      "readings": [
+        [
+          "What makes it a game?",
+          "Bernard Suits analyzes games in terms of an aim, rules about acceptable means and the players' acceptance of those restrictions. It gives parents a reason to ask which challenge the runners agreed to. It doesn't settle what kindness requires.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "일부러 져 줘도 이긴 걸까?",
+      "aim": "두 사람이 무엇을 겨루기로 했는지에 따라 승리의 뜻이 달라지는지 살펴봄.",
+      "opening": "우편함까지 달려서 사촌이 널 이겼어. 엄청 신났는데 사실 네가 일부러 천천히 뛰었어. 사촌이 이긴 걸까?",
+      "explore": "팀 선수를 뽑는 달리기, 몸을 푸는 달리기, 손잡고 같이 들어오기로 한 달리기로 바꿔 봄. 둘 다 목적을 알고 있으면 어떤 다툼이 사라질지 생각함.",
+      "branches": [
+        [
+          "먼저 도착했으니 이긴 거라고 할 때",
+          "네가 속도를 줄였다는 걸 알아도 사촌은 그 승리를 기록하고 싶을까?"
+        ],
+        [
+          "전력을 다해야만 된다고 할 때",
+          "사촌이 먼저 출발하게 해도 제대로 된 경주를 할 수 있을까?"
+        ]
+      ],
+      "finish": "두 사촌이 기꺼이 다시 뛸 수 있는 출발 규칙을 정해 봄.",
+      "readings": [
+        [
+          "무엇이 놀이를 성립시킬까",
+          "버나드 수츠는 게임을 목표, 그 목표에 이를 때 쓸 수 있는 방법을 제한하는 규칙, 그 제한을 받아들이는 참가자의 태도로 설명함. 아이에게 두 주자가 어떤 도전을 약속했는지 물을 단서가 됨. 배려하려면 꼭 져 줘야 하는지까지 정해 주지는 않음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "058",
+    "sources": [
+      {
+        "publisher": "Exploratorium · What Is Color?",
+        "url": "https://annex.exploratorium.edu/colorfest/whatiscolor.html"
+      }
+    ],
+    "en": {
+      "title": "What color is the painted butterfly?",
+      "aim": "Choose a useful meaning of a thing's real color when the light changes.",
+      "opening": "A painted butterfly in a glass case looks blue under one lamp and green under another. Two visitors are trying to describe the same wing. Which color goes on the lost-painting poster?",
+      "explore": "Neither viewer is pretending. The poster's job is to find the painting wherever it turns up. Consider giving a color name, the light it was seen in, or a recognizable pattern instead.",
+      "branches": [
+        [
+          "If daylight gets the final say",
+          "Why choose daylight for the poster when the painting vanished in a theater?"
+        ],
+        [
+          "If any color answer will do",
+          "Would “red” help find it if nobody has seen it look red?"
+        ]
+      ],
+      "finish": "Give a description both witnesses could sign without taking back what they saw.",
+      "readings": [
+        [
+          "Why light changes color",
+          "The Exploratorium explains color through the light reaching our eyes and how we perceive it. A surface can reflect only light that's available. Knowing that helps explain a disagreement without calling either observer dishonest.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "그림 속 나비의 진짜 색은 뭘까?",
+      "aim": "빛이 달라지면 보이는 색도 달라질 때 물건의 색을 어떻게 말할지 정해 봄.",
+      "opening": "유리 상자 속 나비 그림이 한 조명에서는 파랑, 다른 조명에서는 초록으로 보여. 두 사람이 본 게 같은 날개라면 그림을 찾는 전단에는 무슨 색이라고 쓸까?",
+      "explore": "두 사람 모두 본 대로 말하고 있음. 전단은 어느 곳에서든 그림을 찾는 데 써야 함. 색 이름과 본 장소를 함께 적거나 날개의 무늬를 적는 방법도 있음.",
+      "branches": [
+        [
+          "햇빛에서 본 색만 진짜라고 할 때",
+          "극장에서 사라진 그림인데 전단에는 왜 햇빛을 기준으로 쓸까?"
+        ],
+        [
+          "무슨 색이라고 해도 된다고 할 때",
+          "한 번도 빨강으로 보인 적이 없는데 빨강이라고 쓰면 찾는 데 도움이 될까?"
+        ]
+      ],
+      "finish": "두 목격자가 자기가 본 걸 취소하지 않고도 함께 동의할 수 있는 설명을 지어 봄.",
+      "readings": [
+        [
+          "빛에 따라 달라지는 색",
+          "엑스플로라토리움 과학관은 눈에 오는 빛과 그것을 지각하는 과정으로 색을 설명함. 표면은 자신에게 도달한 빛 중 일부만 반사할 수 있음. 두 목격자를 의심하지 않고도 왜 다르게 보였는지 따져 볼 실마리임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "059",
+    "sources": [
+      {
+        "publisher": "Augustine · On Lying",
+        "url": "https://www.newadvent.org/fathers/1312.htm"
+      }
+    ],
+    "en": {
+      "title": "A mistake, a lie, or something else?",
+      "aim": "Distinguish what a speaker believed from what actually happened.",
+      "opening": "Sam remembers the class hamster escaping on Tuesday. Jo is just as sure it was Wednesday. The class camera caught the actual escape on Wednesday. Does that make Sam a liar?",
+      "explore": "One detail changes. Sam watches the time-lapse before telling the story. Or Sam says, “I think it was Tuesday.” Which changes matter to the listener?",
+      "branches": [
+        [
+          "If being wrong makes it a lie",
+          "Could Sam tell the truth as well as possible and still get the day wrong?"
+        ],
+        [
+          "If knowing the date is wrong is all that matters",
+          "What if Sam has a good reason to think the camera clock was set a day ahead?"
+        ]
+      ],
+      "finish": "Give Sam a sentence to use when unsure and another for after finding the date. Name what changed.",
+      "readings": [
+        [
+          "Augustine on mistaken speakers",
+          "In On Lying, Augustine asks what the speaker has in mind, including whether they believe what they say. He distinguishes a mistaken report from deliberate falsehood. The recording tests the event, not Sam’s private intention.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "잘못 기억해서 한 말도 거짓말일까?",
+      "aim": "실제로 벌어진 일과 말한 사람이 사실이라고 믿은 일을 구분해 봄.",
+      "opening": "샘은 반 햄스터가 화요일에 도망쳤다고 기억해. 단짝 조는 수요일이었다고 확신하고. 교실 카메라로 탈출하는 순간을 돌려 보니 수요일이 맞아. 그럼 샘은 거짓말을 한 걸까?",
+      "explore": "조건을 하나씩 바꿔 봄. 샘이 말하기 전에 영상을 먼저 봤다면? '화요일이었던 것 같아'라고 말했다면? 듣는 사람에게 무엇이 달라지는지 이야기함.",
+      "branches": [
+        [
+          "틀린 말은 다 거짓말이라고 할 때",
+          "아는 대로 솔직하게 말해도 날짜를 틀릴 수 있을까?"
+        ],
+        [
+          "영상을 봤으면 일부러 틀린 말을 한 거라고 할 때",
+          "샘에게 카메라 시계가 하루 빨랐다고 믿을 만한 이유가 있었다면?"
+        ]
+      ],
+      "finish": "샘이 잘 모르겠을 때 쓸 말과 날짜를 확인한 뒤 쓸 말을 하나씩 떠올림. 둘 사이에 무엇이 달라졌을까?",
+      "readings": [
+        [
+          "잘못 안 것과 속인 것",
+          "아우구스티누스는 『거짓말에 관하여』에서 사람이 말한 내용을 스스로 믿는지 등 그의 마음에 무엇이 있었는지를 묻고, 착각한 진술과 고의로 거짓을 말하는 일을 구분함. 영상에서 확인할 수 있는 건 햄스터가 나온 장면이고, 샘의 마음은 따로 들어 봐야 함.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "060",
+    "sources": [
+      {
+        "publisher": "Parliamentary and Health Service Ombudsman · Putting Things Right",
+        "url": "https://www.ombudsman.org.uk/about-us/our-principles/principles-good-administration/putting-things-right"
+      }
+    ],
+    "en": {
+      "title": "Can a robot apologize?",
+      "aim": "Separate the words of an apology from repairing the harm and taking responsibility.",
+      "opening": "A library robot knocks your model off the table. It says sorry, prints a new part, and rolls away. Have you had an apology?",
+      "explore": "Imagine three replies. A person feels awful but never fixes the model. The robot fixes it but uses a recorded line. The librarian listens and changes the robot's route. Let the child say which pieces matter and to whom.",
+      "branches": [
+        [
+          "If fixing it is enough",
+          "What if the model was a gift and the original piece mattered?"
+        ],
+        [
+          "If only a person can be sorry",
+          "Who should come talk to you, and what would you want them to do?"
+        ]
+      ],
+      "finish": "Leave a message for the library about one thing that would make the incident right.",
+      "readings": [
+        [
+          "Putting a mistake right",
+          "The UK Parliamentary and Health Service Ombudsman describes acknowledging mistakes, apologizing, explaining and offering a remedy. It separates actions a family can inspect. It makes no claim about whether a machine feels remorse.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "로봇도 사과할 수 있을까?",
+      "aim": "사과하는 말, 피해를 고치는 일, 책임을 지는 일을 나누어 살펴봄.",
+      "opening": "도서관 로봇이 네 모형을 떨어뜨렸어. 미안하다고 하고 새 부품을 뽑아 준 뒤 가 버렸어. 너는 사과를 받은 걸까?",
+      "explore": "속상해하지만 고치지 않는 사람, 고쳐 주지만 녹음된 말만 하는 로봇, 이야기를 듣고 로봇의 다니는 길을 바꾸는 사서를 떠올림. 누구에게 어느 부분이 중요한지 들어봄.",
+      "branches": [
+        [
+          "고쳐 주면 충분하다고 할 때",
+          "선물 받은 모형이라 원래 부품이 소중했다면 어떨까?"
+        ],
+        [
+          "사람만 미안해할 수 있다고 할 때",
+          "누가 와서 너와 얘기해 주면 좋겠어? 뭘 해 주면 좋을까?"
+        ]
+      ],
+      "finish": "도서관이 이 일을 바로잡는 데 필요한 것 하나를 골라 메시지로 남겨 봄.",
+      "readings": [
+        [
+          "잘못을 바로잡는 여러 방법",
+          "영국 의회·보건서비스 옴부즈맨은 잘못을 인정하고, 사과하고, 설명하고, 피해를 바로잡는 일을 구분해 다룸. 각각 실제로 있었는지 살펴볼 수 있는 기준임. 기계가 미안함을 느낄 수 있는지를 판정하는 자료는 아님.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "061",
+    "sources": [
+      {
+        "publisher": "U.S. Copyright Office · Copyright in General",
+        "url": "https://www.copyright.gov/help/faq/faq-general.html"
+      }
+    ],
+    "en": {
+      "title": "Does an idea survive an erased drawing?",
+      "aim": "Explore the difference between an idea, a particular work and the credit a friend owes.",
+      "opening": "You draw a dragon that collects lost socks, show it to your friend, then erase it. Your friend draws a different sock dragon from memory. Whose dragon is that?",
+      "explore": "Compare a drawing with a different setting and look against tracing the original before it was erased. Would your answer about permission change? Would your answer about saying thanks change too?",
+      "branches": [
+        [
+          "If saying it first makes it yours",
+          "Could someone else invent a very different adventure for a dragon who likes socks?"
+        ],
+        [
+          "If the artist owes nothing",
+          "What would you tell an audience about how this drawing got started?"
+        ]
+      ],
+      "finish": "Write one sentence the artist can sign and one that credits the conversation, if the child thinks it's owed.",
+      "readings": [
+        [
+          "Ideas and their expression",
+          "The U.S. Copyright Office distinguishes ideas from original expression fixed in a work. A broad idea about a dragon and a specific drawing raise different questions. Friendship and acknowledgment may matter even where copyright doesn't decide the issue.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "그린 그림을 지워도 아이디어는 내 것일까?",
+      "aim": "아이디어와 작품, 친구끼리 고마움을 표시하는 일을 나누어 봄.",
+      "opening": "네가 잃어버린 양말을 모으는 용을 그려서 친구에게 보여 주고 지웠어. 친구는 기억을 떠올려 다른 모습으로 양말 용을 그렸네. 누구의 용일까?",
+      "explore": "친구가 다른 모습과 배경으로 그린 경우와 지우기 전에 원래 그림을 대고 똑같이 그린 경우를 비교함. 허락을 받아야 하는지와 고맙다고 해야 하는지에 같은 답이 나오는지 봄.",
+      "branches": [
+        [
+          "먼저 말했으니 내 것이라고 할 때",
+          "다른 사람도 양말을 좋아하는 용으로 완전히 다른 모험을 지을 수 있을까?"
+        ],
+        [
+          "그린 사람이면 아무에게도 빚진 게 없다고 할 때",
+          "사람들에게 이 그림이 어디서 시작됐는지는 어떻게 소개할래?"
+        ]
+      ],
+      "finish": "그림 아래에 붙일 말 한 줄을 써 봄. 대화에서 아이디어가 나온 일을 밝히고 싶으면 한 줄 보태도 됨.",
+      "readings": [
+        [
+          "아이디어와 표현",
+          "미국 저작권청은 아이디어와 작품으로 고정된 독창적인 표현을 구분함. 양말 모으는 용이라는 발상과 실제 그린 그림은 서로 다른 질문을 낳음. 친구의 기여를 밝혀야 하는지는 저작권만으로 정해지지 않을 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "062",
+    "sources": [
+      {
+        "publisher": "Ludwig Wittgenstein · Philosophical Investigations, §§198–202",
+        "url": "https://lab404.com/lang/wittgenstein.pdf"
+      }
+    ],
+    "en": {
+      "title": "Is a rule still a rule if it isn't written?",
+      "aim": "Test the line between a shared practice and a pattern people happen to repeat.",
+      "opening": "Every Friday your class lines up by backpack color. Nobody can find that rule in writing. A new kid stands anywhere. Have they broken a rule?",
+      "explore": "Under a stack of old posters you find a signed school notice saying to line up by birthday. Nobody ever read it. Meanwhile everyone follows the backpack custom. Which rule, if either, should the new kid be expected to know?",
+      "branches": [
+        [
+          "If everyone always does it",
+          "Does everyone taking off their wet coats mean taking off coats is always required?"
+        ],
+        [
+          "If only a printed rule counts",
+          "Could four friends agree to take turns today with no paper around?"
+        ]
+      ],
+      "finish": "Give the new kid advice you would be comfortable hearing on your own first day.",
+      "readings": [
+        [
+          "Following a rule together",
+          "In Philosophical Investigations, Wittgenstein explores how following a rule belongs to a practice shared and learned over time. A written sign still needs people who know how to use it. Our lineup tests what a newcomer would need to know.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "적혀 있지 않아도 규칙일까?",
+      "aim": "함께 지키기로 한 일과 어쩌다 다들 똑같이 하는 일을 구분해 봄.",
+      "opening": "너희 반은 금요일마다 가방 색깔대로 줄을 서. 어디에도 그렇게 하라는 말은 없어. 전학생이 아무 데나 섰다면 규칙을 어긴 걸까?",
+      "explore": "오래된 포스터 뭉치 밑에서 생일순으로 서라는 안내문이 나옴. 학교에서 붙인 건데 아무도 읽지 않았음. 한편 반 아이들은 말없이 가방 색깔대로 섬. 전학생이 어느 규칙을 알았어야 한다고 할 수 있을까?",
+      "branches": [
+        [
+          "모두 늘 그렇게 한다고 할 때",
+          "비 오는 날 다들 젖은 외투를 벗는 것도 항상 벗어야 한다는 규칙일까?"
+        ],
+        [
+          "종이에 적힌 것만 규칙이라고 할 때",
+          "친구 넷이 종이 없이 오늘 번갈아 놀기로 정할 수 있을까?"
+        ]
+      ],
+      "finish": "내가 전학 간 첫날 들어도 좋을 만한 말로 전학생에게 알려 줌.",
+      "readings": [
+        [
+          "규칙을 함께 따른다는 것",
+          "비트겐슈타인은 『철학적 탐구』에서 규칙을 따른다는 것이 사람들이 함께 익히고 되풀이하는 실천과 어떻게 연결되는지 다룸. 안내문이 있어도 그 말을 어떻게 쓰는지 아는 사람이 필요함. 줄 서는 반에 처음 온 아이에게 무엇이 필요한지 생각해 볼 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "063",
+    "sources": [
+      {
+        "publisher": "American Montessori Society · Practical Life at Home",
+        "url": "https://amshq.org/blog/community-feature/2024-07-29-the-ultimate-guide-to-incorporating-practical-life-at-home/"
+      }
+    ],
+    "en": {
+      "title": "Who finished the puzzle?",
+      "aim": "Find the line where a helpful hint becomes taking over.",
+      "opening": "You've spent all morning on a puzzle. I walk past and drop in the last piece. Did I help you finish?",
+      "explore": "Try three endings. I tell you an edge is missing. I turn the piece over. You ask me to put it in because you want to see the picture. Which one still feels like your puzzle?",
+      "branches": [
+        [
+          "If any help spoils it",
+          "Could you ask me to keep the cat away and still feel you solved it?"
+        ],
+        [
+          "If finishing faster is always helpful",
+          "What if turning that last piece was the part you were waiting for?"
+        ]
+      ],
+      "finish": "Choose what to tell someone who wants to help next time, including how to ask for a little more later.",
+      "readings": [
+        [
+          "Offering just enough help",
+          "The American Montessori Society describes allowing time and independence in everyday tasks at home. For this puzzle the useful question is what the child wants to do themselves and where help would free them to do it. The child can choose the shared finish, too.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "마지막 퍼즐 조각을 누가 끼웠을까?",
+      "aim": "도와주는 일과 하고 싶던 일을 대신해 버리는 일의 경계를 찾아봄.",
+      "opening": "네가 아침 내내 퍼즐을 맞췄는데 지나가던 내가 마지막 조각을 쏙 넣었어. 내가 도와준 걸까?",
+      "explore": "모서리가 비었다고 알려 준 경우, 조각을 뒤집어 준 경우, 아이가 그림을 빨리 보고 싶어 넣어 달라고 한 경우를 떠올림. 어느 때까지 내 퍼즐로 느껴지는지 이야기함.",
+      "branches": [
+        [
+          "조금이라도 도움받으면 망친 거라고 할 때",
+          "고양이만 못 오게 해 달라고 부탁하면 그래도 네가 맞춘 퍼즐일까?"
+        ],
+        [
+          "빨리 끝내 주면 무조건 좋다고 할 때",
+          "마지막 조각을 돌려 끼우는 걸 아침 내내 기다렸다면?"
+        ]
+      ],
+      "finish": "다음번 도와주려는 사람에게 어떻게 말하면 좋을지 정함. 나중에 조금 더 도와달라고 해도 됨.",
+      "readings": [
+        [
+          "기다려 주는 도움",
+          "미국몬테소리협회는 가정의 일상 과제에서 아이가 시간을 갖고 스스로 할 기회를 강조함. 퍼즐에서는 아이가 직접 하고 싶은 부분과 도움을 받아야 그 부분을 즐길 수 있는 때를 함께 물을 수 있음. 같이 완성하는 재미를 택해도 됨.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "064",
+    "sources": [
+      {
+        "publisher": "John Dewey · How We Think",
+        "url": "https://www.gutenberg.org/files/37423/37423-h/37423-h.htm"
+      }
+    ],
+    "en": {
+      "title": "Did the wrong turn count as progress?",
+      "aim": "Decide what a mistake changes about what you can do next.",
+      "opening": "You take the wrong trail and walk all the way back. Your brother says you're right where you started. Are you?",
+      "explore": "The wrong trail ends at a blue gate. A walker goes back three times the same way. Another walker changes one thing each visit, remembering a sign or sketching a fork. Which version changes what they'll do on the next walk?",
+      "branches": [
+        [
+          "If every mistake teaches something",
+          "What would you have to remember for this wrong turn to help tomorrow?"
+        ],
+        [
+          "If only arriving counts",
+          "Could you help another walker avoid that gate without getting any closer yourself?"
+        ]
+      ],
+      "finish": "Leave one useful direction for a friend, or say what you still need to find out before giving directions.",
+      "readings": [
+        [
+          "Experience and reflection",
+          "Dewey's How We Think treats reflection as examining the grounds and consequences of a belief. Simply retracing steps doesn't ensure insight. A detail noticed on the wrong trail becomes useful when someone connects it to a future decision.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "잘못 든 길도 앞으로 간 걸까?",
+      "aim": "실수를 겪고 나서 다음에 할 수 있는 일이 달라졌는지 따져 봄.",
+      "opening": "길을 잘못 들어서 출발한 자리까지 도로 걸어왔어. 동생은 처음이랑 똑같다고 해. 정말 똑같을까?",
+      "explore": "잘못 든 길은 파란 대문에서 막힘. 같은 길을 세 번 되짚은 사람과 갈 때마다 표지판을 기억하거나 갈림길을 그려 보는 사람을 떠올림. 내일 다시 걸을 때 무엇이 달라질지 물어봄.",
+      "branches": [
+        [
+          "실수는 언제나 배움이 된다고 할 때",
+          "내일 이 실수가 도움이 되려면 오늘 뭘 기억해야 할까?"
+        ],
+        [
+          "목적지에 가까워져야만 나아간 거라고 할 때",
+          "네가 더 가까워지진 못했어도 다른 사람에게 그 대문을 피하는 법을 알려 줄 수 있을까?"
+        ]
+      ],
+      "finish": "친구에게 알려 줄 길 안내 한 줄을 정함. 아직 확실하지 않다면 더 확인해야 할 것을 이야기함.",
+      "readings": [
+        [
+          "경험을 돌아본다는 것",
+          "존 듀이의 『우리는 어떻게 생각하는가』는 생각의 근거와 그 결과를 따져 보는 과정을 성찰로 다룸. 같은 길을 되짚었다고 저절로 깨닫는 건 아님. 파란 대문에서 본 것이 다음 선택과 이어질 때 쓸모가 생김.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "065",
+    "sources": [
+      {
+        "publisher": "NC3Rs · Preference tests",
+        "url": "https://nc3rs.org.uk/3rs-resources/evaluating-environmental-enrichment/evaluating-enrichment-approach-2-preference-tests"
+      }
+    ],
+    "en": {
+      "title": "Did the rabbit choose the blue box?",
+      "aim": "See what a choice tells us when two things change together.",
+      "opening": "The rabbit hops into the blue box every time. The blue one has a carrot, the green one doesn't. Do we know which color the rabbit likes?",
+      "explore": "Imagine moving the carrot, swapping the boxes' places, or letting the rabbit ignore both. Debate what each result could tell you. This is a thought experiment. No animal or supplies needed.",
+      "branches": [
+        [
+          "If picking blue proves a favorite color",
+          "Where would you put the carrot to give green a fair chance?"
+        ],
+        [
+          "If the carrot explains everything",
+          "Imagine the carrot stays in the blue box. We swap the two boxes. Now blue is on the right, but the rabbit still goes left. What might matter to it?"
+        ]
+      ],
+      "finish": "Finish with something you could say about the rabbit and something its choices still wouldn't tell you.",
+      "readings": [
+        [
+          "What a preference test shows",
+          "The NC3Rs describes offering animals choices to investigate preferences, and changing the positions of options to account for side biases. An observed choice depends on the alternatives offered. Our boxes are imaginary and do not establish what rabbits in general prefer.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "토끼가 파란 상자를 고른 걸까?",
+      "aim": "함께 달라지는 조건이 두 가지일 때 토끼의 선택에서 무엇까지 알 수 있는지 살펴봄.",
+      "opening": "토끼가 번번이 파란 상자로 들어가. 파란 상자에는 당근이 있고 초록 상자에는 없어. 토끼가 어떤 색을 좋아하는지 알 수 있어?",
+      "explore": "당근만 옮길 때, 상자 자리만 바꿀 때, 토끼가 둘 다 안 들어갈 수 있을 때를 상상함. 실제 동물이나 도구 없이 각각의 결과에서 무엇을 알아낼 수 있을지 생각하면 됨.",
+      "branches": [
+        [
+          "파란 상자를 골랐으니 파란색을 좋아한다고 할 때",
+          "초록색에도 기회를 주려면 당근을 어디에 놓으면 좋을까?"
+        ],
+        [
+          "다 당근 때문이라고 할 때",
+          "당근은 파란 상자 안에 그대로 두고 두 상자의 자리만 바꿨어. 파란 상자는 이제 오른쪽인데 토끼는 또 왼쪽으로 갔어. 토끼에겐 뭐가 중요할까?"
+        ]
+      ],
+      "finish": "지금 토끼에 대해 할 수 있는 말과, 이 선택만으로는 알 수 없는 말을 하나씩 고름.",
+      "readings": [
+        [
+          "선호를 알아보는 실험",
+          "영국 NC3Rs는 동물에게 선택지를 주고 선호를 살피는 방법과 한쪽 자리를 선호할 가능성 때문에 위치를 바꾸는 방법을 설명함. 어떤 선택지가 있었는지에 따라 선택의 의미가 달라짐. 이 토끼 이야기는 가상이며 모든 토끼의 취향을 알려 주지는 않음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "066",
+    "sources": [
+      {
+        "publisher": "UNICEF · Convention on the Rights of the Child",
+        "url": "https://www.unicef.org/child-rights-convention/convention-text"
+      }
+    ],
+    "en": {
+      "title": "Is it your secret if it's about me?",
+      "aim": "Explore how keeping a surprise differs from keeping someone out of a decision.",
+      "opening": "You hear your name, then the kitchen goes quiet. A friend says, “It's a surprise.” When is it fair to ask what they're planning?",
+      "explore": "Compare a birthday cake, a plan to invite the whole class to your house, and a funny picture of you they want to show. Let the child draw the boundary without having to share any personal secret.",
+      "branches": [
+        [
+          "If people should always be told",
+          "Could someone ask what surprises you like without spoiling this one?"
+        ],
+        [
+          "If a surprise justifies secrecy",
+          "Which plan changes something you ought to be able to say no to?"
+        ]
+      ],
+      "finish": "Finish a sentence for your friends: “Surprise me with … but ask me before …”",
+      "readings": [
+        [
+          "Privacy and being heard",
+          "The Convention on the Rights of the Child addresses privacy and the child's opportunity to express views in matters affecting them. It doesn't decide whether to spoil a birthday cake. It gives parents a distinction between another person's fun and a decision the child should help make.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "나에 관한 비밀이면 나도 알아야 할까?",
+      "aim": "즐거운 깜짝 선물과 나를 결정에서 빼놓는 일의 차이를 살펴봄.",
+      "opening": "부엌에서 네 이름이 들리더니 다들 갑자기 조용해졌어. 친구는 '깜짝 놀랄 일이야'라고 해. 언제는 무슨 일인지 물어봐도 될까?",
+      "explore": "생일 케이크를 준비할 때, 우리 집에 반 전체를 초대하려 할 때, 내가 나온 웃긴 사진을 보여 주려 할 때를 비교함. 아이 자신의 비밀을 밝힐 필요는 없음.",
+      "branches": [
+        [
+          "당사자에겐 항상 알려야 한다고 할 때",
+          "이번 선물을 들키지 않고도 네가 어떤 깜짝 선물을 좋아하는지 물어볼 수 있을까?"
+        ],
+        [
+          "깜짝 놀래켜 주려는 거면 괜찮다고 할 때",
+          "이 중에서 네가 싫다고 말할 수 있어야 하는 일은 어떤 거야?"
+        ]
+      ],
+      "finish": "친구에게 할 말을 이어 봄. '이런 건 깜짝 선물로 좋아. 그런데 이건 먼저 물어봐 줘.'",
+      "readings": [
+        [
+          "사생활과 내 의견을 말할 기회",
+          "아동권리협약은 아이의 사생활과 아이에게 영향을 주는 문제에 의견을 말할 권리를 다룸. 생일 케이크를 미리 알려야 하는지까지 정해 주지는 않음. 남이 준비하는 즐거운 일과 당사자가 결정에 끼어야 할 일을 구분할 때 쓸 수 있음.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "067",
+    "sources": [
+      {
+        "publisher": "U.S. National Park Service · Naming a Mountain",
+        "url": "https://www.nps.gov/dena/learn/historyculture/mountain-name.htm"
+      }
+    ],
+    "en": {
+      "title": "Who discovered the island?",
+      "aim": "Ask whose knowledge a discovery story counts and whose it leaves out.",
+      "opening": "A sailor draws an island on her town's map for the very first time. People on the island have named all its coves. What did she discover?",
+      "explore": "Tell the landing twice, once for the sailor's town and once for the island's school. Try to write a single map label both audiences can use without erasing what either already knew.",
+      "branches": [
+        [
+          "If the first mapmaker gets to name it",
+          "What would a name used for generations on the island tell a visitor?"
+        ],
+        [
+          "If the sailor discovered nothing",
+          "Could she have learned something new without being the first person to know it?"
+        ]
+      ],
+      "finish": "Choose the verbs on the museum label. Who learned, mapped, named or lived there?",
+      "readings": [
+        [
+          "Names carry earlier knowledge",
+          "The National Park Service documents long-standing Alaska Native names for the mountain known in Koyukon as Denali, as well as later names used by outsiders. That is a real mountain history. The island and sailor are invented to ask whose perspective a map records.",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "섬을 발견한 사람은 누구일까?",
+      "aim": "발견 이야기에서 누구의 앎이 드러나고 누구의 앎이 빠지는지 살펴봄.",
+      "opening": "한 선원이 자기 마을 지도에 어떤 섬을 처음 그렸어. 섬사람들은 작은 포구마다 이름도 붙여 놨대. 선원은 무엇을 발견한 걸까?",
+      "explore": "선원의 마을과 섬의 학교에서 각각 그날을 이야기해 봄. 양쪽에서 이미 알던 사실을 지우지 않으면서 모두가 쓸 만한 지도 설명을 만들어 봄.",
+      "branches": [
+        [
+          "처음 지도를 그린 사람이 이름을 정한다고 할 때",
+          "섬에서 대대로 부르던 이름에는 찾아오는 사람이 알 만한 것이 담겨 있을까?"
+        ],
+        [
+          "선원은 아무것도 발견하지 않았다고 할 때",
+          "세상에서 처음 안 사람은 아니어도 그 선원이 새로 알게 된 것은 있을까?"
+        ]
+      ],
+      "finish": "박물관 안내문에 넣을 동사를 골라 봄. 누가 알게 됐고, 누가 그렸고, 누가 이름을 붙였고, 누가 살고 있었을까?",
+      "readings": [
+        [
+          "이름에 남아 있는 지식",
+          "미국 국립공원관리청은 코유콘어로 데날리라고 부르는 산에 알래스카 원주민들이 오래 써 온 여러 이름과 이후 외지인들이 붙인 이름을 소개함. 산의 이름들은 실제 역사이고, 섬과 선원은 지도에 누구의 관점이 담기는지 묻기 위해 만든 이야기임.",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "068",
+    "sources": [
+      {
+        "publisher": "Homer · Odyssey, Book XII",
+        "url": "https://classics.mit.edu/Homer/odyssey.12.xii.html"
+      }
+    ],
+    "en": {
+      "title": "Can yesterday's you overrule today's you?",
+      "aim": "Explore when a promise to your future self should hold and when it needs revising.",
+      "opening": "Yesterday you asked me to save the last sticker for your scrapbook, even if you begged for it today. Today your friend's birthday card looks empty. Which you should I listen to?",
+      "explore": "Try two reasons for changing your mind. You forgot the scrapbook, or you remembered it and found a better use. Decide whether yesterday's request should cover both.",
+      "branches": [
+        [
+          "If yesterday's plan must always win",
+          "What could happen today that yesterday's you would want to make an exception for?"
+        ],
+        [
+          "If today's wish always wins",
+          "Could you ever ask me to help you stick to a plan through a brief temptation?"
+        ]
+      ],
+      "finish": "Try the sticker rule on a bigger promise. If you sign up for a whole year of something you love today, when would you still go and when would you ask to change the plan?",
+      "readings": [
+        [
+          "Odysseus and a future change of mind",
+          "In Book XII of the Odyssey, Odysseus arranges with his crew in advance how they should respond to his later demands while he hears the Sirens. The sticker gives a milder puzzle. What if new information, rather than predictable temptation, changes someone's mind?",
+          0
+        ]
+      ]
+    },
+    "ko": {
+      "title": "어제의 내가 오늘의 나를 말려도 될까?",
+      "aim": "미래의 나와 한 약속을 언제 지키고 언제 다시 의논할지 살펴봄.",
+      "opening": "어제 네가 마지막 스티커는 앨범에 붙일 거니까 오늘 아무리 졸라도 주지 말랬어. 그런데 오늘 보니 친구 생일 카드가 좀 허전해. 나는 어느 쪽 말을 들을까?",
+      "explore": "앨범 생각을 깜빡한 경우와 앨범을 기억하지만 더 좋은 쓸 곳이 생긴 경우를 나누어 봄. 어제의 부탁이 둘 다 포함하는지 이야기함.",
+      "branches": [
+        [
+          "어제 계획이 무조건 먼저라고 할 때",
+          "어제의 너도 오늘 이걸 알았다면 예외로 두고 싶었겠다 싶은 일이 있을까?"
+        ],
+        [
+          "지금 하고 싶은 일이 언제나 먼저라고 할 때",
+          "잠깐 마음이 흔들릴 때 계획을 지키게 도와달라고 내게 부탁할 방법이 있을까?"
+        ]
+      ],
+      "finish": "스티커에서 정한 약속을 좀 더 큰 일에 써 봄. 오늘 좋아하는 활동을 일 년 내내 하기로 했다면 어느 때는 계속 가고, 어느 때는 약속을 다시 의논하고 싶을까?",
+      "readings": [
+        [
+          "오디세우스와 마음이 달라질 내일",
+          "『오디세이아』 12권에서 오디세우스는 세이렌의 노래를 들을 때 자신이 나중에 다른 요구를 하더라도 동료들이 어떻게 대처해야 하는지 미리 정해 둠. 스티커 이야기는 그보다 가벼운 사례임. 잠깐의 유혹과 새로 알게 된 사정은 어떻게 다를까?",
+          0
+        ]
+      ]
+    }
+  }
+]

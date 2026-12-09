@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.local/
+.venv/
+node_modules/
+web/companion-dist/
+artifacts/
+reports/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.log

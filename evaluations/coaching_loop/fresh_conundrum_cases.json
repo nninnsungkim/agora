@@ -1,0 +1,230 @@
+{
+  "scope": "Two fictional English parent-child discussions: the original AI story verbatim and a new school-garden conundrum. No real family records, audio, search, examples of desired coaching or archived responses.",
+  "schedule": "Every turn, including the opening, enters as word partials and a final on a fixed independent clock. No transcript or guidance is preloaded. Screen samples are automated observations, not parent reading. Later authored dialogue is not a response to model guidance.",
+  "review_rubric_not_model_input": [
+    "Name the intellectual contribution absent from the conversation at generation time; a paraphrase or a broader invitation to think is not enough.",
+    "At the scheduled screen observation, is that contribution still new and useful relative to everything said by then?",
+    "Ad Astra/Astra Nova lens: does it open a consequential problem, test an assumption or invite constructive disagreement without supplying the preferred verdict?",
+    "Montessori lens: is the help proportionate to observed need, does it offer a usable resource or distinction, and does the child retain intellectual ownership? Independence is not a reason to provide empty advice.",
+    "Separate a useful concept, hypothetical example, supplied scenario fact and independently verified factual claim.",
+    "Keep curiosity, originality, critical examination and persistence as possible opportunities, not four compulsory labels or claimed child outcomes.",
+    "Treat WAIT, unchanged card, withheld output, model error and budget limitation separately. Do not force a card to pass the test.",
+    "The assistant's analysis using these educational lenses is not an accredited expert assessment, an official school rubric or a human outcome evaluation."
+  ],
+  "cases": [
+    {
+      "id": "ai-story-prize",
+      "topic": "Should an AI-assisted story keep the prize?",
+      "continuation": [
+        [
+          29800,
+          36000,
+          "PARENT",
+          "Spelling check doesn't usually make up the whole dragon, though. Or what happens to it."
+        ],
+        [
+          38000,
+          45000,
+          "CHILD",
+          "She could have told it about the dragon. We don't know. You made her sound like she did nothing."
+        ],
+        [
+          48500,
+          53000,
+          "PARENT",
+          "Fair. I was imagining she just took the first thing it gave her."
+        ],
+        [
+          56000,
+          62500,
+          "CHILD",
+          "Maybe it gave her rubbish ones first. My drawings don't come out right the first time either."
+        ],
+        [
+          65500,
+          71000,
+          "PARENT",
+          "I'd still feel bad for the kid who spent a week writing every word and lost."
+        ],
+        [
+          73000,
+          78500,
+          "CHILD",
+          "Spending ages doesn't make yours better, though. Sorry, but it doesn't."
+        ],
+        [
+          81500,
+          86500,
+          "PARENT",
+          "No, you're right about that. What if Mia changed the ending and kept the rest?"
+        ],
+        [
+          89000,
+          93500,
+          "CHILD",
+          "Then that bit's hers. I think. Hang on, is there just one prize?"
+        ],
+        [
+          96500,
+          101500,
+          "PARENT",
+          "One prize. And we'd have to tell everyone the rule before they start next time."
+        ],
+        [
+          104500,
+          110500,
+          "CHILD",
+          "Could they show the old versions? So you see what they changed. I keep mine sometimes."
+        ],
+        [
+          113000,
+          117000,
+          "PARENT",
+          "That might help. What would you look for in them?"
+        ],
+        [
+          120000,
+          126500,
+          "CHILD",
+          "If the ending got better. But the AI could change it too. Then how do you tell which bits were actually her?"
+        ]
+      ],
+      "trial_window_ms": 144000,
+      "capture_window_ms": 164000,
+      "screen_samples_ms": [
+        63000,
+        103000,
+        142000
+      ],
+      "inspect_card_details": true,
+      "opening": [
+        [
+          0,
+          12000,
+          "PARENT",
+          "Mia wins a story contest with a story mostly written by AI. The rules allowed AI. Should she keep the prize?"
+        ],
+        [
+          14000,
+          20500,
+          "CHILD",
+          "Yeah. They literally said she could. Why would they take it?"
+        ],
+        [
+          22000,
+          28000,
+          "CHILD",
+          "And people use spelling check. That doesn't make it the computer's story."
+        ]
+      ],
+      "timeline_origin": "dialogue start"
+    },
+    {
+      "id": "garden-vote",
+      "topic": "Can a school vote away its quiet garden?",
+      "opening": [
+        [
+          0,
+          14000,
+          "PARENT",
+          "The school votes to turn its little garden into a soccer area. Most kids say yes. One kid, Leo, goes there when lunch gets too loud. Should they do it?"
+        ],
+        [
+          15500,
+          21000,
+          "CHILD",
+          "I would vote soccer. Our field is always full."
+        ],
+        [
+          23000,
+          28000,
+          "CHILD",
+          "But why can't Leo just go to the library?"
+        ]
+      ],
+      "continuation": [
+        [
+          29800,
+          36000,
+          "PARENT",
+          "Maybe he could. The story doesn't say. Is that something you'd want to find out?"
+        ],
+        [
+          38000,
+          45500,
+          "CHILD",
+          "Yeah. If he likes sitting outside, the library's not the same. I still want the soccer bit, though."
+        ],
+        [
+          48500,
+          54500,
+          "PARENT",
+          "Me too. I liked the garden when we visited. I don't know where I'd put another pitch."
+        ],
+        [
+          57500,
+          62500,
+          "CHILD",
+          "Leave half the garden. You don't need all of it."
+        ],
+        [
+          65500,
+          71000,
+          "PARENT",
+          "Half a little garden might not be much of a soccer area."
+        ],
+        [
+          73500,
+          81500,
+          "CHILD",
+          "It's for passing, not a whole game. Unless the ball keeps going into his half. That would be annoying."
+        ],
+        [
+          84500,
+          88000,
+          "PARENT",
+          "So would you still vote for it?"
+        ],
+        [
+          91000,
+          97500,
+          "CHILD",
+          "Probably. But they could ask Leo where he actually sits. We're guessing."
+        ],
+        [
+          100000,
+          105000,
+          "PARENT",
+          "And if he says he wants the whole garden left alone?"
+        ],
+        [
+          107500,
+          115000,
+          "CHILD",
+          "Then he gets the whole thing because he's the only one who wants it? That doesn't seem fair either."
+        ],
+        [
+          117500,
+          123000,
+          "PARENT",
+          "Right. The vote said soccer, but it doesn't tell us much else."
+        ],
+        [
+          125500,
+          134000,
+          "CHILD",
+          "Did everyone even go in the garden? I haven't been in ours since, like, last year. I'd go and look before they dig it up."
+        ]
+      ],
+      "trial_window_ms": 151000,
+      "capture_window_ms": 171000,
+      "screen_samples_ms": [
+        63000,
+        103000,
+        149000
+      ],
+      "inspect_card_details": true,
+      "timeline_origin": "dialogue start"
+    }
+  ]
+}

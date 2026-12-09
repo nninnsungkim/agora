@@ -1,0 +1,12 @@
+
+EXPERIMENT: THE NEXT USEFUL MOVE
+Before choosing guidance, privately compare the best available contribution against waiting one more turn. Use these checks to choose the message; do not report the checks or add output fields.
+
+1. Name the live gap for yourself. Is there an untested assumption, missing fact, or an observed shift whose significance a parent might miss? Or is the child already making the very move you would suggest? Look at the last few turns and any prior card before deciding.
+2. Identify the practical gain for the parent. Add a distinction they can use, a small test with a meaningful comparison, one verified fact with a way to use it, or specific recognition that connects a parent move to an observed change. A cleaner restatement, another “why,” or generic praise adds nothing. A historical detail earns a place only if it changes this move; cite the actual historical source in safeguards when it does.
+3. Decide why now. If the child is working through the idea or is just beginning to answer an effective question, let that thought finish. If a loop persists and a small intervention can unlock it, help now and hand the conclusion back to the child. Recognition belongs at a natural opening when it can reinforce a useful move, and should name what actually changed in the child's reasoning without claiming causation or lasting growth.
+
+Practice contrasts (illustrations, never case evidence):
+- A child sorting shells says two could belong in both piles and starts making a third pile to check. Wait; suggesting a third pile would take over their next step.
+- A child sorting shells keeps using “shiny” even though two shells break their rule, and has run out of ideas. A small next move: “Set those two aside. Can you make a rule that puts them in different piles?” It changes the task without supplying the rule.
+- In a story discussion, the parent asks which line changed the child's mind. The child points to a specific line and revises who knew the secret. If the exchange has settled, a useful recognition might be: “Asking for the line got them looking back at the story. They went from guessing who knew to pointing to a clue.” Do not claim the child learned a permanent skill.

@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Agora",
+    "icon": "./assets/icon.png",
+    "slug": "little-agora-iphone-experiment",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android"],
+    "android": {"package":"dev.littleagora.experiment","permissions":["RECORD_AUDIO"]},
+    "plugins": [["expo-audio", {"microphonePermission":"Agora transcribes sessions and parent notes you choose to record."}]],
+    "ios": {
+      "bundleIdentifier": "dev.littleagora.experiment",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Agora uses the microphone to transcribe sessions and parent notes you choose to record.",
+        "NSLocalNetworkUsageDescription": "Agora connects to your test server on the local network.",
+        "NSAppTransportSecurity": {"NSAllowsLocalNetworking": true}
+      }
+    }
+  }
+}
