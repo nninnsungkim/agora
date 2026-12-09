@@ -24,7 +24,7 @@ Open [Agora on this computer](http://localhost:18076/account). Create a local pa
 
 ```sh
 python scripts/check-public-preview.py
-node --test web
+node --test "web/*.test.mjs"
 ```
 
 ## License and hosting
